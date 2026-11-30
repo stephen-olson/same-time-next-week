@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261125@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261125T180000
 DTEND;TZID=America/New_York:20261125T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -50,7 +50,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261202@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261202T180000
 DTEND;TZID=America/New_York:20261202T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -72,7 +72,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261209@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -94,7 +94,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261216@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -116,7 +116,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261223@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -138,7 +138,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261230@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -160,7 +160,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20270106@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -182,7 +182,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261128@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261128T090000
 DTEND;TZID=America/New_York:20261128T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -203,7 +203,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261205@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -224,7 +224,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -245,7 +245,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261219@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -266,7 +266,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261226@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -287,7 +287,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20270102@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -308,7 +308,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20270109@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -328,30 +328,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-meal-packing-20261122@same-time-next-week
-DTSTAMP:20261129T175614Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Holiday meal packing · Christ the King Presbyterian
-LOCATION:Christ the King Presbyterian Church (packing and distribution site
- )\, 1417 Clifton St\, Raleigh\, NC 27604
-DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
-  Mission. Unlike its onsite shifts\, no training is required.\n\nThanksgiv
- ing: packing Sun Nov 22 and Nov 23-25\, delivery Thu Nov 26. Christmas: pa
- cking Dec 21-22\, delivery Dec 23. Shift times are on SignUpGenius.\n\nHow
-  to join: Sign up on SignUpGenius: there's one sign-up for Thanksgiving an
- d another for Christmas.\n\nBefore you go: Regular onsite volunteering at 
- the Mission (314 E Hargett St) requires orientation and is for ages 16+.\n
- \nhttps://www.raleighrescue.org/volunteer\n\nListed on Same Time Next Week
- .
-URL:https://www.raleighrescue.org/volunteer
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
- NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
- packing and distribution site)":geo:35.797105,-78.626713
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261123@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -373,7 +351,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261124@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -395,7 +373,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261125@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -417,7 +395,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261126@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -439,7 +417,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261221@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -461,7 +439,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261222@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -483,7 +461,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261223@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -504,25 +482,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
  packing and distribution site)":geo:35.797105,-78.626713
 END:VEVENT
 BEGIN:VEVENT
-UID:r-food-sorting-shift-20261122@same-time-next-week
-DTSTAMP:20261129T175614Z
-DTSTART;TZID=America/New_York:20261122T131500
-DTEND;TZID=America/New_York:20261122T163000
-SUMMARY:Food sorting · Food 4 Thought
-LOCATION:Food 4 Thought Raleigh\, Raleigh\, NC (exact address given when yo
- u sign up)
-DESCRIPTION:Help sort food for a Raleigh hunger-relief nonprofit during Hun
- ger & Homelessness Awareness Week. A 'Share it!' shift follows from 4:30 t
- o 6:30pm the same day.\n\nHow to join: Sign up for 'Sort it!' from Food 4 
- Thought Raleigh on Activate Good's volunteer portal (search for the title)
- . Spots are limited.\n\nBefore you go: Each shift has only a few spots\; m
- ore dates are posted on the same Activate Good sign-up.\n\nhttps://volunte
- er.activategood.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-sorting-shift-20261129@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261129T131500
 DTEND;TZID=America/New_York:20261129T163000
 SUMMARY:Food sorting · Food 4 Thought
@@ -539,7 +500,7 @@ URL:https://volunteer.activategood.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-sorting-shift-20261206@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261206T131500
 DTEND;TZID=America/New_York:20261206T163000
 SUMMARY:Food sorting · Food 4 Thought
@@ -556,7 +517,7 @@ URL:https://volunteer.activategood.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-sorting-shift-20261213@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261213T131500
 DTEND;TZID=America/New_York:20261213T163000
 SUMMARY:Food sorting · Food 4 Thought
@@ -573,7 +534,7 @@ URL:https://volunteer.activategood.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-sorting-shift-20261220@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261220T131500
 DTEND;TZID=America/New_York:20261220T163000
 SUMMARY:Food sorting · Food 4 Thought
@@ -590,7 +551,7 @@ URL:https://volunteer.activategood.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-3-20261211@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261211T130000
 DTEND;TZID=America/New_York:20261211T153000
 SUMMARY:Food Bank sort\, Friday afternoon · Raleigh branch
@@ -613,7 +574,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-clothing-prep-shift-20261211@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261211T130000
 DTEND;TZID=America/New_York:20261211T160000
 SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
@@ -632,7 +593,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-clothing-prep-shift-20261218@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261218T130000
 DTEND;TZID=America/New_York:20261218T160000
 SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
@@ -651,7 +612,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-20261218@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T214500
 SUMMARY:Holiday Express volunteer · Pullen Park
@@ -671,7 +632,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-20261211@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261211T153000
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:Winterfaire volunteer · Moore Square
@@ -693,7 +654,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-christmas-store-volunteer-20261211@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261211T164500
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:Christmas store volunteer · Loaves & Fishes Ministry
@@ -712,7 +673,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1745 N New Hope Rd, Raleig
 END:VEVENT
 BEGIN:VEVENT
 UID:r-christmas-store-volunteer-20261218@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261218T164500
 DTEND;TZID=America/New_York:20261218T190000
 SUMMARY:Christmas store volunteer · Loaves & Fishes Ministry
@@ -731,7 +692,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1745 N New Hope Rd, Raleig
 END:VEVENT
 BEGIN:VEVENT
 UID:r-mural-painting-20261205@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T130000
 SUMMARY:Mural painting volunteer · Brentwood Park
@@ -748,7 +709,7 @@ URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3380&or
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261206@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261206T160000
 DTEND;TZID=America/New_York:20261206T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -767,7 +728,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -786,7 +747,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -805,7 +766,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-sensory-friendly-holiday-express-20261206@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261206T123000
 DTEND;TZID=America/New_York:20261206T163000
 SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
@@ -824,7 +785,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-sensory-friendly-holiday-express-20261213@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261213T123000
 DTEND;TZID=America/New_York:20261213T163000
 SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
@@ -843,7 +804,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-invasive-plant-removal-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Invasive plant removal · Fallon Park
@@ -861,7 +822,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2601 Oxford Rd, Raleigh, N
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-open-house-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T093000
 DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Holiday Open House volunteer · Mordecai Historic Park
@@ -882,7 +843,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Mimosa St, Raleigh, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T180000
 SUMMARY:Winterfaire volunteer\, Saturday · Moore Square
@@ -903,7 +864,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-trail-work-20261212@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261212T133000
 DTEND;TZID=America/New_York:20261212T150000
 SUMMARY:Trail work · Annie Louise Wilkerson Nature Preserve
@@ -923,7 +884,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5229 Awls Haven Dr, Raleig
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-3-20261213@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T170000
 SUMMARY:Winterfaire volunteer\, Sunday · Moore Square
@@ -944,7 +905,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-party-volunteer-20261220@same-time-next-week
-DTSTAMP:20261129T175614Z
+DTSTAMP:20261130T224119Z
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T180000
 SUMMARY:Holiday party volunteer · Worthdale Community Center
