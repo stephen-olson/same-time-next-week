@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d-contra-carrboro-20261211@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261211T193000
 DTEND;TZID=America/New_York:20261211T230000
 SUMMARY:Contra dance · Carrboro Century Center
@@ -48,7 +48,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-contra-carrboro-20261231@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Contra dance · Carrboro Century Center
@@ -68,7 +68,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-contra-carrboro-2-20261205@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261205T190000
 DTEND;TZID=America/New_York:20261205T223000
 SUMMARY:Contra dance\, Saturday · Carrboro Century Center
@@ -86,7 +86,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-swing-dance-20270116@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Swing dance party · Carrboro Century Center
@@ -108,7 +108,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bird-club-meeting-20261203@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261203T190000
 DTEND;TZID=America/New_York:20261203T210000
 SUMMARY:Bird club meeting · NC Botanical Garden
@@ -126,7 +126,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Old Mason Farm Rd, Cha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bird-club-meeting-20270107@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Bird club meeting · NC Botanical Garden
@@ -144,7 +144,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Old Mason Farm Rd, Cha
 END:VEVENT
 BEGIN:VEVENT
 UID:c-waltz-sunday-20261213@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261213T151500
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Waltz Sunday · United Church of Chapel Hill
@@ -161,7 +161,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1321 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-waltz-sunday-20270110@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270110T151500
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:Waltz Sunday · United Church of Chapel Hill
@@ -177,136 +177,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1321 Martin Luther King Jr
  Chapel Hill":geo:35.95341,-79.057756
 END:VEVENT
 BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261123@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261123T180000
-DTEND;TZID=America/New_York:20261123T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261130@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261130T180000
-DTEND;TZID=America/New_York:20261130T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261207@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261207T180000
-DTEND;TZID=America/New_York:20261207T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261214@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261221@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20261228@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261228T180000
-DTEND;TZID=America/New_York:20261228T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20270104@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20270104T180000
-DTEND;TZID=America/New_York:20270104T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-steel-string-20270111@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20270111T180000
-DTEND;TZID=America/New_York:20270111T230000
-SUMMARY:Open mic · Steel String Brewery
-LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly open mic at a Carrboro brewery taproom. Performers and l
- isteners both welcome.\n\nEvery Monday at the taproom\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday schedule\n\nhttps://steelstringbr
- ewery.com/calendar/\n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/calendar/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
- 0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261125@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -323,7 +195,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261202@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -340,7 +212,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261209@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -357,7 +229,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261216@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -374,7 +246,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261223@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -391,7 +263,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261230@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -408,7 +280,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20270106@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -425,7 +297,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20261127@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261127T190000
 DTEND;TZID=America/New_York:20261127T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -442,7 +314,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20261211@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -459,7 +331,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20270108@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -475,25 +347,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
  79.079677
 END:VEVENT
 BEGIN:VEVENT
-UID:c-third-space-open-mic-20261218@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261218T210000
-SUMMARY:Third Space open mic · Lanza's Cafe
-LOCATION:Lanza's Cafe\, 601 W Main St\, Suite C\, Carrboro\, NC 27510
-DESCRIPTION:Monthly open mic at a Carrboro cafe for musicians\, comedians a
- nd other performers. Names are drawn from a hat so everyone gets a turn.\n
- \n3rd Fridays\n\nHow to join: Just show up\; no ticket needed\n\nBefore yo
- u go: Check holiday schedule\n\nhttps://lanzascafe.com/events\n\nListed on
-  Same Time Next Week.
-URL:https://lanzascafe.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
- rrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-
- 79.079677
-END:VEVENT
-BEGIN:VEVENT
 UID:c-carrboro-run-club-20261124@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261124T183300
 DTEND;TZID=America/New_York:20261124T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -511,7 +366,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261201@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261201T183300
 DTEND;TZID=America/New_York:20261201T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -529,7 +384,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261208@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261208T183300
 DTEND;TZID=America/New_York:20261208T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -547,7 +402,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261215@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261215T183300
 DTEND;TZID=America/New_York:20261215T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -565,7 +420,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261222@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261222T183300
 DTEND;TZID=America/New_York:20261222T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -583,7 +438,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261229@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261229T183300
 DTEND;TZID=America/New_York:20261229T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -601,7 +456,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20270105@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270105T183300
 DTEND;TZID=America/New_York:20270105T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -618,8 +473,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
  o:35.913893,-79.072155
 END:VEVENT
 BEGIN:VEVENT
+UID:c-carrboro-run-club-20270112@same-time-next-week
+DTSTAMP:20261201T150652Z
+DTSTART;TZID=America/New_York:20270112T183300
+DTEND;TZID=America/New_York:20270112T193300
+SUMMARY:Carrboro Run Club · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing\, 410 N Greensboro St\, Suite 150\, Carrboro\, N
+ C 27510
+DESCRIPTION:Weekly run or walk from a Carrboro taproom with route options f
+ rom 1.5 to 5 miles. A regular crowd and a post-run pint make it easy to me
+ et people.\n\nEvery Tuesday\; 1.5\, 3\, 4 and 5 mile routes\n\nHow to join
+ : Just show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.din
+ godogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing":ge
+ o:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
 UID:c-run-club-steel-string-20261203@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261203T183000
 DTEND;TZID=America/New_York:20261203T193000
 SUMMARY:Run club · Steel String Brewery
@@ -636,7 +509,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20261210@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T193000
 SUMMARY:Run club · Steel String Brewery
@@ -653,7 +526,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20261217@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Run club · Steel String Brewery
@@ -670,7 +543,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20270107@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Run club · Steel String Brewery
@@ -687,7 +560,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-forest-ecology-hike-20261127@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261127T090000
 DTEND;TZID=America/New_York:20261127T113000
 SUMMARY:Fall forest ecology hike · Johnston Mill Preserve
@@ -705,7 +578,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6001 Turkey Farm Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-speed-hike-20261128@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261128T090000
 DTEND;TZID=America/New_York:20261128T110000
 SUMMARY:Speed hike · Johnston Mill Preserve
@@ -723,7 +596,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2713 Mt Sinai Rd, Chapel H
 END:VEVENT
 BEGIN:VEVENT
 UID:c-stardusters-ballroom-20261212@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T223000
 SUMMARY:Ballroom dance with lesson · Carrboro Century Center
@@ -741,7 +614,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:c-stardusters-ballroom-20270109@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:Ballroom dance with lesson · Carrboro Century Center
@@ -759,7 +632,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261124@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261124T173000
 DTEND;TZID=America/New_York:20261124T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -775,7 +648,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261201@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261201T173000
 DTEND;TZID=America/New_York:20261201T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -791,7 +664,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261208@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261208T173000
 DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -807,7 +680,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261215@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261215T173000
 DTEND;TZID=America/New_York:20261215T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -823,7 +696,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261222@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -839,7 +712,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261229@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -855,7 +728,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20270105@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -870,8 +743,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
  C 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-79.079677
 END:VEVENT
 BEGIN:VEVENT
+UID:c-go-night-lanza-s-20270112@same-time-next-week
+DTSTAMP:20261201T150652Z
+DTSTART;TZID=America/New_York:20270112T173000
+DTEND;TZID=America/New_York:20270112T200000
+SUMMARY:Go games · Lanza's Cafe
+LOCATION:Lanza's Cafe\, 601 W Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly casual Go games with the Triangle Go Group at a Carrboro
+  cafe. All playing levels are welcome\, so beginners can find a partner.\n
+ \nEvery Tuesday\; all levels\, beginners welcome\n\nHow to join: Just show
+  up\n\nBefore you go: Check holiday schedule\n\nhttps://trianglegoclub.org
+ /games.htm\n\nListed on Same Time Next Week.
+URL:https://trianglegoclub.org/games.htm
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-79.079677
+END:VEVENT
+BEGIN:VEVENT
 UID:c-speed-jigsaw-puzzling-20261217@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T203000
 SUMMARY:Speed jigsaw puzzling · Steel String Brewery Taproom
@@ -890,7 +779,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261125@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -909,7 +798,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261202@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -928,7 +817,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261209@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -947,7 +836,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261216@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -966,7 +855,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261223@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -985,7 +874,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261230@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1004,7 +893,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20270106@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1022,26 +911,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  lassroom 2)":geo:35.963842,-79.040644
 END:VEVENT
 BEGIN:VEVENT
-UID:c-intl-folk-dance-mon-20261123@same-time-next-week
-DTSTAMP:20261130T224119Z
-DTSTART;TZID=America/New_York:20261123T190000
-DTEND;TZID=America/New_York:20261123T210000
-SUMMARY:International folk dancing · Carol Woods Fitness Center
-LOCATION:Carol Woods Fitness Center (Classroom 1 or 2)\, 750 Weaver Dairy R
- d\, Chapel Hill\, NC 27514
-DESCRIPTION:Weekly international folk dancing in circles and lines\, with t
- eaching as needed. No partner required.\n\nEvery Monday\; easy to intermed
- iate dances\n\nHow to join: Just show up\n\nBefore you go: Check holiday s
- chedule\n\nhttps://www.trianglefolkdancers.org/home/dchifd\n\nListed on Sa
- me Time Next Week.
-URL:https://www.trianglefolkdancers.org/home/dchifd
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
- l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
- lassroom 1 or 2)":geo:35.963842,-79.040644
-END:VEVENT
-BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261130@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261130T190000
 DTEND;TZID=America/New_York:20261130T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1059,7 +930,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261207@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1077,7 +948,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261214@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1095,7 +966,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261221@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1113,7 +984,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261228@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1131,7 +1002,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20270104@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1149,7 +1020,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20270111@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1167,7 +1038,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261203@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261203T190000
 DTEND;TZID=America/New_York:20261203T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1185,7 +1056,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261210@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1203,7 +1074,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261217@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1221,7 +1092,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20270107@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1239,7 +1110,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261204@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261204T110000
 DTEND;TZID=America/New_York:20261204T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1255,7 +1126,7 @@ URL:https://sites.google.com/view/seymourfolkdance/home
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261211@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261211T110000
 DTEND;TZID=America/New_York:20261211T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1271,7 +1142,7 @@ URL:https://sites.google.com/view/seymourfolkdance/home
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261218@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261218T110000
 DTEND;TZID=America/New_York:20261218T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1287,7 +1158,7 @@ URL:https://sites.google.com/view/seymourfolkdance/home
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20270108@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1303,7 +1174,7 @@ URL:https://sites.google.com/view/seymourfolkdance/home
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261124@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261124T200000
 DTEND;TZID=America/New_York:20261124T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1321,7 +1192,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261201@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261201T200000
 DTEND;TZID=America/New_York:20261201T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1339,7 +1210,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261208@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261208T200000
 DTEND;TZID=America/New_York:20261208T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1357,7 +1228,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261215@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261215T200000
 DTEND;TZID=America/New_York:20261215T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1375,7 +1246,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261222@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261222T200000
 DTEND;TZID=America/New_York:20261222T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1393,7 +1264,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261229@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1411,7 +1282,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20270105@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270105T200000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1428,8 +1299,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  eo:35.910212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
+UID:c-trivia-steel-string-20270112@same-time-next-week
+DTSTAMP:20261201T150652Z
+DTSTART;TZID=America/New_York:20270112T200000
+DTEND;TZID=America/New_York:20270112T220000
+SUMMARY:Trivia · Steel String Brewery
+LOCATION:Steel String Brewery Taproom\, 106A S Greensboro St\, Carrboro\, N
+ C 27510
+DESCRIPTION:Weekly live-hosted trivia at a Carrboro brewery taproom. Teams 
+ of up to six play for prizes\, including best team name.\n\nEvery Tuesday\
+ ; hosts alternate weeks\n\nHow to join: Just show up\n\nBefore you go: Che
+ ck holiday schedule\n\nhttps://steelstringbrewery.com/events/trivia-night\
+ n\nListed on Same Time Next Week.
+URL:https://steelstringbrewery.com/events/trivia-night
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
+ boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery Taproom":g
+ eo:35.910212,-79.072342
+END:VEVENT
+BEGIN:VEVENT
 UID:c-trivia-haw-river-20261125@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1448,7 +1337,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261202@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1467,7 +1356,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261209@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1486,7 +1375,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261216@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1505,7 +1394,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261223@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1524,7 +1413,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261230@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1543,7 +1432,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20270106@same-time-next-week
-DTSTAMP:20261130T224119Z
+DTSTAMP:20261201T150652Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T210000
 SUMMARY:Trivia · Haw River Tap & Table
