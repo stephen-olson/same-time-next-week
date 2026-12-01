@@ -829,7 +829,7 @@ a { color: var(--ink-fg); }
     var city = CITY[state.city], t;
     if (state.view === 'volunteer') t = ['Volunteer', ''];
     else if (state.view === 'plan') t = ['My plan', 'What you\u2019ve saved, kept on this device.'];
-    else t = ['Things to do in ' + city, 'Recurring things to do with people, checked every week.'];
+    else t = ['Things to do in ' + city, 'Mostly weekly and monthly things to do with people, checked every week.'];
     var cta = '';
     var compact = state.view === 'week' || state.view === 'calendar';
     $('intro').hidden = false;

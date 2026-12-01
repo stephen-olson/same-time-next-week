@@ -442,8 +442,8 @@ def main():
         '<meta name="theme-color" content="#D5B68B" media="(prefers-color-scheme: dark)">\n'
         '<meta name="apple-mobile-web-app-title" content="Same Time Next Week">\n'
         '<meta property="og:type" content="website">\n<meta property="og:site_name" content="Same Time Next Week">\n'
-        '<meta property="og:title" content="Same Time Next Week: recurring things to do with people in Durham, Raleigh and Chapel Hill">\n'
-        '<meta property="og:description" content="Jams, dances, run clubs, game nights and volunteer shifts that happen every week or month. Just show up, and keep coming back. Checked weekly.">\n'
+        '<meta property="og:title" content="Same Time Next Week: things to do with people in Durham, Raleigh and Chapel Hill">\n'
+        '<meta property="og:description" content="Jams, dances, run clubs, game nights and volunteer shifts, most of them weekly or monthly. Just show up, and keep coming back. Checked weekly.">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
     )
     card = ROOT / "assets" / "og-card.png"
@@ -453,7 +453,7 @@ def main():
                        f'<meta property="og:url" content="{site_url}">\n'
                        f'<meta property="og:image" content="{site_url}og-card.png?v={card_version}">\n'
                        '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
-                       '<meta property="og:image:alt" content="Same Time Next Week: recurring things to do with people in Durham, Raleigh and Chapel Hill">\n')
+                       '<meta property="og:image:alt" content="Same Time Next Week: things to do with people in Durham, Raleigh and Chapel Hill">\n')
     if counter:
         extra_head += (f'<script data-goatcounter="https://{counter}.goatcounter.com/count" '
                        'async src="https://gc.zgo.at/count.js"></script>\n')
