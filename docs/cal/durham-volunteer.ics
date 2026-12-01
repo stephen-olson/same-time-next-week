@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261125@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261125T090000
 DTEND;TZID=America/New_York:20261125T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -49,7 +49,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261128@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261128T090000
 DTEND;TZID=America/New_York:20261128T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -70,7 +70,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261202@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261202T090000
 DTEND;TZID=America/New_York:20261202T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -91,7 +91,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261203@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261203T090000
 DTEND;TZID=America/New_York:20261203T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -112,7 +112,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261204@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261204T090000
 DTEND;TZID=America/New_York:20261204T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -133,7 +133,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261205@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -154,7 +154,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261209@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -175,7 +175,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261210@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -196,7 +196,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261211@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -217,7 +217,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261212@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -238,7 +238,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261216@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -259,7 +259,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261217@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -280,7 +280,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261218@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -301,7 +301,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261219@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -322,7 +322,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261223@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -343,7 +343,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261226@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -364,7 +364,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261230@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -385,7 +385,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270102@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -406,7 +406,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270106@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -427,7 +427,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270107@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -448,7 +448,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270108@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -469,7 +469,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270109@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -490,7 +490,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-crew-20261205@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T140000
 SUMMARY:Trail crew · Eno River (Mountains-to-Sea Trail)
@@ -510,7 +510,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 Omega Rd, Durham, NC";
 END:VEVENT
 BEGIN:VEVENT
 UID:d-litter-cleanup-20261213@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T110000
 SUMMARY:MLK Jr Parkway cleanup · Lowe's on Fayetteville St
@@ -525,7 +525,7 @@ URL:https://keepdurhambeautiful.squarespace.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:d-litter-cleanup-2-20261213@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T110000
 SUMMARY:MLK Jr Parkway cleanup · Lowe's parking lot
@@ -543,7 +543,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
 END:VEVENT
 BEGIN:VEVENT
 UID:d-quiet-volunteer-night-20261125@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261125T180000
 DTEND;TZID=America/New_York:20261125T200000
 SUMMARY:Low-distraction volunteer night · The Scrap Exchange
@@ -560,7 +560,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-invasive-plant-removal-20261127@same-time-next-week
-DTSTAMP:20261201T150652Z
+DTSTAMP:20261201T172050Z
 DTSTART;TZID=America/New_York:20261127T100000
 DTEND;TZID=America/New_York:20261127T120000
 SUMMARY:Invasive plant removal · Briggs Ave Preserve
@@ -575,5 +575,188 @@ URL:https://keepdurhambeautiful.squarespace.com/events/2026/briggs-ipr-nov
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1314 S Briggs Ave, Durham,
   NC 27707";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
  ve":geo:35.968624,-78.877829
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261125@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261125T090000
+DTEND;TZID=America/New_York:20261125T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261202@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261202T090000
+DTEND;TZID=America/New_York:20261202T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261209@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261216@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261223@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261230@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20270106@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20261211@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20261211T143000
+DTEND;TZID=America/New_York:20261211T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20270108@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20270108T143000
+DTEND;TZID=America/New_York:20270108T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20270212@same-time-next-week
+DTSTAMP:20261201T172050Z
+DTSTART;TZID=America/New_York:20270212T143000
+DTEND;TZID=America/New_York:20270212T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
 END:VEVENT
 END:VCALENDAR

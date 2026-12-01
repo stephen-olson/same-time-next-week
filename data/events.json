@@ -7952,6 +7952,282 @@
     35.98166,
     -78.953783
    ]
+  },
+  {
+   "title": "Garden crew · Fred Fletcher Park",
+   "venue": "Fred Fletcher Park (Raleigh Parks)",
+   "address": "820 Clay St, Raleigh, NC 27605",
+   "description": "A weekly crew helps Raleigh Parks horticulture staff look after the display gardens at Fred Fletcher Park, a small park near downtown.",
+   "howToJoin": "Apply through the City of Raleigh volunteer sign-up link on the Garden Programs page. Volunteers must be 18+, pass a background check, sign an agreement and attend an on-site orientation with staff. It is a one-year commitment.",
+   "firstTime": "This is a standing weekly crew, not a drop-in. Expect to finish the application and orientation before your first Friday. Questions: Olinda.Oliveira@raleighnc.gov.",
+   "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+   "evidence": "City Garden Programs page: Fred Fletcher Garden Volunteers – 'Weekly; each Friday from 8am - noon.'",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "r-fred-fletcher-garden",
+   "city": "raleigh",
+   "kind": "program",
+   "entry": "join",
+   "pgroup": "volunteer",
+   "vtype": "outdoors",
+   "short": "Fred Fletcher garden crew",
+   "schedule": "Every Friday, 8 AM–noon",
+   "geo": [
+    35.792672,
+    -78.649751
+   ]
+  },
+  {
+   "title": "Garden crew · Joslin Garden",
+   "venue": "Joslin Garden (Raleigh Parks)",
+   "address": "2431 W. Lake Dr, Raleigh, NC 27609",
+   "description": "Volunteers keep up a historic city-owned garden in north Raleigh alongside Raleigh Parks staff, with weeding, pruning and seasonal planting.",
+   "howToJoin": "Apply through the City of Raleigh volunteer sign-up link on the Garden Programs page. You must be 18+, pass a background check, sign an agreement and attend an on-site orientation. It is a one-year commitment.",
+   "firstTime": "Choose the Tuesday morning or Wednesday afternoon crew and stick with it. Dress for outdoor garden work. Questions: Olinda.Oliveira@raleighnc.gov.",
+   "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+   "evidence": "City Garden Programs page: Joslin Garden Volunteer – 'Weekly; each Tuesday from 9am - noon, and Wednesday from noon - 3pm.'",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "r-joslin-garden",
+   "city": "raleigh",
+   "kind": "program",
+   "entry": "join",
+   "pgroup": "volunteer",
+   "vtype": "outdoors",
+   "short": "Joslin Garden crew",
+   "schedule": "Tuesdays 9 AM–noon, or Wednesdays noon–3 PM",
+   "geo": [
+    35.81716,
+    -78.646303
+   ]
+  },
+  {
+   "title": "Wildflower garden workday · Margaret Reid Garden",
+   "venue": "Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter)",
+   "address": "1439 Dixie Trail, Raleigh, NC (corner of Dixie Trail and Lewis Farm Rd)",
+   "description": "Native-plant enthusiasts meet once a month to weed, plant and tidy a small public wildflower garden in west Raleigh. You can learn native plants while you work.",
+   "howToJoin": "No formal signup is listed. Email the chapter at ReidChapter@gmail.com to confirm, then show up.",
+   "firstTime": "The driveway is on the south side of Lewis Farm Rd. Bring gloves and water. Winter workdays (Dec–Feb) start at 10 AM, and the rest of the year they start at 9 AM. The chapter page doesn't list workdays for July and August, so confirm before going in summer.",
+   "url": "https://ncwildflower.org/triangle",
+   "evidence": "Triangle Chapter page: 'Reid Garden workdays are the second Saturday of the month, 10:00 am to noon December – February, and 9:00 am to noon, March – June and September – November.'",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "r-reid-wildflower-workday",
+   "city": "raleigh",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "regular",
+   "short": "Reid Garden workday",
+   "recurrence": {
+    "type": "monthly",
+    "nth": [
+     2
+    ],
+    "day": "Sat"
+   },
+   "start": "10:00",
+   "end": "12:00",
+   "timeNote": "10 AM–noon December–February; 9 AM–noon March–June and September–November",
+   "verifyNote": "No workdays are listed for July and August."
+  },
+  {
+   "title": "Community work day · Duke Campus Farm",
+   "venue": "Duke Campus Farm",
+   "address": "4934 Friends School Rd, Durham, NC 27705",
+   "description": "Hands-on vegetable farm work alongside the farm crew. It's open to the public with no Duke affiliation or farming experience needed.",
+   "howToJoin": "Add your name to the farm's Google Sheet sign-up (linked on the page). No one is turned away at the gate. Groups larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahead.",
+   "firstTime": "Wear clothes and shoes that can get muddy, and bring water. Check the sign-up sheet for carpooling. The fall season began Sept 4, 2026, and the page doesn't give an end date, so confirm December sessions before going.",
+   "url": "https://farm.duke.edu/get-involved/community-work-days",
+   "evidence": "2026 Community Work Days page: Fall 2026 starting Sept 4; 'Wednesday mornings, 9am-12pm, and Friday afternoons, 1-4pm'; open to public, no Duke affiliation required. End date not stated.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "d-duke-campus-farm-workday",
+   "city": "durham",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "regular",
+   "short": "Duke Campus Farm work day",
+   "recurrence": {
+    "type": "weekly",
+    "days": [
+     "Wed"
+    ]
+   },
+   "start": "09:00",
+   "end": "12:00",
+   "timeNote": "Also Fridays 1–4 PM",
+   "verifyNote": "The fall season started Sept 4, 2026 with no end date given. Confirm December–January sessions are still running."
+  },
+  {
+   "title": "Invasive plant removal · Museum of Life and Science",
+   "venue": "Museum of Life and Science grounds (Keep Durham Beautiful with Rewild NC)",
+   "address": "433 W. Murray Ave, Durham, NC 27704",
+   "description": "A recurring monthly work party that pulls invasive plants from the woods around the museum, led by Keep Durham Beautiful and Rewild NC.",
+   "howToJoin": "RSVP for the date on the Keep Durham Beautiful events page and complete their volunteer waiver.",
+   "firstTime": "Closed-toe shoes and long pants are required. Not recommended for under-13s, and ages 13–15 need an adult. Tools are provided.",
+   "url": "https://www.keepdurhambeautiful.org/events",
+   "evidence": "KDB events page lists a Museum of Life & Science invasive removal series on the second Friday, 2:30–4:30 PM: Nov 13, Dec 11, Jan 8, Feb 12. Dates after February aren't posted.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "d-kdb-museum-invasives",
+   "city": "durham",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "confirmed",
+   "short": "Invasive plant removal",
+   "dates": [
+    "2026-12-11",
+    "2027-01-08",
+    "2027-02-12"
+   ],
+   "start": "14:30",
+   "end": "16:30",
+   "timeNote": "Second Friday of the month",
+   "geo": [
+    36.029422,
+    -78.899344
+   ],
+   "verifyNote": "Dates after February 2027 are not posted yet."
+  },
+  {
+   "title": "Evening food bagging · TABLE",
+   "venue": "TABLE",
+   "address": "311 E. Main St, Carrboro, NC 27510",
+   "description": "Pack weekly bags of non-perishable food for local kids at TABLE, a Carrboro hunger-relief nonprofit. The evening shifts suit people who work during the day.",
+   "howToJoin": "Register on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for the bagging shift. Weekly regulars are welcome. Questions: volunteers@tablenc.org.",
+   "firstTime": "Kids can come with their adults. Spanish-speaking volunteers are especially welcome. Shifts are short (90 minutes), so arrive on time.",
+   "url": "https://volunteer.tablenc.org/",
+   "evidence": "TABLE 2026 shift calendar PDF (linked from volunteer page) lists Mon 6:00–7:30 pm and Tue 6:15–7:45 pm 'Non-Perishable Food Bagging'; page says weekly shifts run Mon–Thu.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "c-table-evening-bagging",
+   "city": "chapelhill",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "regular",
+   "short": "TABLE evening bagging",
+   "recurrence": {
+    "type": "weekly",
+    "days": [
+     "Mon"
+    ]
+   },
+   "start": "18:00",
+   "end": "19:30",
+   "timeNote": "Also Tuesdays 6:15–7:45 PM",
+   "geo": [
+    35.911169,
+    -79.06767
+   ],
+   "verifyNote": "Check for a holiday break in late December."
+  },
+  {
+   "title": "Midday fresh food bagging · TABLE",
+   "venue": "TABLE",
+   "address": "311 E. Main St, Carrboro, NC 27510",
+   "description": "Bag fresh produce and groceries for TABLE's weekly deliveries to kids and families in Chapel Hill and Carrboro. Most volunteers keep a regular weekday slot.",
+   "howToJoin": "Create an account on volunteer.tablenc.org and pick a recurring weekday shift. Email volunteers@tablenc.org to get started.",
+   "firstTime": "Check in with staff when you arrive. Related shifts at the same times include market shelf stocking (Tue 10–11:30 AM), loading delivery cars and driving deliveries.",
+   "url": "https://volunteer.tablenc.org/",
+   "evidence": "TABLE 2026 shift calendar PDF: 'Fresh Food Bagging 12:00-2:30 pm' listed under Tue, Wed and Thu.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "c-table-midday-bagging",
+   "city": "chapelhill",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "regular",
+   "short": "TABLE midday bagging",
+   "recurrence": {
+    "type": "weekly",
+    "days": [
+     "Tue",
+     "Wed",
+     "Thu"
+    ]
+   },
+   "start": "12:00",
+   "end": "14:30",
+   "geo": [
+    35.911169,
+    -79.06767
+   ],
+   "verifyNote": "Check for a holiday break in late December."
+  },
+  {
+   "title": "Park workday · Pritchard Park at the library",
+   "venue": "Pritchard Park, Chapel Hill Public Library",
+   "address": "100 Library Dr, Chapel Hill, NC 27514",
+   "description": "A monthly outdoor work party that cares for the trails, plantings and natural areas of the park around the Chapel Hill Public Library.",
+   "howToJoin": "Contact the library volunteer team (library@chapelhillnc.gov or 919-968-2777) to get on the workday list. Ages 16+.",
+   "firstTime": "The page doesn't say which Saturday, so confirm the date with the library first. Wear clothes for outdoor work.",
+   "url": "https://www.chapelhillpubliclibrary.org/volunteer/pritchard-park-workday-volunteer",
+   "evidence": "Library volunteer page: 'Workdays are held from 9:30am-12pm one Saturday per month'; ages 16 and up. Which Saturday is not stated.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "c-pritchard-park-workday",
+   "city": "chapelhill",
+   "kind": "program",
+   "entry": "join",
+   "pgroup": "volunteer",
+   "vtype": "outdoors",
+   "short": "Pritchard Park workday",
+   "schedule": "One Saturday a month, 9:30 AM–noon",
+   "geo": [
+    35.932099,
+    -79.03575
+   ]
+  },
+  {
+   "title": "Food distribution · Town of Chapel Hill",
+   "venue": "Eubanks Park-and-Ride Lot (Town of Chapel Hill)",
+   "address": "2000 Eubanks Rd, Chapel Hill, NC 27514",
+   "description": "Help the Town hand out free groceries to residents at a drive-through distribution, twice a month.",
+   "howToJoin": "Sign up for a date through the Town's SignUpGenius link on the Food Distribution page. Questions: jthompson@townofchapelhill.org.",
+   "firstTime": "Distribution starts at 9:30 AM, so volunteers likely need to arrive earlier. Check your SignUpGenius slot for arrival time. The page doesn't give an end time. Check the Town calendar for cancellations.",
+   "url": "https://www.chapelhillnc.gov/Town-Services/Food-Distribution",
+   "evidence": "Town page: '9:30 AM – 2nd and 4th Wednesday of the month' at Eubanks Park-and-Ride; links volunteer sign-up. No end time or last-updated date shown.",
+   "category": "volunteer",
+   "philanthropy": true,
+   "cost": "Free",
+   "lastChecked": "2026-12-01",
+   "id": "c-town-food-distribution",
+   "city": "chapelhill",
+   "kind": "event",
+   "entry": "signup",
+   "tier": "regular",
+   "short": "Town food distribution",
+   "recurrence": {
+    "type": "monthly",
+    "nth": [
+     2,
+     4
+    ],
+    "day": "Wed"
+   },
+   "start": "09:30",
+   "timeNote": "Distribution starts at 9:30 AM; your sign-up slot gives the arrival time",
+   "geo": [
+    35.970336,
+    -79.071107
+   ],
+   "verifyNote": "No end time is published. Check the Town calendar for cancellations."
   }
  ]
 }
