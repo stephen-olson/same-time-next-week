@@ -291,7 +291,6 @@ a { color: var(--ink-fg); }
   box-shadow: 0 0 0 2px var(--sticker-edge), 0 1px 3px 1px rgba(40, 25, 10, .22);
 }
 .tag.give { background: var(--give); color: var(--on-ink); }
-.tag.solo { background: var(--sun); color: #2A2008; }
 .tag.signup { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--btn-line); }
 .tag.pick { background: transparent; color: var(--pick); box-shadow: inset 0 0 0 1.5px var(--pick); }
 .tag.city { background: var(--surface-2); color: var(--fg); box-shadow: none; }
@@ -449,8 +448,6 @@ a { color: var(--ink-fg); }
 .wf { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
 .wf legend { font-weight: 700; margin-bottom: 8px; padding: 0; }
 .wf .chips { display: flex; flex-wrap: wrap; gap: 8px 7px; }
-.check { display: flex; align-items: center; gap: 8px; font-size: 14.5px; margin-bottom: 18px; cursor: pointer; }
-.check input { width: 18px; height: 18px; accent-color: var(--ink); }
 .sugg { border-top: 2px dashed var(--line); padding: 14px 0 4px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .sugg h4 { margin: 0; font-size: 17px; line-height: 1.3; }
 .sugg p { margin: 0; color: var(--muted); font-size: 14px; }
@@ -683,14 +680,14 @@ a { color: var(--ink-fg); }
   var marks = sget('marks', {}) || {};
 
   var VIEWS = ['week', 'volunteer'];
-  function blankFilters() { return { cats: {}, free: false, solo: false, show: false, weeknight: false, weekend: false }; }
+  function blankFilters() { return { cats: {}, free: false, show: false, weeknight: false, weekend: false }; }
   var state = { city: sget('city', 'durham'), view: 'week', span: 7, wday: null, f: blankFilters(), calSel: TODAY, calMonth: null };
   if (state.city === 'both') state.city = 'all'; // saved before Chapel Hill & Carrboro was added
   if (!CITY[state.city]) state.city = 'durham';
 
   function inCity(e) { return state.city === 'all' || e.city === state.city; }
   function catCount() { return Object.keys(state.f.cats).length; }
-  function anyFilter() { var f = state.f; return catCount() || f.free || f.solo || f.show || f.weeknight || f.weekend || !!state.q; }
+  function anyFilter() { var f = state.f; return catCount() || f.free || f.show || f.weeknight || f.weekend || !!state.q; }
   function matchesQuery(e) {
     if (!state.q) return true;
     var hay = [e.title, e.short, e.venue, e.area, e.address, e.description, GL[group(e)], e.isClass ? 'class classes workshop' : ''].join(' ').toLowerCase();
@@ -715,7 +712,6 @@ a { color: var(--ink-fg); }
     if (catCount() && !inCats(e)) return false;
     if (!matchesQuery(e)) return false;
     if (f.free && !e.free) return false;
-    if (f.solo && !e.solo) return false;
     if (f.show && e.entry !== 'show') return false;
     if (f.weeknight || f.weekend) {
       var dow = parse(k).getDay();
@@ -813,7 +809,6 @@ a { color: var(--ink-fg); }
       : '<span class="tag">' + esc(GL[group(e)]) + '</span>';
     if (e.entry === 'signup') h += '<span class="tag signup">Sign up first</span>';
     if (e.entry === 'join' && !inCards) h += '<span class="tag signup">Join first</span>';
-    if (e.solo) h += '<span class="tag solo">Good to go alone</span>';
     if (e.pick) h += '<span class="tag pick">' + I.star + 'Top pick</span>';
     return h;
   }
@@ -1318,13 +1313,12 @@ a { color: var(--ink-fg); }
   }
   function openSubscribe() { subFeed = null; openModal(subscribeHtml(), 'Sync to your calendar'); }
 
-  var wiz = { days: {}, cats: {}, solo: true }, lastSugg = {};
+  var wiz = { days: {}, cats: {} }, lastSugg = {};
   function suggestions() {
     var end = addDays(TODAY, 42), out = [], used = {}, scored = [];
     var dayKeys = Object.keys(wiz.days), catKeys = Object.keys(wiz.cats);
     EVENTS.forEach(function (e) {
       if (e.kind === 'program' || !inCity(e)) return;
-      if (wiz.solo && !e.solo) return;
       if (catKeys.length && !wiz.cats[group(e)]) return;
       var occ = (e.occ || []).filter(function (k) { return k >= TODAY && k <= end && (!dayKeys.length || wiz.days[parse(k).getDay()]); });
       if (occ.length < 2) return;
@@ -1350,7 +1344,7 @@ a { color: var(--ink-fg); }
     }).join('');
   }
   function openWizard() {
-    wiz = { days: {}, cats: {}, solo: true };
+    wiz = { days: {}, cats: {} };
     var h = '<h2 tabindex="-1">Help me choose</h2><p class="lede">Pick what works for you and get three regular things to try in ' + esc(CITY[state.city]) + '. Going back to the same thing is how strangers turn into friends.</p>' +
       '<fieldset class="wf"><legend>Which days usually work?</legend><div class="chips">' + [1, 2, 3, 4, 5, 6, 0].map(function (i) {
         return '<button type="button" class="fchip" data-wday="' + i + '" aria-pressed="false">' + DOW[i] + '</button>';
@@ -1358,7 +1352,7 @@ a { color: var(--ink-fg); }
       '<fieldset class="wf"><legend>What sounds good?</legend><div class="chips">' + GROUPS.map(function (g) {
         return '<button type="button" class="fchip' + (g[0] === 'volunteer' ? ' give' : '') + '" data-wcat="' + g[0] + '" aria-pressed="false">' + esc(g[1]) + '</button>';
       }).join('') + '</div></fieldset>' +
-      '<label class="check"><input type="checkbox" id="wizSolo" checked> Only things that are easy to go to alone</label><div id="wizOut" aria-live="polite">' + wizOutHtml() + '</div>';
+      '<div id="wizOut" aria-live="polite">' + wizOutHtml() + '</div>';
     openModal(h, 'Help me choose');
   }
 
@@ -1503,7 +1497,6 @@ a { color: var(--ink-fg); }
     if (ev.target && ev.target.id === 'q') { state.q = ev.target.value.trim(); renderView(); }
   });
   document.addEventListener('change', function (ev) {
-    if (ev.target && ev.target.id === 'wizSolo') { wiz.solo = ev.target.checked; $('wizOut').innerHTML = wizOutHtml(); }
   });
   document.addEventListener('keydown', function (ev) {
     if (!modalOpen) return;
