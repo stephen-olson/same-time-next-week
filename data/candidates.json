@@ -1,1 +1,88 @@
-[]
+[
+  {
+    "id": "d-irish-learning-jam",
+    "city": "durham",
+    "kind": "event",
+    "entry": "show",
+    "tier": "regular",
+    "title": "Irish learning jam · High Strung (Blacknall Church)",
+    "short": "Irish learning jam",
+    "category": "music",
+    "recurrence": {
+      "type": "weekly",
+      "days": [
+        "Tue"
+      ]
+    },
+    "start": "18:30",
+    "end": "20:00",
+    "venue": "Blacknall Memorial Presbyterian Church (Community Room)",
+    "address": "1902 Perry St, Durham, NC 27705",
+    "geo": [
+      36.007629,
+      -78.921052
+    ],
+    "cost": "Free",
+    "description": "Phrase-by-phrase Irish tune learning session hosted by High Strung Violins & Guitars—builds a shared repertoire of jigs, reels and waltzes.",
+    "howToJoin": "Just show up with your acoustic instrument (or join the Google Group linked on High Strung's page).",
+    "firstTime": "Best if you're comfortable playing G, D and A major on fiddle, guitar, mandolin, flute or tin whistle. New tunes are taught slowly each week.",
+    "url": "https://www.highstrungdurham.com/learning-jams.html",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Established Durham music shop (High Strung), free weekly learning jam built explicitly for newcomers; kept in candidates pending quick confirmation of 2026 activity since the webpage footer says 2025."
+  },
+  {
+    "id": "d-country-honkytonk-jam",
+    "city": "durham",
+    "kind": "event",
+    "entry": "show",
+    "tier": "regular",
+    "title": "Classic country & honky tonk jam · High Strung (Blacknall Church)",
+    "short": "Classic country jam",
+    "category": "music",
+    "recurrence": {
+      "type": "weekly",
+      "days": [
+        "Tue"
+      ]
+    },
+    "start": "20:30",
+    "end": "22:00",
+    "venue": "Blacknall Memorial Presbyterian Church (Community Room)",
+    "address": "1902 Perry St, Durham, NC 27705",
+    "geo": [
+      36.007629,
+      -78.921052
+    ],
+    "cost": "Free",
+    "description": "Weekly classic country and honky tonk jam hosted by High Strung Violins & Guitars—all skill levels, chord charts provided and explained.",
+    "howToJoin": "Just show up with an acoustic instrument or come to sing; bring a phone/tablet for shared chord charts.",
+    "firstTime": "All skill levels welcome, singers and instrumentalists alike, with an upright piano on site and chord charts explained.",
+    "url": "https://www.highstrungdurham.com/learning-jams.html",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Established Durham music shop, free weekly newcomer-friendly jam with chord charts provided; kept in candidates pending confirmation of 2026 activity."
+  },
+  {
+    "id": "c-saturday-birding-brumley",
+    "city": "chapelhill",
+    "kind": "event",
+    "entry": "signup",
+    "tier": "confirmed",
+    "title": "Saturday birding hike · Brumley North Nature Preserve",
+    "short": "Brumley birding hike",
+    "category": "fitness",
+    "dates": [
+      "2026-12-05"
+    ],
+    "start": "08:30",
+    "end": "11:00",
+    "venue": "Brumley North Nature Preserve (Triangle Land Conservancy)",
+    "address": "3620 Old State Hwy 10, Chapel Hill, NC 27514",
+    "cost": "Free",
+    "description": "Free guided morning birding walk at Triangle Land Conservancy's Brumley North Preserve in Chapel Hill.",
+    "howToJoin": "Register free on the Triangle Land Conservancy event page.",
+    "firstTime": "All birding experience levels welcome; bring binoculars if you have them and wear trail shoes.",
+    "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Established local conservation nonprofit (TLC), recurring monthly-style Saturday birding series (#7), free, verified live via TLC's events API for Dec 5, 2026."
+  }
+]

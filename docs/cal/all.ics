@@ -8544,19 +8544,19 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6001 Turkey Farm Rd, Chape
  dary entrance":geo:35.991298,-79.048079
 END:VEVENT
 BEGIN:VEVENT
-UID:c-speed-hike-20261128@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261128T090000
-DTEND;TZID=America/New_York:20261128T110000
+UID:c-speed-hike-20261226@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T110000
 SUMMARY:Speed hike · Johnston Mill Preserve
 LOCATION:Johnston Mill Preserve\, main entrance\, 2713 Mt Sinai Rd\, Chapel
   Hill\, NC 27514
 DESCRIPTION:Guided brisk hike of about 3 miles led by a Triangle Land Conse
  rvancy trail guide\, a social way to start Saturday.\n\nSaturday\; about 3
   miles at a 20 minute per mile pace\n\nHow to join: Register free on the e
- vent page\n\nhttps://triangleland.org/event/speed-hike-at-johnston-mill-7\
+ vent page\n\nhttps://triangleland.org/event/speed-hike-at-johnston-mill-8\
  n\nListed on Same Time Next Week.
-URL:https://triangleland.org/event/speed-hike-at-johnston-mill-7
+URL:https://triangleland.org/event/speed-hike-at-johnston-mill-8
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2713 Mt Sinai Rd, Chapel H
  ill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Johnston Mill Preserve, main ent
  rance":geo:35.996076,-79.053874
@@ -12371,5 +12371,460 @@ URL:https://shepherds-table.org/volunteer/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
   of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20261201@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20261208@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20261215@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20261222@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20261229@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20270105@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-blues-jam-blue-note-20270112@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T220000
+SUMMARY:Tuesday night blues jam · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
+ angle Blues Society—bring your instrument to sit in or grab dinner and l
+ isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
+ ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
+ t (or come just to listen).\n\nBefore you go: First-come seating fills up\
+ ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
+ leblues.com/\n\nListed on Same Time Next Week.
+URL:https://www.triangleblues.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261125@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261125T190000
+DTEND;TZID=America/New_York:20261125T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261202@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261209@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261223@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20261230@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20270106@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20270113@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20261130@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261130T200000
+DTEND;TZID=America/New_York:20261201T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20261207@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261207T200000
+DTEND;TZID=America/New_York:20261208T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20261214@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261214T200000
+DTEND;TZID=America/New_York:20261215T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20261221@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261221T200000
+DTEND;TZID=America/New_York:20261222T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20261228@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261228T200000
+DTEND;TZID=America/New_York:20261229T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20270104@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270104T200000
+DTEND;TZID=America/New_York:20270105T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20270111@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270111T200000
+DTEND;TZID=America/New_York:20270112T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-improv-level-1-20270106@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T213000
+SUMMARY:Improv Level 1 · My Muses (7 weeks)
+LOCATION:My Muses\, 201-A E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Beginner intro to long-form improv with Black Sheep Comedy—le
+ arn scene work\, listening and group play with the same cohort each week.\
+ n\nFirst session shown\; runs 7 Wednesdays through Feb 17 (early-bird pric
+ ing available)\n\nHow to join: Register online on the Black Sheep Comedy c
+ lasses page before the Jan 6 start date.\n\nBefore you go: Spots are limit
+ ed\; check availability on the Black Sheep Comedy classes page.\n\nhttps:/
+ /www.blacksheepcomedy.com/classes\n\nListed on Same Time Next Week.
+URL:https://www.blacksheepcomedy.com/classes
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="201-A E Main St, Carrboro,
+  NC 27510";X-APPLE-RADIUS=70;X-TITLE="My Muses":geo:35.910887,-79.069982
+END:VEVENT
+BEGIN:VEVENT
+UID:c-sketch-level-1-20270105@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T213000
+SUMMARY:Sketch comedy writing Level 1 · The ArtsCenter (7 weeks)
+LOCATION:The ArtsCenter\, 400 Roberson St\, Carrboro\, NC 27510
+DESCRIPTION:Beginner comedy-writing workshop with Black Sheep Comedy coveri
+ ng sketch structure\, premises and characters alongside a supportive group
+ .\n\nFirst session shown\; runs 7 Tuesdays through Feb 16 (early-bird pric
+ ing available)\n\nHow to join: Register online on the Black Sheep Comedy c
+ lasses page before the Jan 5 start date.\n\nBefore you go: Spots are limit
+ ed\; check availability on the Black Sheep Comedy classes page.\n\nhttps:/
+ /www.blacksheepcomedy.com/classes\n\nListed on Same Time Next Week.
+URL:https://www.blacksheepcomedy.com/classes
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 Roberson St, Carrboro,
+  NC 27510";X-APPLE-RADIUS=70;X-TITLE="The ArtsCenter":geo:35.909829,-79.07
+ 0122
 END:VEVENT
 END:VCALENDAR

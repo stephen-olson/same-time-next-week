@@ -1,0 +1,36 @@
+name: Verify build and tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "build.py"
+      - "template.html"
+      - "data/events.json"
+      - "tools/snapshot.py"
+      - "tests/**"
+      - "config.json"
+  pull_request:
+    paths:
+      - "build.py"
+      - "template.html"
+      - "data/events.json"
+      - "tools/snapshot.py"
+      - "tests/**"
+      - "config.json"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and lint (to temp dir)
+        run: TZ=America/New_York python3 -I build.py --out "$RUNNER_TEMP/site-check" --lint
+
+      - name: Run automated test suite
+        run: python3 -m unittest discover -s tests -v

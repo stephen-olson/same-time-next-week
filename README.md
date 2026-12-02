@@ -16,6 +16,8 @@ Things to do with people in Durham, Raleigh, and Chapel Hill & Carrboro, NC: jam
 | `tools/snapshot.py` | Saves the date and time lines from each organizer page for the weekly check. |
 | `.github/workflows/daily-rebuild.yml` | Rebuilds the site every morning so dates roll forward on their own, even if the weekly check doesn't run. No Claude usage. |
 | `.github/workflows/page-snapshots.yml` | Runs `tools/snapshot.py` on Monday evening (with a backup run early Tuesday) and saves the results on the `snapshots` branch. |
+| `.github/workflows/verify.yml` | Builds and runs `tests/test_site.py` on pushes and PRs. |
+| `print/corkboard-flyer.pdf` | Ready-to-print US Letter corkboard flyer with a verified QR code for coffee shops, libraries, and community boards. |
 
 ## Build
 

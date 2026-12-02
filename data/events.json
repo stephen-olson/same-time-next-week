@@ -6811,7 +6811,7 @@
       "category": "fitness",
       "solo": true,
       "dates": [
-        "2026-11-28"
+        "2026-12-26"
       ],
       "start": "09:00",
       "end": "11:00",
@@ -6822,9 +6822,9 @@
       "description": "Guided brisk hike of about 3 miles led by a Triangle Land Conservancy trail guide, a social way to start Saturday.",
       "howToJoin": "Register free on the event page",
       "firstTime": "Pre-registration is required. Bring a full water bottle and wear shoes that handle rocks and roots.",
-      "url": "https://triangleland.org/event/speed-hike-at-johnston-mill-7",
-      "evidence": "triangleland.org/event/speed-hike-at-johnston-mill-7: 'November 28 @ 9:00 am - 11:00 am, FREE... goal pace of 20 minutes per mile for about 3 miles... preregistration is required'; Event Categories: Exercise, Health, Hike, Social (checked Nov 17, 2026)",
-      "lastChecked": "2026-11-24",
+      "url": "https://triangleland.org/event/speed-hike-at-johnston-mill-8",
+      "evidence": "triangleland.org/wp-json/tribe/events/v1/events: Speed Hike at Johnston Mill, Sat Dec 26, 2026, 9:00-11:00am, Johnston Mill Main Entrance (Chapel Hill), Free (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.996076,
         -79.053874
@@ -8552,6 +8552,171 @@
       "url": "https://chapelhill.porchcommunities.org/get-involved/volunteer",
       "evidence": "chapelhill.porchcommunities.org/get-involved/volunteer: 'from working in our free market to hosting a food drive' with live volunteer shifts linked via pointapp.org/orgs/4680.",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "d-blues-jam-blue-note",
+      "city": "durham",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "title": "Tuesday night blues jam · The Blue Note Grill",
+      "short": "Tuesday blues jam",
+      "category": "music",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Tue"
+        ]
+      },
+      "start": "19:00",
+      "end": "22:00",
+      "timeNote": "Sign-ups start around 6pm; backline amps, drum kit and PA provided",
+      "venue": "The Blue Note Grill",
+      "address": "709 Washington St, Durham, NC 27701",
+      "geo": [
+        36.003863,
+        -78.903094
+      ],
+      "cost": "Free",
+      "description": "Durham's long-running weekly open blues jam hosted with the Triangle Blues Society—bring your instrument to sit in or grab dinner and listen.",
+      "howToJoin": "Just show up and put your name on the jam sign-up list (or come just to listen).",
+      "firstTime": "Amps, drums and PA are provided—just bring your instrument or sticks. Arrive around 6pm if you want a good table before the music starts.",
+      "url": "https://www.triangleblues.com/",
+      "verifyNote": "First-come seating fills up; check Triangle Blues Society around holiday weeks.",
+      "evidence": "triangleblues.com lists 'Weekly Tuesday Night Blues Jam at Blue Note Grill' with live Dec 1, 2026 date; thebluenotegrill.com confirms weekly Tuesdays 7-10pm, no cover, backline provided (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "d-bretts-open-mic",
+      "city": "durham",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "title": "Brett's open mic · The Blue Note Grill",
+      "short": "Brett's open mic",
+      "category": "music",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Wed"
+        ]
+      },
+      "start": "19:00",
+      "end": "22:00",
+      "timeNote": "Hosted by Brett Chambers; backline provided, first-come seating",
+      "venue": "The Blue Note Grill",
+      "address": "709 Washington St, Durham, NC 27701",
+      "geo": [
+        36.003863,
+        -78.903094
+      ],
+      "cost": "$5 at the door",
+      "description": "A 25-year Durham institution—weekly acoustic, soul, R&B and variety open mic hosted by Brett Chambers with a warm neighborhood crowd.",
+      "howToJoin": "Pay $5 at the door; sign up when you arrive if you'd like to play, or come just to watch.",
+      "firstTime": "Backline is provided and beginners are welcome. Seating is first-come, first-served, so arrive early if you want dinner and a table.",
+      "url": "https://www.thebluenotegrill.com/events",
+      "verifyNote": "Check The Blue Note Grill calendar around holiday weeks.",
+      "evidence": "thebluenotegrill.com Brett's Open Mic: weekly Wednesdays 7-10pm, $5 cover, backline provided, hosted by Brett Chambers (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-open-mic-speakeasy",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "title": "Carrboro open mic · Speakeasy",
+      "short": "Carrboro open mic",
+      "category": "music",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Mon"
+        ]
+      },
+      "start": "20:00",
+      "end": "01:00",
+      "timeNote": "Sign-ups start at 7:30pm; music, poetry, comedy and storytelling until 1am",
+      "venue": "Speakeasy Carrboro",
+      "address": "100 E Main St, Carrboro, NC 27510",
+      "geo": [
+        35.910254,
+        -79.072191
+      ],
+      "cost": "Free",
+      "description": "Weekly neighborhood open mic in downtown Carrboro hosted by John Pardue, welcoming local musicians, songwriters, poets and comedians.",
+      "howToJoin": "Just show up—put your name on the sign-up list starting at 7:30pm, or come grab a drink and listen.",
+      "firstTime": "All experience levels are welcome and the crowd is encouraging. Sign-up opens 30 minutes before the 8pm start.",
+      "url": "https://www.speakeasycarrboro.com/events/open-mic-night/",
+      "verifyNote": "Check Speakeasy's calendar on holiday Mondays.",
+      "evidence": "speakeasycarrboro.com/events/open-mic-night/: Every Monday, sign-ups 7:30pm, 8:00pm-1:00am, free, hosted by John Pardue; lists live dates Dec 14, Dec 21, Dec 28, 2026 (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-improv-level-1",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "isClass": true,
+      "multi": true,
+      "title": "Improv Level 1 · My Muses (7 weeks)",
+      "short": "Improv Level 1",
+      "category": "comedy",
+      "dates": [
+        "2027-01-06"
+      ],
+      "start": "18:30",
+      "end": "21:30",
+      "schedule": "Wednesdays, Jan 6–Feb 17, 2027, 6:30–9:30pm (7 weeks)",
+      "timeNote": "First session shown; runs 7 Wednesdays through Feb 17 (early-bird pricing available)",
+      "venue": "My Muses",
+      "address": "201-A E Main St, Carrboro, NC 27510",
+      "geo": [
+        35.910887,
+        -79.069982
+      ],
+      "cost": "$200 early bird ($225 regular) for 7 weeks",
+      "description": "Beginner intro to long-form improv with Black Sheep Comedy—learn scene work, listening and group play with the same cohort each week.",
+      "howToJoin": "Register online on the Black Sheep Comedy classes page before the Jan 6 start date.",
+      "firstTime": "Built for total beginners—no theater or comedy background needed. You meet with the same small group every Wednesday for seven weeks.",
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "verifyNote": "Spots are limited; check availability on the Black Sheep Comedy classes page.",
+      "evidence": "blacksheepcomedy.com/classes: Improv Level 1: Intro to Long-Form, 7 weeks, 3 hours, $225 ($200 early bird), starts Jan 6, 2027, Wednesdays @ 6:30 PM at My Muses (201-A E Main St, Carrboro), Register & More Info open (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-sketch-level-1",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "isClass": true,
+      "multi": true,
+      "title": "Sketch comedy writing Level 1 · The ArtsCenter (7 weeks)",
+      "short": "Sketch Level 1",
+      "category": "comedy",
+      "dates": [
+        "2027-01-05"
+      ],
+      "start": "18:30",
+      "end": "21:30",
+      "schedule": "Tuesdays, Jan 5–Feb 16, 2027, 6:30–9:30pm (7 weeks)",
+      "timeNote": "First session shown; runs 7 Tuesdays through Feb 16 (early-bird pricing available)",
+      "venue": "The ArtsCenter",
+      "address": "400 Roberson St, Carrboro, NC 27510",
+      "geo": [
+        35.909829,
+        -79.070122
+      ],
+      "cost": "$200 early bird ($225 regular) for 7 weeks",
+      "description": "Beginner comedy-writing workshop with Black Sheep Comedy covering sketch structure, premises and characters alongside a supportive group.",
+      "howToJoin": "Register online on the Black Sheep Comedy classes page before the Jan 5 start date.",
+      "firstTime": "Designed for newcomers to sketch writing—bring a notebook or laptop and expect lots of friendly group table-reads.",
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "verifyNote": "Spots are limited; check availability on the Black Sheep Comedy classes page.",
+      "evidence": "blacksheepcomedy.com/classes: Sketch Level 1: Intro to Comedy Writing, 7 weeks, 3 hours, $225 ($200 early bird), starts Jan 5, 2027, Tuesdays @ 6:30 PM at The ArtsCenter (400 Roberson St, Carrboro), Register & More Info open (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
     }
   ]
 }
