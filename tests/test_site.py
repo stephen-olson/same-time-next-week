@@ -410,6 +410,25 @@ class TestClientJS(unittest.TestCase):
         for (const l of folded.split('\r\n')) {
           assert(Buffer.byteLength(l, 'utf8') <= 75, 'line exceeded 75 bytes: ' + l);
         }
+        // Multi-week class priceTag formatting
+        function priceTag(e) {
+          var c = e.costShort || '', tag = '';
+          if (/^free\b/i.test(c)) tag = 'Free';
+          else {
+            var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
+            if (m) tag = m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '');
+          }
+          if (e.multi) {
+            var wm = ((e.costShort || '') + ' ' + (e.rtext || '')).match(/\b(\d+)\s*weeks?\b/i);
+            var wks = wm ? wm[1] + ' wks' : 'multi-week';
+            return tag ? tag + ' (' + wks + ')' : wks;
+          }
+          return tag;
+        }
+        assert.strictEqual(priceTag({ costShort: '$384.50 for 10 weeks', multi: true }), '$384.50 (10 wks)');
+        assert.strictEqual(priceTag({ costShort: '$200 early bird', rtext: 'Tuesdays, 7 weeks', multi: true }), '$200 (7 wks)');
+        assert.strictEqual(priceTag({ costShort: '$230', rtext: 'Two sections', multi: true }), '$230 (multi-week)');
+        assert.strictEqual(priceTag({ costShort: 'Free' }), 'Free');
         console.log('Node JS tests passed.');
         """
         res = subprocess.run(["node", "-e", script], cwd=str(ROOT), check=True, capture_output=True, text=True)

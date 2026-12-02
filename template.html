@@ -192,7 +192,8 @@ a { color: var(--ink-fg); }
 }
 
 /* Day groups and notched paper tickets */
-.day { margin-top: 28px; }
+.day { margin-top: 26px; }
+.day + .day { padding-top: 22px; border-top: 1.5px dashed var(--board-line); }
 #view > .day:first-child { margin-top: 14px; }
 .dayhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; padding-bottom: 10px; }
 .dayhead h2 {
@@ -205,13 +206,14 @@ a { color: var(--ink-fg); }
   box-shadow: 0 1px 2px rgba(90, 20, 10, .38);
 }
 .dayhead .sub { color: var(--board-muted); font-size: 14.5px; font-weight: 700; }
+.dayhead .daycnt { margin-left: auto; color: var(--board-muted); font-size: 13px; font-weight: 700; opacity: .82; }
 .dayhead .hol, .hol { color: var(--hol); font-weight: 700; font-size: 13.5px; }
 .none { color: var(--board-muted); padding: 4px 0; margin: 0; font-weight: 500; }
 .items { display: flex; flex-direction: column; gap: 10px; }
 .row {
   --stub-w: 58px;
   position: relative; isolation: isolate; min-width: 0; cursor: pointer; color: var(--fg);
-  display: grid; grid-template-columns: minmax(0, 1fr) var(--stub-w); grid-template-areas: "time go" "main go"; align-items: start; align-content: start;
+  display: grid; grid-template-columns: minmax(0, 1fr) var(--stub-w); grid-template-rows: auto 1fr; grid-template-areas: "time go" "main go"; align-items: start;
 }
 .row::before {
   content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 4px;
@@ -225,7 +227,7 @@ a { color: var(--ink-fg); }
 .row::after { content: ""; position: absolute; top: 9px; bottom: 9px; right: calc(var(--stub-w) - 1px); border-left: 2px dashed var(--perf); pointer-events: none; }
 .row:hover::before { background-color: var(--hover); box-shadow: var(--lift-hover), inset 0 0 0 1px var(--paper-edge); }
 .row .time {
-  grid-area: time; padding: 12px 12px 0 14px; color: var(--ink-fg);
+  grid-area: time; padding: 11px 12px 0 14px; color: var(--ink-fg);
   font-family: var(--f-display); font-weight: 800; font-size: 16px; line-height: 1.1; letter-spacing: .05em; text-transform: uppercase; font-variant-numeric: tabular-nums;
 }
 .row .time .d { display: inline; }
@@ -233,12 +235,11 @@ a { color: var(--ink-fg); }
 .row .time .ended-lbl { color: var(--muted); font-family: var(--f-body); font-size: 11.5px; font-weight: 700; letter-spacing: 0; text-transform: none; margin-left: 6px; }
 .row.ended { opacity: .66; }
 .row.ended:hover { opacity: .92; }
-.row .main { grid-area: main; display: block; width: 100%; min-width: 0; border: 0; background: none; padding: 4px 12px 12px 14px; text-align: left; cursor: pointer; color: inherit; }
+.row .main { grid-area: main; display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0; border: 0; background: none; padding: 4px 12px 11px 14px; text-align: left; cursor: pointer; color: inherit; }
 .row .main:focus-visible { outline-offset: -2px; border-radius: 4px; }
-.row .title { display: block; font-weight: 700; font-size: 16px; line-height: 1.3; text-wrap: pretty; }
-.row .title .tsep { color: var(--muted); font-weight: 400; }
-.row .title .tplace { color: var(--fg-place); font-weight: 500; }
-.row .meta { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.4; margin-top: 4px; }
+.row .title { display: block; font-weight: 700; font-size: 15.5px; line-height: 1.28; text-wrap: pretty; }
+.row .title .tplace { display: block; color: var(--fg-place); font-size: 13.5px; font-weight: 500; line-height: 1.32; margin-top: 2px; }
+.row .meta { display: block; color: var(--muted); font-size: 13px; line-height: 1.38; margin-top: auto; padding-top: 6px; }
 .row .gobtn { grid-area: go; align-self: center; justify-self: center; }
 .row.give::before {
   background-color: var(--give-paper);
@@ -271,13 +272,9 @@ a { color: var(--ink-fg); }
 }
 .latersec .monthlbl:first-of-type { margin-top: 10px; }
 
-/* Wider screens: day columns align strictly on the top baseline; other lists use a responsive grid. */
+/* Wider screens: full-width chronological day sections, each with a balanced 3-column ticket grid. */
 @media (min-width: 720px) {
-  #view .items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px 18px; }
-  #view .day .items { display: flex; flex-direction: column; gap: 10px; }
-  #view:has(> .day) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 0 28px; align-items: start; }
-  #view > .day, #view > .day:first-child { min-width: 0; margin-top: 0; padding-top: 24px; }
-  #view > .empty-state, #view > .more-wrap, #view > .latersec, #view > .suggest { grid-column: 1 / -1; }
+  #view .items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px 18px; align-items: stretch; }
   .dayhead h2 { font-size: 34px; }
 }
 
@@ -320,8 +317,7 @@ a { color: var(--ink-fg); }
 .card { padding: 22px 18px 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; cursor: pointer; }
 .card:hover::before { background: var(--hover); box-shadow: var(--lift-hover), inset 0 0 0 1px var(--paper-edge); }
 .card h3 { margin: 2px 0 0; font-size: 17px; line-height: 1.28; }
-.card h3 .tsep { color: var(--muted); font-weight: 400; }
-.card h3 .tplace { color: var(--fg-place); font-weight: 500; }
+.card h3 .tplace { display: block; color: var(--fg-place); font-size: 14px; font-weight: 500; line-height: 1.32; margin-top: 2px; }
 .card .sched { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
 .card .cactions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
 .empty-state { margin-top: 26px; padding: 26px 24px 24px; }
@@ -334,9 +330,9 @@ a { color: var(--ink-fg); }
 .suggest p { margin: 0; color: var(--fg); font-size: 14.5px; max-width: 60ch; }
 
 /* Detail sheet: a flyer taped to the board */
-.modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--scrim); padding: 20px; }
+.modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--scrim); padding: 16px; }
 .sheet {
-  position: relative; background-color: var(--paper); color: var(--fg); width: min(600px, 100%); max-height: 100%; overflow: auto; overflow-wrap: break-word; border-radius: 4px; box-shadow: var(--shadow); padding: 32px 26px 24px;
+  position: relative; background-color: var(--paper); color: var(--fg); width: min(600px, 100%); max-height: min(92vh, 92dvh); overflow: auto; overflow-wrap: break-word; border-radius: 4px; box-shadow: var(--shadow); padding: 28px 24px 22px;
   background-image:
     linear-gradient(var(--paper) 30%, rgba(255, 253, 247, 0)),
     linear-gradient(rgba(255, 253, 247, 0), var(--paper) 70%),
@@ -539,10 +535,11 @@ a { color: var(--ink-fg); }
     var i = String(s || '').indexOf(' · ');
     return i < 0 ? { name: String(s || ''), place: '' } : { name: s.slice(0, i), place: s.slice(i + 3) };
   }
-  function titleHtml(s) {
-    var p = splitTitle(s);
-    if (!p.place) return esc(p.name);
-    return '<span class="tname">' + esc(p.name) + '</span><span class="tsep">\u00a0· </span><span class="tplace">' + esc(p.place) + '</span>';
+  function titleHtml(e, prefix) {
+    var p = splitTitle(e.title);
+    var place = p.place || e.venue || '';
+    return '<span class="tname">' + (prefix || '') + esc(p.name) + '</span>' +
+      (place ? '<span class="tplace">' + esc(place) + '</span>' : '');
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : null; }
   function hm(t) { var p = t.split(':').map(Number); return { h: p[0], m: p[1] || 0 }; }
@@ -604,6 +601,33 @@ a { color: var(--ink-fg); }
   var state = { city: sget('city', 'durham'), view: 'week', span: 7, showLater: false, cats: {} };
   if (state.city === 'both') state.city = 'all';
   if (!CITY[state.city]) state.city = 'durham';
+  (function readQuery() {
+    try {
+      var q = new URLSearchParams(location.search);
+      var qc = q.get('city');
+      if (qc && CITY[qc]) state.city = qc;
+      var qt = q.get('topic');
+      if (qt) {
+        qt.split(',').forEach(function (t) {
+          t = t.trim();
+          if (GL[t]) state.cats[t] = true;
+        });
+      }
+    } catch (err) { /* ignore */ }
+  })();
+  function syncUrl() {
+    try {
+      var q = new URLSearchParams();
+      if (state.city && state.city !== 'durham') q.set('city', state.city);
+      var ks = Object.keys(state.cats).sort();
+      if (ks.length) q.set('topic', ks.join(','));
+      var qs = q.toString();
+      var next = location.pathname + (qs ? '?' + qs : '') + (location.hash || '');
+      if (next !== location.pathname + location.search + location.hash) {
+        history.replaceState(history.state, '', next);
+      }
+    } catch (err) { /* ignore */ }
+  }
 
   function inCity(e) { return state.city === 'all' || e.city === state.city; }
   function catCount() { return Object.keys(state.cats).length; }
@@ -652,18 +676,26 @@ a { color: var(--ink-fg); }
   /* ---------- pieces ---------- */
   function priceTag(e) {
     var c = e.costShort || '';
-    if (/^free\b/i.test(c)) return 'Free';
-    var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
-    return m ? m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '') : '';
+    var tag = '';
+    if (/^free\b/i.test(c)) tag = 'Free';
+    else {
+      var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
+      if (m) tag = m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '');
+    }
+    if (e.multi) {
+      var wm = ((e.costShort || '') + ' ' + (e.rtext || '')).match(/\b(\d+)\s*weeks?\b/i);
+      var wks = wm ? wm[1] + ' wks' : 'multi-week';
+      return tag ? tag + ' (' + wks + ')' : wks;
+    }
+    return tag;
   }
   function metaLine(e) {
-    var bits = [], named = e.title.indexOf(' · ') >= 0;
+    var bits = [];
     if (state.city === 'all') {
       var place = e.area || CITY[e.city];
-      var hay = (named ? e.title : (e.venue || '')).toLowerCase();
+      var hay = ((e.title || '') + ' ' + (e.venue || '')).toLowerCase();
       if (place && hay.indexOf(place.toLowerCase()) < 0) bits.push(place);
     }
-    if (e.venue && !named) bits.push(e.venue);
     if (priceTag(e)) bits.push(priceTag(e));
     return bits.join(' · ');
   }
@@ -705,7 +737,7 @@ a { color: var(--ink-fg); }
       '<span class="time">' + (withDate ? '<span class="d">' + esc(shortDate(k)) + '</span>' : '') + esc(startText(e)) +
       (ended ? '<span class="ended-lbl">Earlier today</span>' : '') + '</span>' +
       '<button type="button" class="main" data-open="' + e.id + '" data-date="' + k + '">' +
-      '<span class="title">' + (e.philanthropy ? '<span class="gheart" title="Volunteering">' + I.heart + '</span>' : '') + titleHtml(e.title) + '</span>' +
+      '<span class="title">' + titleHtml(e, e.philanthropy ? '<span class="gheart" title="Volunteering">' + I.heart + '</span>' : '') + '</span>' +
       '<span class="meta">' + metaHtml(e) + '</span></button>' +
       goBtn(e, k) + '</div>';
   }
@@ -775,7 +807,8 @@ a { color: var(--ink-fg); }
       var label = d === 0 ? 'Today' : d === 1 ? 'Tomorrow' : DOW_LONG[x.getDay()];
       h += '<section class="day' + (d === 0 ? ' istoday' : '') + '" id="day-' + k + '" aria-label="' + esc(longDate(k)) + '"><div class="dayhead"><h2>' + label + '</h2><span class="sub">' +
         (d <= 1 ? DOW[x.getDay()] + ', ' : '') + MON[x.getMonth()] + ' ' + x.getDate() + '</span>' +
-        (HOL[k] ? '<span class="hol">' + esc(HOL[k]) + '</span>' : '') + '</div>';
+        (HOL[k] ? '<span class="hol">' + esc(HOL[k]) + '</span>' : '') +
+        (list.length ? '<span class="daycnt">' + list.length + (list.length === 1 ? ' event' : ' events') + '</span>' : '') + '</div>';
       h += list.length ? '<div class="items">' + list.map(function (e) { return rowHtml(e, k); }).join('') + '</div>'
         : '<p class="none">Nothing listed.</p>';
       h += '</section>';
@@ -809,7 +842,7 @@ a { color: var(--ink-fg); }
     var vlabel = VL[e.vtype || 'other'] || 'Community';
     return '<article class="card" data-open="' + e.id + '"><div class="tags"><span class="tag vcat">' + esc(vlabel) + '</span>' +
       (state.city === 'all' ? '<span class="tag city">' + esc(cityTag(e)) + '</span>' : '') + '</div>' +
-      '<h3>' + titleHtml(e.title) + '</h3><p class="sched">' + esc(e.rtext || '') + '</p>' +
+      '<h3>' + titleHtml(e) + '</h3><p class="sched">' + esc(e.rtext || '') + '</p>' +
       '<div class="cactions"><button type="button" class="btn sm primary" data-open="' + e.id + '">How to join</button>' +
       (url ? '<a class="btn sm" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="organizer-website" data-track-title="' + esc(e.short || e.title) + '">Website</a>' : '') +
       '</div></article>';
@@ -1062,7 +1095,8 @@ a { color: var(--ink-fg); }
     var tn = showTimeNote(e, whenText);
     if (tn) h += '<p class="timenote">' + esc(tn) + '</p>';
     if (k && HOL[k]) h += '<p class="holnote"><b>' + esc(HOL[k]) + '.</b> Groups sometimes change plans on holidays, so check the website first.</p>';
-    if (url && (e.kind === 'program' || e.entry === 'signup')) {
+    var hasTopCta = !!(url && (e.kind === 'program' || e.entry === 'signup'));
+    if (hasTopCta) {
       h += '<div class="joinrow"><a class="btn primary" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="sign-up"' + tt + '>' +
         (e.kind === 'program' ? 'How to join' : 'Sign up on their site') + I.ext + '</a></div>';
     }
@@ -1083,7 +1117,7 @@ a { color: var(--ink-fg); }
     h += '<dt>' + (e.entry === 'show' ? 'How it works' : 'How to join') + '</dt><dd>' + esc(e.howToJoin || 'Check the website') + '</dd></dl>';
     h += '<div class="actions">' +
       (!e.noMap && (e.address || e.venue) ? '<a class="btn" href="' + esc(mapsUrl(e)) + '" target="_blank" rel="noopener noreferrer" data-track="directions"' + tt + '>Directions</a>' : '') +
-      (url ? '<a class="btn" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="organizer-website"' + tt + '>Website</a>' : '') +
+      (url && !hasTopCta ? '<a class="btn" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="organizer-website"' + tt + '>Website</a>' : '') +
       '<button type="button" class="btn" data-share="' + e.id + '" data-date="' + (k || '') + '">Share</button></div>';
     if (e.verifyNote) h += '<div class="note"><b>Before you go:</b> ' + esc(e.verifyNote) + '</div>';
     if (k) {
@@ -1159,7 +1193,7 @@ a { color: var(--ink-fg); }
     } catch (err) { fallback(); }
   }
   function shareEvent(id, k) {
-    var e = EV[id], url = location.href.split('#')[0] + '#ev-' + id + (k ? '-' + compact(k) : '');
+    var e = EV[id], url = location.href.split(/[?#]/)[0] + '#ev-' + id + (k ? '-' + compact(k) : '');
     if (navigator.share && !D.preview) {
       navigator.share({ title: e.title, text: e.title + (k ? ' · ' + shortDate(k) : ''), url: url }).catch(function (err) {
         if (!err || err.name !== 'AbortError') copyText(url);
@@ -1172,6 +1206,7 @@ a { color: var(--ink-fg); }
     if (!CITY[c] || c === state.city) return;
     state.city = c;
     sset('city', c);
+    syncUrl();
     render();
   }
 
@@ -1197,6 +1232,7 @@ a { color: var(--ink-fg); }
       if (state.view === 'week') {
         ev.preventDefault();
         state.cats = {}; state.span = 7; state.showLater = false;
+        syncUrl();
         render();
         window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       }
@@ -1223,12 +1259,13 @@ a { color: var(--ink-fg); }
       if (!c) state.cats = {};
       else if (state.cats[c]) delete state.cats[c];
       else state.cats[c] = true;
+      syncUrl();
       renderFilters(); renderView();
       var nc = $('filters').querySelector('[data-cat="' + c + '"]');
       if (hadC && nc) nc.focus({ preventScroll: true });
       return;
     }
-    if ((b = t.closest('[data-clear]'))) { state.cats = {}; renderFilters(); renderView(); return; }
+    if ((b = t.closest('[data-clear]'))) { state.cats = {}; syncUrl(); renderFilters(); renderView(); return; }
     if ((b = t.closest('[data-span]'))) { state.span = +b.dataset.span; renderView(); return; }
     if ((b = t.closest('[data-later]'))) { state.showLater = true; renderView(); return; }
     if ((b = t.closest('[data-share]'))) { shareEvent(b.dataset.share, b.dataset.date || null); track('share', evName(b.dataset.share)); return; }
