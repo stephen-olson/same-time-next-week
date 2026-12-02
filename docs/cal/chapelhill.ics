@@ -557,28 +557,28 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  0212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
-UID:c-forest-ecology-hike-20261127@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261127T090000
-DTEND;TZID=America/New_York:20261127T113000
-SUMMARY:Fall forest ecology hike · Johnston Mill Preserve
-LOCATION:Johnston Mill Preserve\, secondary entrance\, 6001 Turkey Farm Rd\
- , Chapel Hill\, NC 27514
-DESCRIPTION:Guided 3 mile hike with Triangle Land Conservancy looking at fa
- ll forest habitats. A small group walk led by staff.\n\nFriday after Thank
- sgiving\; 3 mile moderate hike\n\nHow to join: Register free on the event 
- page\n\nhttps://triangleland.org/event/fall-forest-ecology-hike\n\nListed 
- on Same Time Next Week.
-URL:https://triangleland.org/event/fall-forest-ecology-hike
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6001 Turkey Farm Rd, Chape
- l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Johnston Mill Preserve, secon
- dary entrance":geo:35.991298,-79.048079
-END:VEVENT
-BEGIN:VEVENT
 UID:c-speed-hike-20261226@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T110000
+SUMMARY:Speed hike · Johnston Mill Preserve
+LOCATION:Johnston Mill Preserve\, main entrance\, 2713 Mt Sinai Rd\, Chapel
+  Hill\, NC 27514
+DESCRIPTION:Guided brisk hike of about 3 miles led by a Triangle Land Conse
+ rvancy trail guide\, a social way to start Saturday.\n\nSaturday\; about 3
+  miles at a 20 minute per mile pace\n\nHow to join: Register free on the e
+ vent page\n\nhttps://triangleland.org/event/speed-hike-at-johnston-mill-8\
+ n\nListed on Same Time Next Week.
+URL:https://triangleland.org/event/speed-hike-at-johnston-mill-8
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2713 Mt Sinai Rd, Chapel H
+ ill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Johnston Mill Preserve, main ent
+ rance":geo:35.996076,-79.053874
+END:VEVENT
+BEGIN:VEVENT
+UID:c-speed-hike-20270130@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T110000
 SUMMARY:Speed hike · Johnston Mill Preserve
 LOCATION:Johnston Mill Preserve\, main entrance\, 2713 Mt Sinai Rd\, Chapel
   Hill\, NC 27514

@@ -2825,24 +2825,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="707 N Person St, Raleigh,
  rk)":geo:35.789095,-78.634416
 END:VEVENT
 BEGIN:VEVENT
-UID:r-critical-mass-ride-20261127@same-time-next-week
-DTSTAMP:20261113T120000Z
-DTSTART;TZID=America/New_York:20261127T190000
-DTEND;TZID=America/New_York:20261127T203000
-SUMMARY:Critical Mass group ride · NC State Memorial Belltower
-LOCATION:Memorial Belltower\, NC State\, 2011 Hillsborough St\, Raleigh\, N
- C 27607
-DESCRIPTION:Raleigh's big monthly evening group ride. Any human-powered whe
- els are welcome: bikes\, scooters\, skateboards and skates.\n\nRolls at 7p
- m. It's dark by then\, so bring front and rear lights.\n\nHow to join: Jus
- t show up\n\nhttps://oaksandspokes.org/events/\n\nListed on Same Time Next
-  Week.
-URL:https://oaksandspokes.org/events/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2011 Hillsborough St, Rale
- igh, NC 27607";X-APPLE-RADIUS=70;X-TITLE="Memorial Belltower, NC State":ge
- o:35.78609,-78.662582
-END:VEVENT
-BEGIN:VEVENT
 UID:r-friday-game-night-quest-20261218@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T180000
@@ -3731,26 +3713,6 @@ URL:https://leela-nc.com/drop-in/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="309 N Boylan Ave, Raleigh,
   NC 27603";X-APPLE-RADIUS=70;X-TITLE="Leela Improv Theatre":geo:35.784333,
  -78.649091
-END:VEVENT
-BEGIN:VEVENT
-UID:r-yoga-in-the-park-20261130@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261130T173000
-DTEND;TZID=America/New_York:20261130T183000
-SUMMARY:Yoga in the Park · Dix Park
-LOCATION:Gipson Play Plaza\, Dorothea Dix Park\, 715 Biggs Dr\, Raleigh\, N
- C 27603
-DESCRIPTION:A weekly outdoor yoga flow on the Dix Park lawn\, free thanks t
- o park donors. A friendly way to start the week alongside other people fro
- m the neighborhood.\n\nMonday evening flow\, all levels. Bring a mat.\n\nH
- ow to join: Register on Eventbrite each week (recommended\; it also sends 
- weather cancellations)\n\nBefore you go: Check weather cancellation and wh
- ether the series continues in December\n\nhttps://www.dixpark.org/event/yo
- ga-park-0\n\nListed on Same Time Next Week.
-URL:https://www.dixpark.org/event/yoga-park-0
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="715 Biggs Dr, Raleigh, NC 
- 27603";X-APPLE-RADIUS=70;X-TITLE="Gipson Play Plaza, Dorothea Dix Park":ge
- o:35.766861,-78.654285
 END:VEVENT
 BEGIN:VEVENT
 UID:r-track-night-20261202@same-time-next-week

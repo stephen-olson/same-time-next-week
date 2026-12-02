@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import build  # noqa: E402
+import discover  # noqa: E402
 import snapshot  # noqa: E402
 
 
@@ -87,6 +88,26 @@ class TestBuild(unittest.TestCase):
         ld = json.loads(html[ld_start:ld_end].replace("<\\/", "</"))
         self.assertEqual(ld["@context"], "https://schema.org")
         self.assertGreater(len(ld["@graph"]), 10)
+        self.assertTrue((ROOT / "print" / "corkboard-flyer.pdf").exists())
+
+    def test_candidates_and_discover_helpers(self):
+        cands = json.loads((ROOT / "data" / "candidates.json").read_text(encoding="utf-8"))
+        self.assertIsInstance(cands, list)
+        for c in cands:
+            self.assertIn("whyItQualifies", c)
+            self.assertIn("id", c)
+            self.assertIn("url", c)
+        urls, titles = discover.existing_index()
+        self.assertGreater(len(urls), 50)
+        self.assertGreater(len(titles), 50)
+        self.assertEqual(discover.norm("Contra Dance! · Carrboro"), "contra dance carrboro")
+
+    def test_lint_structural_invariants(self):
+        events = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))["events"]
+        today = dt.date.today()
+        warns = build.lint_events(events, today, build.holidays([today.year - 1, today.year, today.year + 1]))
+        dupes = [w for w in warns if w.startswith("possible duplicate")]
+        self.assertEqual(dupes, [], f"duplicate listings detected: {dupes}")
 
 
 class TestSnapshot(unittest.TestCase):

@@ -93,7 +93,7 @@
       "description": "One of NC's largest community bands (100+ players); rehearsals are open to all with no audition. Weekly rehearsals with the same section-mates.",
       "howToJoin": "Email info@durhamband.org with your name and instrument, then bring instrument + music stand to a Thursday rehearsal",
       "url": "https://www.durhamband.org/",
-      "verifyNote": "No rehearsal is listed for Nov 26 (Thanksgiving); check before you go. You'll need a band instrument.",
+      "verifyNote": "Check rehearsal schedule around holiday weeks. You'll need a band instrument.",
       "lastChecked": "2026-11-24",
       "geo": [
         35.95695,
@@ -1011,7 +1011,7 @@
       "description": "Durham's oldest Toastmasters club (est. 1953): friendly public-speaking practice with the same members twice a month.",
       "howToJoin": "Visit as a guest (turn between Hot Dog House and Wendy's); contact via durhamtoastmasters.org",
       "url": "http://www.durhamtoastmasters.org/",
-      "verifyNote": "Upcoming meetings: Nov 17, Dec 1, Dec 15; check Jan 5. Another option is Bull City Toastmasters: 2nd and 4th Thursdays at 6:30pm, 245 NC-54 Ste 101 (hybrid).",
+      "verifyNote": "Check meeting schedule around holiday weeks. Another option is Bull City Toastmasters: 2nd and 4th Thursdays at 6:30pm, 245 NC-54 Ste 101 (hybrid).",
       "lastChecked": "2026-11-24",
       "geo": [
         36.021051,
@@ -1454,7 +1454,10 @@
       "geo": [
         35.986733,
         -78.927537
-      ]
+      ],
+      "hold": true,
+      "holdReason": "November date passed; watch The Scrap Exchange for next low-distraction night",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-bird-club-meeting",
@@ -2508,7 +2511,7 @@
       "description": "Weekly public-speaking club. Guests can just watch, with no pressure to speak until they're ready, and you see the same members every week.",
       "howToJoin": "Just show up as a guest",
       "url": "http://843.toastmastersclubs.org/",
-      "verifyNote": "No meeting is listed for Nov 30. Check holiday weeks.",
+      "verifyNote": "Check meeting schedule around holiday weeks.",
       "lastChecked": "2026-11-24",
       "geo": [
         35.815511,
@@ -2738,13 +2741,13 @@
       "pgroup": "groups",
       "schedule": "2nd and 4th Thursdays, 6:30pm",
       "start": "18:30",
-      "timeNote": "2nd and 4th Thursdays at 6:30pm. The 4th-Thursday meetings fall on Nov 26 (Thanksgiving) and Dec 24 (Christmas Eve) and may be cancelled.",
+      "timeNote": "2nd and 4th Thursdays at 6:30pm. The 4th-Thursday meeting falls on Dec 24 (Christmas Eve) and may be cancelled.",
       "venue": "Keller Williams Elite SouthPoint Professional Center",
       "address": "245 NC-54, Suite 101, Durham, NC 27713",
       "description": "A Toastmasters club meeting with prepared and impromptu speaking practice and feedback. The structured format makes it easy for a newcomer to take part.",
       "howToJoin": "Visit as a guest, in person or online. Contact the club through its Toastmasters.org listing or http://www.bullcitytoastmasters.org/.",
       "url": "https://www.toastmasters.org/Find-a-Club/00009891-bull-city-club",
-      "verifyNote": "End time and any guest fee or dues aren't listed. Check whether the Nov 26 and Dec 24 meetings happen.",
+      "verifyNote": "End time and any guest fee or dues aren't listed. Check whether the Dec 24 meeting happens.",
       "lastChecked": "2026-11-24",
       "geo": [
         35.9101,
@@ -2847,7 +2850,10 @@
       "geo": [
         36.014692,
         -78.894321
-      ]
+      ],
+      "hold": true,
+      "holdReason": "November Saturday beginner session passed; no Dec/Jan dates posted on Corsizio yet",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-eno-river-singers",
@@ -2954,7 +2960,10 @@
       "geo": [
         35.948871,
         -78.92482
-      ]
+      ],
+      "hold": true,
+      "holdReason": "November Durham rotation passed; restore when next Durham TRC date is posted",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-pickleball-open-play",
@@ -2967,7 +2976,7 @@
       "solo": true,
       "pgroup": "sports",
       "schedule": "Indoor open play; times are on the City's schedule page",
-      "timeNote": "The City posts indoor open-play sessions on this center's WebTrac 'Schedule' link (from raleighnc.gov/pickleball). Community centers are closed Nov 26–27.",
+      "timeNote": "The City posts indoor open-play sessions on this center's WebTrac 'Schedule' link (from raleighnc.gov/pickleball). Check holiday center closures.",
       "venue": "John Chavis Memorial Park Community Center",
       "address": "505 Martin Luther King Jr. Blvd, Raleigh, NC 27601",
       "cost": "$3 single session or $15 four-month pass (good at any City indoor open-play session); nets and balls provided, a few loaner paddles",
@@ -2993,7 +3002,7 @@
       "pgroup": "groups",
       "schedule": "Recent sessions were Wednesday evenings; new dates post on Meetup",
       "start": "19:00",
-      "timeNote": "Recent sessions were Wednesdays at 7 p.m. (Sept 30 to Nov 4, 2026). The next one is Wed Dec 2 at Wolfe and Porter. The group doesn't say how often it meets. Some sessions are held at Motorco Music Hall, 723 Rigsbee Ave, Durham.",
+      "timeNote": "Wednesdays at 7 p.m. (next: Wed Dec 2 at Wolfe and Porter). Some sessions are held at Motorco Music Hall, 723 Rigsbee Ave, Durham.",
       "venue": "Wolfe and Porter",
       "address": "905 W Morgan St, Raleigh, NC 27603",
       "description": "A speed-style exchange in French and English: you switch partners about every 10 minutes, so you meet many people in one evening.",
@@ -3852,67 +3861,6 @@
       "holdSince": "2026-12-01"
     },
     {
-      "id": "d-intro-to-reduction-printmaking",
-      "city": "durham",
-      "kind": "event",
-      "entry": "signup",
-      "tier": "confirmed",
-      "title": "Intro to reduction printmaking · The Scrap Exchange",
-      "short": "Reduction printmaking",
-      "category": "art",
-      "solo": true,
-      "dates": [
-        "2026-11-22"
-      ],
-      "start": "14:00",
-      "end": "17:00",
-      "timeNote": "Sunday 2–5pm, one-afternoon workshop. Ages 16+.",
-      "venue": "The Scrap Exchange",
-      "address": "2050 Chapel Hill Rd, Durham, NC 27707",
-      "cost": "$35",
-      "description": "Make a layered animal print using the reduction printmaking method. It's an affordable afternoon intro to printmaking with a small group.",
-      "howToJoin": "Book online on The Scrap Exchange's booking page.",
-      "firstTime": "It's an intro-level workshop. Arrive a few minutes early to settle in.",
-      "url": "https://thescrapexchange.as.me/Reduction",
-      "verifyNote": "Materials aren't specified, so check the booking page.",
-      "lastChecked": "2026-11-13",
-      "isClass": true,
-      "geo": [
-        35.986733,
-        -78.927537
-      ]
-    },
-    {
-      "id": "d-intro-to-hand-embroidery-wor",
-      "city": "durham",
-      "kind": "event",
-      "entry": "signup",
-      "tier": "confirmed",
-      "title": "Intro to hand embroidery · The Scrap Exchange",
-      "short": "Hand embroidery",
-      "category": "art",
-      "solo": true,
-      "dates": [
-        "2026-11-24"
-      ],
-      "start": "18:00",
-      "end": "20:00",
-      "timeNote": "Tuesday 6–8pm, one-night workshop. Ages 7+ (under 12 with an adult).",
-      "venue": "The Scrap Exchange",
-      "address": "2050 Chapel Hill Rd, Durham, NC 27707",
-      "cost": "$40, all supplies provided",
-      "description": "Learn basic hand-embroidery stitches with all supplies provided. It's a calm evening craft that's easy to chat over.",
-      "howToJoin": "Book online on The Scrap Exchange's booking page.",
-      "firstTime": "It's an intro workshop, and all supplies are provided.",
-      "url": "https://thescrapexchange.as.me/Embroidery",
-      "lastChecked": "2026-11-13",
-      "isClass": true,
-      "geo": [
-        35.986733,
-        -78.927537
-      ]
-    },
-    {
       "id": "d-scraps-to-sheets-handmade-p",
       "city": "durham",
       "kind": "event",
@@ -4391,7 +4339,10 @@
       "geo": [
         35.994988,
         -78.89725
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 16 library event passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-java-jog-sunday-run",
@@ -4933,7 +4884,10 @@
       "url": "https://volunteer.activategood.org/",
       "verifyNote": "Confirm the meeting location after you sign up.",
       "evidence": "volunteer.activategood.org listing seen 2026-11-13: 'Tree Planting Training in Carrboro 11/15/26 — Trees for the Triangle — Sun, Nov 15, 2026: 2:00PM - 5:00PM EST — Location: Carrboro, NC — 20 Spots Available'.",
-      "lastChecked": "2026-11-13"
+      "lastChecked": "2026-11-13",
+      "hold": true,
+      "holdReason": "Nov 15 training date passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-east-durham-food-help",
@@ -4962,7 +4916,10 @@
       "url": "https://volunteer.activategood.org/",
       "verifyNote": "Confirm the location and check-in details after you sign up.",
       "evidence": "volunteer.activategood.org (Hunger & Homelessness Week tag) seen 2026-11-13: 'Communities in Partnership (East Durham) Food Distribution — Thu, Nov 19, 2026: 4:00PM - 6:30PM EST (+ 1 more) — Durham, NC — 6 Spots Available'; set-up shift Wed Nov 18, 10:30AM–1:30PM.",
-      "lastChecked": "2026-11-13"
+      "lastChecked": "2026-11-13",
+      "hold": true,
+      "holdReason": "Nov 19 shift passed; restore when next Activate Good shift is posted",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-food-sorting-shift",
@@ -5235,7 +5192,10 @@
       "geo": [
         35.78609,
         -78.662582
-      ]
+      ],
+      "hold": true,
+      "holdReason": "Nov 27 ride passed; Dec 25 falls on Christmas Day—watch Oaks & Spokes for Jan",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-friday-game-night-quest",
@@ -6798,7 +6758,10 @@
       "geo": [
         35.991298,
         -79.048079
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 27 fall hike passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "c-speed-hike",
@@ -6811,7 +6774,8 @@
       "category": "fitness",
       "solo": true,
       "dates": [
-        "2026-12-26"
+        "2026-12-26",
+        "2027-01-30"
       ],
       "start": "09:00",
       "end": "11:00",
@@ -6859,7 +6823,10 @@
       "geo": [
         35.968624,
         -78.877829
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 27 workday passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-go-club",
@@ -7035,7 +7002,10 @@
       "geo": [
         35.766861,
         -78.654285
-      ]
+      ],
+      "hold": true,
+      "holdReason": "Fall outdoor yoga series ended Nov 30; restore when spring series returns",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "r-track-night",
@@ -7929,7 +7899,10 @@
       "geo": [
         35.942724,
         -78.976402
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 20 workday passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-invasive-removal-sat",
@@ -7960,7 +7933,10 @@
       "geo": [
         35.942724,
         -78.976402
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 21 workday passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-boardwalk-workday",
@@ -7991,7 +7967,10 @@
       "geo": [
         35.968924,
         -78.96786
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 21 restoration workday passed",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-invasive-removal-sun",
@@ -8022,7 +8001,10 @@
       "geo": [
         35.98166,
         -78.953783
-      ]
+      ],
+      "hold": true,
+      "holdReason": "One-off Nov 22 workday passed",
+      "holdSince": "2026-12-02"
     },
     {
       "title": "Garden crew · Fred Fletcher Park",

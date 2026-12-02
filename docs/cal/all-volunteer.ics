@@ -548,23 +548,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
  41682,-78.906178
 END:VEVENT
 BEGIN:VEVENT
-UID:d-quiet-volunteer-night-20261125@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261125T180000
-DTEND;TZID=America/New_York:20261125T200000
-SUMMARY:Low-distraction volunteer night · The Scrap Exchange
-LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
-DESCRIPTION:An evening volunteer shift sorting donated craft materials\, se
- t up as a calmer\, lower-distraction room.\n\nHow to join: Sign up on The 
- Scrap Exchange's volunteer page (no walk-ins). Ages 18+.\n\nBefore you go:
-  One-time special shift. Sign-up is required.\n\nhttps://www.scrapexchange
- .org/volunteer\n\nListed on Same Time Next Week.
-URL:https://www.scrapexchange.org/volunteer
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
- m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
- -78.927537
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-bank-sort-20261125@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T180000
@@ -1323,24 +1306,6 @@ URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&or
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
  C 27610";X-APPLE-RADIUS=70;X-TITLE="Worthdale Community Center":geo:35.763
  679,-78.58744
-END:VEVENT
-BEGIN:VEVENT
-UID:d-invasive-plant-removal-20261127@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261127T100000
-DTEND;TZID=America/New_York:20261127T120000
-SUMMARY:Invasive plant removal · Briggs Ave Preserve
-LOCATION:Briggs Ave Community Garden + Preserve\, 1314 S Briggs Ave\, Durha
- m\, NC 27707
-DESCRIPTION:Group workday removing invasive plants with Keep Durham Beautif
- ul. Tools and gloves are provided.\n\nFriday after Thanksgiving\; long pan
- ts and closed-toe shoes required\n\nHow to join: Register on the Keep Durh
- am Beautiful event page\n\nhttps://keepdurhambeautiful.squarespace.com/eve
- nts/2026/briggs-ipr-nov\n\nListed on Same Time Next Week.
-URL:https://keepdurhambeautiful.squarespace.com/events/2026/briggs-ipr-nov
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1314 S Briggs Ave, Durham,
-  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
- ve":geo:35.968624,-78.877829
 END:VEVENT
 BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20261212@same-time-next-week

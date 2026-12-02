@@ -763,6 +763,10 @@ a { color: var(--ink-fg); }
   }
 
   function renderWeek() {
+    if (D.horizonEnd && TODAY > D.horizonEnd) {
+      return '<div class="empty-state"><h2>Listings need a fresh check</h2><p>This board was last built on ' + esc(fullDate(D.generated)) +
+        ' and its six-week window has run out. Rather than showing stale dates, we wait until listings are re-checked.</p></div>';
+    }
     var h = '', total = 0, filtered = catCount() > 0;
     for (var d = 0; d < state.span; d++) {
       var k = addDays(TODAY, d), list = on(k), x = parse(k);

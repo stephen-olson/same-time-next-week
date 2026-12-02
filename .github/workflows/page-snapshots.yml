@@ -30,8 +30,10 @@ jobs:
           python3 -m pip install -q playwright
           python3 -m playwright install --with-deps chromium
 
-      - name: Save page copies
-        run: python3 site/tools/snapshot.py --browser "$RUNNER_TEMP/snapshots"
+      - name: Save page copies and anchor-hub discovery leads
+        run: |
+          python3 site/tools/snapshot.py --browser "$RUNNER_TEMP/snapshots"
+          python3 -I site/tools/discover.py "$RUNNER_TEMP/snapshots/discover.json" --today "$(TZ=America/New_York date +%F)" || true
 
       - name: Replace the snapshots branch
         working-directory: ${{ runner.temp }}/snapshots
