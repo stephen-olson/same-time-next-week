@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Discover newly posted upcoming events from 18 reliable Triangle anchor hubs.
+"""Discover newly posted upcoming events from 24 reliable Triangle anchor hubs.
 
 Uses structured JSON APIs wherever available (WordPress Tribe Events APIs and
-Squarespace `?format=json` calendars) plus clean HTML hub excerpts, filtering out
-out-of-area towns, virtual events, and kids-only programming, and deduplicating
-against `data/events.json` and `data/candidates.json`.
+Squarespace `?format=json` calendars), standard iCal (`.ics`) feeds, structured
+library parsing, and clean HTML hub excerpts. Filters out out-of-area towns,
+virtual events, and kids-only programming, and deduplicates against
+`data/events.json`, `data/candidates.json`, and `data/rejected.json`.
 
 Runs alongside tools/snapshot.py in GitHub Actions and writes `discover.json` onto
 the `snapshots` branch so the weekly check gets fresh Triangle leads every week.
@@ -42,11 +43,13 @@ EXCLUDED_TOWNS = (
     "virtual", "online", "zoom",
 )
 NOISE_RE = re.compile(
-    r"\b(?:preschool|story\s*time|school['’]?s\s+out|summer\s+camp|kids?\s+camp|youth\s+camp|"
-    r"toddler|children'?s|little\s+sprouts|family\s+workshop|family[- ]friendly|family\s+movie|"
-    r"ages?\s+\d\s*[-–]\s*\d|k-12|teens?\b|virtual|online\s+only|webinar|zoom\s+only|"
-    r"public\s+tour|gallery\s+guide\s+tour|study\s+hall|member\s+preview|"
-    r"audio\s+description\s+tour|private\s+event|closed\s+for)\b|^closed$|^open\s+mondays!?$",
+    r"\b(?:preschool|story\s*time(?!\s+for\s+adults)|school['’]?s\s+out|summer\s+camp|"
+    r"kids?\s+camp|youth\s+camp|toddler|children'?s|little\s+sprouts|family\s+workshop|"
+    r"family[- ]friendly|family\s+movie|ages?\s+\d\s*[-–]\s*\d|k-12|teens?\b|virtual|"
+    r"online\s+only|webinar|zoom\s+only|public\s+tour|gallery\s+guide\s+tour|study\s+hall|"
+    r"member\s+preview|audio\s+description\s+tour|private\s+event|closed\s+for|"
+    r"sunday\s+service|worship\s+service|class\s+showcase|medicare\s+basics|tech\s+help|"
+    r"drop\s+in\s+tech|hora\s+de\s+cuentos)\b|^closed$|^open\s+mondays!?$",
     re.I,
 )
 
@@ -66,7 +69,16 @@ SQUARESPACE_HUBS = [
     ("Freeman's Creative", "https://www.freemanscreative.com/calendar", "durham"),
     ("Raleigh City Farm", "https://www.raleighcityfarm.org/events", "raleigh"),
     ("Triangle Country Dancers", "https://www.tcdancers.org/new-events", "chapelhill"),
+    ("Mettlesome Theater", "https://thisismettlesome.com/live", "durham"),
+    ("Peel Gallery", "https://www.peel.gallery/events", "chapelhill"),
+    ("Dingo Dog Brewing", "https://www.dingodogbrewing.com/events", "chapelhill"),
+    ("Durham Art Guild", "https://www.durhamartguild.org/events", "durham"),
+    ("Transfer Co. Food Hall", "https://www.transfercofoodhall.com/upcoming-events", "raleigh"),
+    ("Claymakers", "https://www.claymakers.org/events", "durham"),
 ]
+
+# Optional standard RFC 5545 iCal (.ics) feeds: (source_name, ics_url, default_city)
+ICS_HUBS = []
 
 HTML_HUBS = [
     ("Dix Park Conservancy", "https://dixpark.org/events", "raleigh",
@@ -79,9 +91,12 @@ HTML_HUBS = [
      {"level 1", "intro", "beginner", "improv", "sketch", "weeks"}),
     ("Speakeasy Carrboro", "https://www.speakeasycarrboro.com/events/", "chapelhill",
      {"open mic", "karaoke", "music", "weekly", "monthly"}),
-    ("Chapel Hill Public Library", "https://chapelhillpubliclibrary.org/events/", "chapelhill",
-     {"book club", "craft", "volunteer", "workday", "game", "chess", "knit", "adult", "writing"}),
 ]
+
+MON_MAP = {
+    "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
+    "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
+}
 
 
 def norm(s):
@@ -93,22 +108,29 @@ def clean_text(s):
 
 
 def existing_index():
-    """Return known URLs and normalized titles across events.json and candidates.json."""
+    """Return known URLs and normalized titles across events.json, candidates.json, and rejected.json."""
     urls, titles = set(), set()
+
+    def add_record(e):
+        if not isinstance(e, dict):
+            return
+        if e.get("url"):
+            urls.add(e["url"].rstrip("/").lower())
+        if e.get("title"):
+            titles.add(norm(e["title"].split(" · ")[0]))
+
     ev_path = ROOT / "data" / "events.json"
     if ev_path.exists():
         for e in json.loads(ev_path.read_text(encoding="utf-8")).get("events", []):
-            if e.get("url"):
-                urls.add(e["url"].rstrip("/").lower())
-            if e.get("title"):
-                titles.add(norm(e["title"].split(" · ")[0]))
-    cand_path = ROOT / "data" / "candidates.json"
-    if cand_path.exists():
-        for e in json.loads(cand_path.read_text(encoding="utf-8")):
-            if e.get("url"):
-                urls.add(e["url"].rstrip("/").lower())
-            if e.get("title"):
-                titles.add(norm(e["title"].split(" · ")[0]))
+            add_record(e)
+    for rel in ("data/candidates.json", "data/rejected.json"):
+        p = ROOT / rel
+        if p.exists():
+            try:
+                for e in json.loads(p.read_text(encoding="utf-8")):
+                    add_record(e)
+            except ValueError:
+                pass
     return urls, titles
 
 
@@ -129,6 +151,68 @@ def infer_city(city_str, fallback):
 
 def is_noise(title):
     return bool(NOISE_RE.search(title or ""))
+
+
+def parse_ics_dt(raw_val):
+    """Parse an RFC 5545 DTSTART/DTEND value into (date_iso, HH:MM) in America/New_York."""
+    val = (raw_val or "").strip()
+    m = re.match(r"^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})(Z)?)?$", val)
+    if not m:
+        return "", ""
+    y, mo, da = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if not m.group(4):
+        return f"{y:04d}-{mo:02d}-{da:02d}", ""
+    hh, mm, ss = int(m.group(4)), int(m.group(5)), int(m.group(6))
+    if m.group(7) == "Z":
+        d = dt.datetime(y, mo, da, hh, mm, ss, tzinfo=dt.timezone.utc).astimezone(NY)
+    else:
+        d = dt.datetime(y, mo, da, hh, mm, ss, tzinfo=NY)
+    return d.date().isoformat(), d.strftime("%H:%M")
+
+
+def parse_ics_events(ics_text, source, default_city, today):
+    """Parse unfolded RFC 5545 VEVENT blocks into normalized discovery leads."""
+    unfolded = re.sub(r"\r?\n[ \t]", "", ics_text or "")
+    horizon = (today + dt.timedelta(days=MAX_HORIZON_DAYS)).isoformat()
+    out = []
+    cur = None
+    for line in unfolded.splitlines():
+        if line == "BEGIN:VEVENT":
+            cur = {}
+            continue
+        if line == "END:VEVENT":
+            if cur:
+                title = clean_text(cur.get("SUMMARY", "").replace("\\,", ",").replace("\\;", ";").replace("\\n", " "))
+                day_str, start_hm = parse_ics_dt(cur.get("DTSTART", ""))
+                _, end_hm = parse_ics_dt(cur.get("DTEND", ""))
+                loc = clean_text(cur.get("LOCATION", "").replace("\\,", ",").replace("\\;", ";"))
+                city = infer_city(loc, default_city)
+                if title and not is_noise(title) and city and day_str and today.isoformat() <= day_str <= horizon:
+                    out.append({
+                        "source": source,
+                        "city": city,
+                        "title": title,
+                        "date": day_str,
+                        "start": start_hm,
+                        "end": end_hm,
+                        "venue": loc.split(",")[0].strip() if loc else "",
+                        "address": loc,
+                        "url": cur.get("URL", ""),
+                    })
+            cur = None
+            continue
+        if cur is not None and ":" in line:
+            k, v = line.split(":", 1)
+            key = k.split(";", 1)[0].upper()
+            cur.setdefault(key, v.strip())
+    return out
+
+
+def scan_ics(name, ics_url, default_city, today):
+    r = snapshot.fetch(ics_url)
+    if "error" in r:
+        return [], r["error"]
+    return parse_ics_events(r["body"], name, default_city, today), None
 
 
 def scan_tribe(name, api_url, default_city, today):
@@ -226,6 +310,73 @@ def scan_squarespace(name, page_url, default_city, today):
     return out, None
 
 
+def _to_24h(clock_str):
+    m = re.match(r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)", (clock_str or "").strip(), re.I)
+    if not m:
+        return ""
+    h, mm, ap = int(m.group(1)), int(m.group(2) or 0), m.group(3).lower()
+    if ap == "pm" and h != 12:
+        h += 12
+    elif ap == "am" and h == 12:
+        h = 0
+    return f"{h:02d}:{mm:02d}"
+
+
+def scan_chpl_adults(today):
+    """Structured parser for Chapel Hill Public Library adult events."""
+    base = "https://chapelhillpubliclibrary.org"
+    url = f"{base}/events/?audience=adults"
+    r = snapshot.fetch(url)
+    if "error" in r:
+        return [], r["error"]
+    body = r["body"]
+    # Extract hrefs keyed by normalized title
+    href_by_title = {}
+    for m in re.finditer(r'href="(/event/[^"]+)"[^>]*>([^<]{3,120})<', body, re.I):
+        href_by_title.setdefault(norm(m.group(2)), base + m.group(1))
+    page = snapshot.Page()
+    try:
+        page.feed(body)
+        page.close()
+    except Exception:
+        pass
+    lines = [re.sub(r"\s+", " ", x).strip() for x in "".join(page.parts).split("\n") if x.strip()]
+    horizon = (today + dt.timedelta(days=MAX_HORIZON_DAYS)).isoformat()
+    date_re = re.compile(
+        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+"
+        r"(\d{1,2}),\s+(20\d\d)",
+        re.I,
+    )
+    time_re = re.compile(r"(\d{1,2}:\d{2}\s*[ap]m)\s*[-–]\s*(\d{1,2}:\d{2}\s*[ap]m)", re.I)
+    out = []
+    for i, line in enumerate(lines):
+        dm = date_re.search(line)
+        if not dm or i == 0 or " at" not in line.lower():
+            continue
+        title = lines[i - 1]
+        if is_noise(title) or len(title) < 4 or title.lower().startswith("view all events"):
+            continue
+        d_iso = f"{int(dm.group(3)):04d}-{MON_MAP[dm.group(1).lower()]:02d}-{int(dm.group(2)):02d}"
+        if not (today.isoformat() <= d_iso <= horizon):
+            continue
+        tm_line = lines[i + 1] if i + 1 < len(lines) else ""
+        tm = time_re.search(tm_line)
+        out.append({
+            "source": "Chapel Hill Public Library",
+            "city": "chapelhill",
+            "title": title,
+            "date": d_iso,
+            "start": _to_24h(tm.group(1)) if tm else "",
+            "end": _to_24h(tm.group(2)) if tm else "",
+            "venue": "Chapel Hill Public Library",
+            "address": "100 Library Dr, Chapel Hill, NC 27514",
+            "cost": "Free",
+            "url": href_by_title.get(norm(title), url),
+        })
+    return out, None
+
+
 def scan_html_hub(name, url, city, keywords):
     r = snapshot.fetch(url)
     if "error" in r:
@@ -265,11 +416,14 @@ def discover(today):
     leads, errors = [], {}
 
     jobs = []
-    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+    with concurrent.futures.ThreadPoolExecutor(10) as pool:
         for name, api, city in TRIBE_HUBS:
             jobs.append((name, pool.submit(scan_tribe, name, api, city, today)))
         for name, url, city in SQUARESPACE_HUBS:
             jobs.append((name, pool.submit(scan_squarespace, name, url, city, today)))
+        for name, url, city in ICS_HUBS:
+            jobs.append((name, pool.submit(scan_ics, name, url, city, today)))
+        jobs.append(("Chapel Hill Public Library", pool.submit(scan_chpl_adults, today)))
         for name, url, city, kw in HTML_HUBS:
             jobs.append((name, pool.submit(scan_html_hub, name, url, city, kw)))
 
@@ -293,7 +447,7 @@ def discover(today):
     return {
         "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "today": today.isoformat(),
-        "hubCount": len(TRIBE_HUBS) + len(SQUARESPACE_HUBS) + len(HTML_HUBS),
+        "hubCount": len(TRIBE_HUBS) + len(SQUARESPACE_HUBS) + len(ICS_HUBS) + 1 + len(HTML_HUBS),
         "leads": leads,
         "errors": errors,
     }

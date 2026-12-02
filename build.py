@@ -286,6 +286,8 @@ def lint_events(events, today, hol):
             warnings.append(f"stale lastChecked ({(today - d(lc)).days}d): {eid} ({lc})")
         if e.get("address") and not e.get("geo") and not e.get("noMap"):
             warnings.append(f"missing geo pin: {eid} ({e['address']})")
+        if e.get("philanthropy") and not e.get("vtype"):
+            warnings.append(f"missing vtype on volunteer listing: {eid}")
         for field in ("title", "description", "firstTime", "timeNote", "howToJoin", "verifyNote", "schedule"):
             val = e.get(field) or ""
             m_hit = stale_re.search(val)

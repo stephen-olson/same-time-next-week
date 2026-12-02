@@ -62,30 +62,6 @@
     "whyItQualifies": "Established Durham music shop, free weekly newcomer-friendly jam with chord charts provided; kept in candidates pending confirmation of 2026 activity."
   },
   {
-    "id": "c-saturday-birding-brumley",
-    "city": "chapelhill",
-    "kind": "event",
-    "entry": "signup",
-    "tier": "confirmed",
-    "title": "Saturday birding hike · Brumley North Nature Preserve",
-    "short": "Brumley birding hike",
-    "category": "fitness",
-    "dates": [
-      "2026-12-05"
-    ],
-    "start": "08:30",
-    "end": "11:00",
-    "venue": "Brumley North Nature Preserve (Triangle Land Conservancy)",
-    "address": "3620 Old State Hwy 10, Chapel Hill, NC 27514",
-    "cost": "Free",
-    "description": "Free guided morning birding walk at Triangle Land Conservancy's Brumley North Preserve in Chapel Hill.",
-    "howToJoin": "Register free on the Triangle Land Conservancy event page.",
-    "firstTime": "All birding experience levels welcome; bring binoculars if you have them and wear trail shoes.",
-    "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
-    "lastChecked": "2026-12-02",
-    "whyItQualifies": "Established local conservation nonprofit (TLC), recurring monthly-style Saturday birding series (#7), free, verified live via TLC's events API for Dec 5, 2026."
-  },
-  {
     "id": "r-ncma-art-and-arcana",
     "city": "raleigh",
     "kind": "event",

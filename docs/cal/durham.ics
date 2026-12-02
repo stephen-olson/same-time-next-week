@@ -1974,6 +1974,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-improv-jam-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T203000
+DTEND;TZID=America/New_York:20261203T213000
+SUMMARY:Free improv jam · Mettlesome
+LOCATION:Mettlesome (Golden Belt)\, 800 Taylor St\, Suite 9-156\, Durham\, 
+ NC 27701
+DESCRIPTION:Free weekly improv jam: names go in a bucket and everyone gets 
+ on stage\; beginner-friendly on-ramp to Mettlesome's community.\n\nHarold 
+ Night show ($8) at 7:30pm\, just before the jam\n\nHow to join: Just show 
+ up. Mettlesome's Improv 101 classes start in early January 2027 (registrat
+ ion opens in early December).\n\nBefore you go: Dec 3 is a Free Musical Im
+ prov Jam\; check Mettlesome's calendar for later dates.\n\nhttps://thisism
+ ettlesome.com/live/2026/12/3/musical-improv-jam\n\nListed on Same Time Nex
+ t Week.
+URL:https://thisismettlesome.com/live/2026/12/3/musical-improv-jam
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 Taylor St, Suite 9-156
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Mettlesome (Golden Belt)":g
+ eo:35.991895,-78.889668
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-games-20261128@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T130000

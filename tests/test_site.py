@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import build  # noqa: E402
+import candidates  # noqa: E402
 import discover  # noqa: E402
 import snapshot  # noqa: E402
 import triage  # noqa: E402
@@ -276,6 +277,80 @@ class TestDiscoverAndTriage(unittest.TestCase):
             self.assertIn("Weekly Listing Check Briefing (2026-12-10)", md)
             self.assertIn("d-expiring-jam", md)
             self.assertIn("2026-12-28", md)
+
+    def test_discover_ics_parser_and_candidate_cli(self):
+        ics = (
+            "BEGIN:VCALENDAR\r\n"
+            "BEGIN:VEVENT\r\n"
+            "SUMMARY:Carrboro Old-Time\r\n"
+            "  Jam\r\n"
+            "DTSTART:20261215T233000Z\r\n"
+            "DTEND:20261216T013000Z\r\n"
+            "LOCATION:Century Center\\, 100 N Greensboro St\\, Carrboro\\, NC\r\n"
+            "URL:https://example.org/jam\r\n"
+            "END:VEVENT\r\n"
+            "BEGIN:VEVENT\r\n"
+            "SUMMARY:Preschool Story Time\r\n"
+            "DTSTART:20261216T150000Z\r\n"
+            "LOCATION:Carrboro\\, NC\r\n"
+            "END:VEVENT\r\n"
+            "BEGIN:VEVENT\r\n"
+            "SUMMARY:Cary Out-of-Area Run\r\n"
+            "DTSTART:20261216T230000Z\r\n"
+            "LOCATION:Downtown Park\\, Cary\\, NC\r\n"
+            "END:VEVENT\r\n"
+            "END:VCALENDAR\r\n"
+        )
+        parsed = discover.parse_ics_events(ics, "Test ICS", "durham", dt.date(2026, 12, 10))
+        self.assertEqual(len(parsed), 1)
+        self.assertEqual(parsed[0]["title"], "Carrboro Old-Time Jam")
+        self.assertEqual(parsed[0]["city"], "chapelhill")
+        self.assertEqual(parsed[0]["date"], "2026-12-15")
+        self.assertEqual(parsed[0]["start"], "18:30")
+
+        # Test candidates.py promote & reject cleanly in a temp directory
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            ev_p = root / "events.json"
+            ca_p = root / "candidates.json"
+            rj_p = root / "rejected.json"
+            ev_p.write_text(json.dumps({"events": []}), encoding="utf-8")
+            ca_p.write_text(json.dumps([
+                {
+                    "id": "c-good-jam", "city": "chapelhill", "kind": "event", "category": "music",
+                    "title": "Good Jam", "entry": "show", "tier": "confirmed", "dates": ["2026-12-20"],
+                    "url": "https://example.org/good", "whyItQualifies": "Verified jam",
+                },
+                {
+                    "id": "r-nope", "city": "raleigh", "kind": "event", "category": "social",
+                    "title": "Off-Brand Mixer", "entry": "show", "tier": "confirmed", "dates": ["2026-12-21"],
+                    "url": "https://example.org/nope", "whyItQualifies": "Test",
+                },
+            ]), encoding="utf-8")
+            done = candidates.promote_candidates(["c-good-jam"], today=dt.date(2026, 12, 10),
+                                                 events_path=ev_p, cands_path=ca_p)
+            self.assertEqual(done, ["c-good-jam"])
+            evs = json.loads(ev_p.read_text(encoding="utf-8"))["events"]
+            self.assertEqual(len(evs), 1)
+            self.assertNotIn("whyItQualifies", evs[0])
+            self.assertEqual(evs[0]["lastChecked"], "2026-12-10")
+
+            rej = candidates.reject_candidates(["r-nope"], reason="Too promotional", today=dt.date(2026, 12, 10),
+                                               cands_path=ca_p, rejected_path=rj_p)
+            self.assertEqual(rej, ["r-nope"])
+            self.assertEqual(json.loads(ca_p.read_text(encoding="utf-8")), [])
+            rejected = json.loads(rj_p.read_text(encoding="utf-8"))
+            self.assertEqual(rejected[0]["id"], "r-nope")
+            self.assertEqual(rejected[0]["reason"], "Too promotional")
+
+        # Verify lint catches missing vtype on volunteer listing
+        vol = [{
+            "id": "d-vol-test", "city": "durham", "kind": "event", "category": "volunteer",
+            "philanthropy": True, "title": "Test Shift", "entry": "signup",
+            "tier": "confirmed", "dates": ["2026-12-20"],
+        }]
+        warns = build.lint_events(vol, dt.date(2026, 12, 10), build.holidays([2026]))
+        self.assertTrue(any("missing vtype" in w for w in warns))
 
 
 class TestClientJS(unittest.TestCase):

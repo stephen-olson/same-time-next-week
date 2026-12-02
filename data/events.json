@@ -880,7 +880,8 @@
       "geo": [
         36.055247,
         -78.857999
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "d-scrap-exchange-shift",
@@ -1038,20 +1039,17 @@
       "description": "Free weekly improv jam: names go in a bucket and everyone gets on stage; beginner-friendly on-ramp to Mettlesome's community.",
       "howToJoin": "Just show up. Mettlesome's Improv 101 classes start in early January 2027 (registration opens in early December).",
       "firstTime": "Just show up. Names go in a bucket and everyone gets on stage, so you can join in. Stay as a watcher if you'd rather start that way.",
-      "url": "https://thisismettlesome.com",
-      "verifyNote": "Only Nov 19 is posted right now. Later dates show up on Mettlesome's calendar as they're announced.",
-      "lastChecked": "2026-11-13",
+      "url": "https://thisismettlesome.com/live/2026/12/3/musical-improv-jam",
+      "verifyNote": "Dec 3 is a Free Musical Improv Jam; check Mettlesome's calendar for later dates.",
+      "lastChecked": "2026-12-02",
       "dates": [
-        "2026-11-19"
+        "2026-12-03"
       ],
-      "evidence": "thisismettlesome.com: Mettlesome's own live calendar lists 'Free Improv Jam' on Thu Nov 19, 2026, 8:30–9:30pm, 'Free to attend and participate'. Earlier jams are posted on the same site for Sep 3 and Sep 17, 2026 (thisismettlesome.com/live/2026/9/17/the-improv-jam) (checked Nov 13, 2026)",
+      "evidence": "thisismettlesome.com/live/2026/12/3/musical-improv-jam lists Free Musical Improv Jam on Thu Dec 3, 2026, 8:30–9:30pm, Free, all experience levels welcome (checked Dec 2, 2026).",
       "geo": [
         35.991895,
         -78.889668
-      ],
-      "hold": true,
-      "holdReason": "No upcoming jam dates posted",
-      "holdSince": "2026-11-24"
+      ]
     },
     {
       "id": "d-improv-games",
@@ -1289,7 +1287,8 @@
       "geo": [
         36.075543,
         -78.902535
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "id": "d-litter-cleanup",
@@ -1320,7 +1319,8 @@
       "geo": [
         35.941682,
         -78.906178
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "id": "d-litter-cleanup-2",
@@ -2281,7 +2281,8 @@
       "geo": [
         35.803883,
         -78.618074
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "r-food-bank-sort-2",
@@ -2315,7 +2316,8 @@
       "geo": [
         35.803883,
         -78.618074
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "r-food-shuttle-farm",
@@ -2380,7 +2382,8 @@
       "geo": [
         35.797105,
         -78.626713
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "r-habitat-restore",
@@ -5285,7 +5288,8 @@
       "geo": [
         35.803883,
         -78.618074
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "r-clothing-prep-shift",
@@ -5317,7 +5321,8 @@
       "geo": [
         35.849673,
         -78.590549
-      ]
+      ],
+      "vtype": "kids"
     },
     {
       "id": "r-holiday-express-volunteer",
@@ -5348,7 +5353,8 @@
       "geo": [
         35.779352,
         -78.661965
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-winterfaire-volunteer",
@@ -5379,7 +5385,8 @@
       "geo": [
         35.776735,
         -78.635645
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-christmas-store-volunteer",
@@ -5668,7 +5675,8 @@
       "geo": [
         35.827275,
         -78.597912
-      ]
+      ],
+      "vtype": "building"
     },
     {
       "id": "r-holiday-express-volunteer-2",
@@ -5701,7 +5709,8 @@
       "geo": [
         35.779352,
         -78.661965
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-sensory-friendly-holiday-express",
@@ -5732,7 +5741,8 @@
       "geo": [
         35.779352,
         -78.661965
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-invasive-plant-removal",
@@ -5762,7 +5772,8 @@
       "geo": [
         35.817119,
         -78.635825
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "id": "r-holiday-open-house",
@@ -5793,7 +5804,8 @@
       "geo": [
         35.792578,
         -78.634065
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-winterfaire-volunteer-2",
@@ -5824,7 +5836,8 @@
       "geo": [
         35.776735,
         -78.635645
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-christmas-store-volunteer-2",
@@ -5887,7 +5900,8 @@
       "geo": [
         35.920299,
         -78.599009
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "id": "r-winterfaire-volunteer-3",
@@ -5918,7 +5932,8 @@
       "geo": [
         35.776735,
         -78.635645
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-holiday-party-volunteer",
@@ -5948,7 +5963,8 @@
       "geo": [
         35.763679,
         -78.58744
-      ]
+      ],
+      "vtype": "other"
     },
     {
       "id": "r-open-mic",
@@ -6011,7 +6027,8 @@
       "geo": [
         35.776735,
         -78.635645
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "r-cafe-shift",
@@ -6047,7 +6064,8 @@
       "geo": [
         35.778474,
         -78.643532
-      ]
+      ],
+      "vtype": "food"
     },
     {
       "id": "d-sunday-salsa-social",
@@ -6806,7 +6824,8 @@
       "geo": [
         35.968624,
         -78.877829
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "id": "r-go-club",
@@ -8071,7 +8090,8 @@
       "geo": [
         35.807476,
         -78.678361
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "title": "Community work day · Duke Campus Farm",
@@ -8105,7 +8125,8 @@
       "geo": [
         36.002061,
         -79.019118
-      ]
+      ],
+      "vtype": "outdoors"
     },
     {
       "title": "Invasive plant removal · Museum of Life and Science",
@@ -8138,7 +8159,8 @@
         36.029422,
         -78.899344
       ],
-      "verifyNote": "Dates after February 2027 are not posted yet."
+      "verifyNote": "Dates after February 2027 are not posted yet.",
+      "vtype": "outdoors"
     },
     {
       "title": "Evening food bagging · TABLE",
@@ -8172,7 +8194,8 @@
         35.911169,
         -79.06767
       ],
-      "verifyNote": "Check for a holiday break in late December."
+      "verifyNote": "Check for a holiday break in late December.",
+      "vtype": "food"
     },
     {
       "title": "Midday fresh food bagging · TABLE",
@@ -8207,7 +8230,8 @@
         35.911169,
         -79.06767
       ],
-      "verifyNote": "Check for a holiday break in late December."
+      "verifyNote": "Check for a holiday break in late December.",
+      "vtype": "food"
     },
     {
       "title": "Park workday · Pritchard Park at the library",
@@ -8268,7 +8292,8 @@
         35.970336,
         -79.071107
       ],
-      "verifyNote": "No end time is published. Check the Town calendar for cancellations."
+      "verifyNote": "No end time is published. Check the Town calendar for cancellations.",
+      "vtype": "food"
     },
     {
       "id": "d-crayons2calculators",
@@ -8303,7 +8328,8 @@
       "url": "https://www.bullcityschools.org/crayons2calculators",
       "verifyNote": "Check the sign-up calendar around school breaks and holidays.",
       "evidence": "bullcityschools.org/crayons2calculators: 'Join us in the C2C warehouse every Tuesday and Thursday from 11:30 a.m. to 1:30 p.m., to fill teachers' orders and organize donations.' Teacher Warehouse at 808 Bacon St, Durham.",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "vtype": "kids"
     },
     {
       "id": "d-duke-gardens-volunteer",
@@ -8391,7 +8417,8 @@
       "url": "https://shepherds-table.org/volunteer/",
       "verifyNote": "Holiday weeks fill early; wait for coordinator confirmation before showing up.",
       "evidence": "shepherds-table.org/volunteer/ and /directions/: 'We serve 200 – 300 people from 11am to 12pm Monday through Friday. Volunteer shifts run from 9:00am to 12:30pm (this includes prep, serving and clean-up). MUST BE 18 (or at least 16 and accompanied by an adult).' Physical address: 121 West Morgan St, Raleigh, NC 27603.",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "vtype": "food"
     },
     {
       "id": "r-green-chair-project",
@@ -8505,7 +8532,7 @@
       "philanthropy": true,
       "schedule": "Monthly and weekly shifts posted on their volunteer portal",
       "venue": "PORCH Chapel Hill–Carrboro",
-      "address": "Chapel Hill, NC 27516",
+      "address": "202 S Greensboro St, Carrboro, NC 27510",
       "noMap": true,
       "cost": "Free",
       "description": "Sort donated groceries and help run the free community food market alongside neighbors fighting local food insecurity in Chapel Hill and Carrboro.",
@@ -8513,7 +8540,11 @@
       "firstTime": "PORCH shares the exact shift location and instructions after you claim a slot on their volunteer portal. Great hands-on work alongside local regulars.",
       "url": "https://chapelhill.porchcommunities.org/get-involved/volunteer",
       "evidence": "chapelhill.porchcommunities.org/get-involved/volunteer: 'from working in our free market to hosting a food drive' with live volunteer shifts linked via pointapp.org/orgs/4680.",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "geo": [
+        35.909212,
+        -79.072637
+      ]
     },
     {
       "id": "d-blues-jam-blue-note",
@@ -8799,6 +8830,213 @@
       "firstTime": "Come at 6:30pm for the beginner lesson. Partners rotate every dance, so showing up solo is the norm.",
       "url": "https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance",
       "evidence": "tcdancers.org/new-events lists NCSU Contra Dance on Sat Jan 16 and Sun Feb 21, 2027, 6:30–10pm, beginner lesson 6:30, $15 general / $10 NCSU ID (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-saturday-birding-brumley",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Saturday birding hike · Brumley North Nature Preserve",
+      "short": "Brumley birding hike",
+      "category": "fitness",
+      "dates": [
+        "2026-12-05",
+        "2027-01-02"
+      ],
+      "start": "08:30",
+      "end": "11:00",
+      "venue": "Brumley North Nature Preserve (Triangle Land Conservancy)",
+      "address": "3620 Old State Hwy 10, Chapel Hill, NC 27514",
+      "cost": "Free",
+      "description": "Free guided morning birding walk at Triangle Land Conservancy's Brumley North Preserve in Chapel Hill.",
+      "howToJoin": "Register free on the Triangle Land Conservancy event page.",
+      "firstTime": "All birding experience levels welcome; bring binoculars if you have them and wear trail shoes.",
+      "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
+      "lastChecked": "2026-12-02",
+      "geo": [
+        36.026487,
+        -79.054499
+      ],
+      "evidence": "triangleland.org Tribe Events API lists Saturday Birding at Brumley on Sat Dec 5, 2026 and Sat Jan 2, 2027, 8:30–10:30am, Free (checked Dec 2, 2026)."
+    },
+    {
+      "id": "c-peel-basketwoven-ornaments",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "isClass": true,
+      "title": "Basketwoven ornaments workshop · Peel Gallery",
+      "short": "Basketweaving workshop",
+      "category": "art",
+      "dates": [
+        "2026-12-03"
+      ],
+      "start": "18:00",
+      "end": "20:00",
+      "venue": "Peel Gallery",
+      "address": "708 W Rosemary St, Carrboro, NC 27510",
+      "geo": [
+        35.911053,
+        -79.066874
+      ],
+      "cost": "$75, materials included",
+      "description": "Hands-on small-group basketweaving workshop using locally grown cattails and iris leaves to weave natural ornaments and cordage, led by Angela Eastman (max 12 people).",
+      "howToJoin": "Reserve a spot in Peel Gallery's online shop before the class.",
+      "firstTime": "No experience necessary and all materials are provided.",
+      "url": "https://www.peel.gallery/events/bfja9ldwwuofw2sdykyri2yd23slcq",
+      "evidence": "peel.gallery/events & /shop list Basketwoven Ornaments Workshop on Thu Dec 3, 2026, 6–8pm, $75 materials included, 7 spots in stock (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-chpl-upcycled-gift-wrap",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Upcycled gift wrapping party · Chapel Hill Public Library",
+      "short": "Upcycled wrapping party",
+      "category": "art",
+      "dates": [
+        "2026-12-16"
+      ],
+      "start": "17:30",
+      "end": "19:00",
+      "venue": "Chapel Hill Public Library (Meeting Room B)",
+      "address": "100 Library Dr, Chapel Hill, NC 27514",
+      "geo": [
+        35.932099,
+        -79.03575
+      ],
+      "cost": "Free",
+      "description": "Fifth annual community craft party where neighbors wrap gifts together using upcycled paper, fabrics, and library craft supplies.",
+      "howToJoin": "Register free on the Chapel Hill Public Library event page.",
+      "firstTime": "Bring gifts to wrap; creative upcycled wrapping supplies are provided at shared tables.",
+      "url": "https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-38380",
+      "evidence": "chapelhillpubliclibrary.org lists 5th Annual Upcycled Gift Wrapping Party on Wed Dec 16, 2026, 5:30–7:00pm, Free, Meeting Room B (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-chpl-trails-and-tales",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Trails & Tales audiobook walk · Chapel Hill Public Library",
+      "short": "Audiobook walking club",
+      "category": "books",
+      "dates": [
+        "2026-12-12",
+        "2027-01-09"
+      ],
+      "start": "10:00",
+      "end": "11:00",
+      "timeNote": "Second Saturday of the month",
+      "venue": "Chapel Hill Public Library",
+      "address": "100 Library Dr, Chapel Hill, NC 27514",
+      "geo": [
+        35.932099,
+        -79.03575
+      ],
+      "cost": "Free",
+      "description": "Monthly adult walking and book-talk club combining an easy group walk around Pritchard Park with casual conversation about what everyone is listening to or reading.",
+      "howToJoin": "Register free on the Chapel Hill Public Library event page before 10am.",
+      "firstTime": "No assigned book required—just show up in walking shoes ready to chat about recent listens or reads.",
+      "url": "https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walking-group-36284",
+      "evidence": "chapelhillpubliclibrary.org lists Trails & Tales: An Audiobook Walking Group on 2nd Saturdays including Dec 12, 2026 and Jan 9, 2027, 10–11am, Adults, Free (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-chpl-storytime-adults",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Storytime for Adults · Chapel Hill Public Library",
+      "short": "Storytime for Adults",
+      "category": "books",
+      "dates": [
+        "2026-12-09"
+      ],
+      "start": "18:30",
+      "end": "19:30",
+      "timeNote": "Second Wednesday of the month (18+)",
+      "venue": "Chapel Hill Public Library (Meeting Room A)",
+      "address": "100 Library Dr, Chapel Hill, NC 27514",
+      "geo": [
+        35.932099,
+        -79.03575
+      ],
+      "cost": "Free",
+      "description": "Monthly adult read-aloud and literary gathering (ages 18+) hosted by Chapel Hill Public Library.",
+      "howToJoin": "Register free on the Chapel Hill Public Library event page.",
+      "firstTime": "No homework or prep needed—just sign up, relax, and enjoy a short story read aloud with fellow readers.",
+      "url": "https://chapelhillpubliclibrary.org/event/byobook-club-21629",
+      "evidence": "chapelhillpubliclibrary.org lists Storytime for Adults on 2nd Wednesdays throughout 2026 including Wed Dec 9, 2026, 6:30–7:30pm, 18+, Free (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-dingo-dog-trivia",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Mon"
+        ]
+      },
+      "title": "Trivia · Dingo Dog Brewing",
+      "short": "Monday trivia",
+      "category": "trivia",
+      "start": "19:00",
+      "end": "21:00",
+      "venue": "Dingo Dog Brewing Company",
+      "address": "410 N Greensboro St, Suite 150, Carrboro, NC 27510",
+      "geo": [
+        35.913893,
+        -79.072155
+      ],
+      "cost": "Free to play",
+      "description": "Weekly Monday night bar trivia with a live trivia master and prizes at Carrboro's zero-waste farm brewery.",
+      "howToJoin": "Just show up a few minutes before 7pm to grab a table and answer sheet.",
+      "firstTime": "Easiest with a friend or two, or ask the trivia host whether an open table has room for an extra teammate.",
+      "url": "https://www.dingodogbrewing.com/events",
+      "evidence": "dingodogbrewing.com/events lists Monday Night Trivia weekly 7–9pm, active Nov 23 and Nov 30, 2026 (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-dingo-dog-cake-and-cards",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Wed"
+        ]
+      },
+      "title": "Cake & Cards game night · Dingo Dog Brewing",
+      "short": "Cake & Cards game night",
+      "category": "games",
+      "start": "19:00",
+      "end": "21:00",
+      "venue": "Dingo Dog Brewing Company",
+      "address": "410 N Greensboro St, Suite 150, Carrboro, NC 27510",
+      "geo": [
+        35.913893,
+        -79.072155
+      ],
+      "cost": "Free",
+      "description": "Weekly Wednesday game night with a fresh cake from the brewery, a resident Mah Jong group you can join, and house board and card games.",
+      "howToJoin": "Just show up around 7pm—join the resident Mah Jong table, borrow a house game, or bring your own.",
+      "firstTime": "Great for solo newcomers: the resident Mah Jong table welcomes players, and the vibe is relaxed and neighborly.",
+      "url": "https://www.dingodogbrewing.com/events",
+      "evidence": "dingodogbrewing.com/events lists Cake and Cards weekly Wednesdays 7–9pm, active Nov 18 and Nov 25, 2026 (checked Dec 2, 2026).",
       "lastChecked": "2026-12-02"
     }
   ]

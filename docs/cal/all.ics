@@ -2053,6 +2053,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-improv-jam-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T203000
+DTEND;TZID=America/New_York:20261203T213000
+SUMMARY:Free improv jam · Mettlesome
+LOCATION:Mettlesome (Golden Belt)\, 800 Taylor St\, Suite 9-156\, Durham\, 
+ NC 27701
+DESCRIPTION:Free weekly improv jam: names go in a bucket and everyone gets 
+ on stage\; beginner-friendly on-ramp to Mettlesome's community.\n\nHarold 
+ Night show ($8) at 7:30pm\, just before the jam\n\nHow to join: Just show 
+ up. Mettlesome's Improv 101 classes start in early January 2027 (registrat
+ ion opens in early December).\n\nBefore you go: Dec 3 is a Free Musical Im
+ prov Jam\; check Mettlesome's calendar for later dates.\n\nhttps://thisism
+ ettlesome.com/live/2026/12/3/musical-improv-jam\n\nListed on Same Time Nex
+ t Week.
+URL:https://thisismettlesome.com/live/2026/12/3/musical-improv-jam
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 Taylor St, Suite 9-156
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Mettlesome (Golden Belt)":g
+ eo:35.991895,-78.889668
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-games-20261128@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T130000
@@ -13196,5 +13217,396 @@ URL:https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2610 Cates Ave, Raleigh, N
  C 27606";X-APPLE-RADIUS=70;X-TITLE="Talley Student Union, Coastal Ballroom
   (NCSU)":geo:35.783968,-78.670919
+END:VEVENT
+BEGIN:VEVENT
+UID:c-saturday-birding-brumley-20261205@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261205T083000
+DTEND;TZID=America/New_York:20261205T110000
+SUMMARY:Saturday birding hike · Brumley North Nature Preserve
+LOCATION:Brumley North Nature Preserve (Triangle Land Conservancy)\, 3620 O
+ ld State Hwy 10\, Chapel Hill\, NC 27514
+DESCRIPTION:Free guided morning birding walk at Triangle Land Conservancy's
+  Brumley North Preserve in Chapel Hill.\n\nHow to join: Register free on t
+ he Triangle Land Conservancy event page.\n\nhttps://triangleland.org/event
+ /saturday-birding-at-brumley-7\n\nListed on Same Time Next Week.
+URL:https://triangleland.org/event/saturday-birding-at-brumley-7
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3620 Old State Hwy 10, Cha
+ pel Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Brumley North Nature Preser
+ ve (Triangle Land Conservancy)":geo:36.026487,-79.054499
+END:VEVENT
+BEGIN:VEVENT
+UID:c-saturday-birding-brumley-20270102@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270102T083000
+DTEND;TZID=America/New_York:20270102T110000
+SUMMARY:Saturday birding hike · Brumley North Nature Preserve
+LOCATION:Brumley North Nature Preserve (Triangle Land Conservancy)\, 3620 O
+ ld State Hwy 10\, Chapel Hill\, NC 27514
+DESCRIPTION:Free guided morning birding walk at Triangle Land Conservancy's
+  Brumley North Preserve in Chapel Hill.\n\nHow to join: Register free on t
+ he Triangle Land Conservancy event page.\n\nhttps://triangleland.org/event
+ /saturday-birding-at-brumley-7\n\nListed on Same Time Next Week.
+URL:https://triangleland.org/event/saturday-birding-at-brumley-7
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3620 Old State Hwy 10, Cha
+ pel Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Brumley North Nature Preser
+ ve (Triangle Land Conservancy)":geo:36.026487,-79.054499
+END:VEVENT
+BEGIN:VEVENT
+UID:c-peel-basketwoven-ornaments-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T180000
+DTEND;TZID=America/New_York:20261203T200000
+SUMMARY:Basketwoven ornaments workshop · Peel Gallery
+LOCATION:Peel Gallery\, 708 W Rosemary St\, Carrboro\, NC 27510
+DESCRIPTION:Hands-on small-group basketweaving workshop using locally grown
+  cattails and iris leaves to weave natural ornaments and cordage\, led by 
+ Angela Eastman (max 12 people).\n\nHow to join: Reserve a spot in Peel Gal
+ lery's online shop before the class.\n\nhttps://www.peel.gallery/events/bf
+ ja9ldwwuofw2sdykyri2yd23slcq\n\nListed on Same Time Next Week.
+URL:https://www.peel.gallery/events/bfja9ldwwuofw2sdykyri2yd23slcq
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="708 W Rosemary St, Carrbor
+ o, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Peel Gallery":geo:35.911053,-79.06
+ 6874
+END:VEVENT
+BEGIN:VEVENT
+UID:c-chpl-upcycled-gift-wrap-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T173000
+DTEND;TZID=America/New_York:20261216T190000
+SUMMARY:Upcycled gift wrapping party · Chapel Hill Public Library
+LOCATION:Chapel Hill Public Library (Meeting Room B)\, 100 Library Dr\, Cha
+ pel Hill\, NC 27514
+DESCRIPTION:Fifth annual community craft party where neighbors wrap gifts t
+ ogether using upcycled paper\, fabrics\, and library craft supplies.\n\nHo
+ w to join: Register free on the Chapel Hill Public Library event page.\n\n
+ https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-383
+ 80\n\nListed on Same Time Next Week.
+URL:https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-
+ 38380
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
+ l, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Chapel Hill Public Library (Meetin
+ g Room B)":geo:35.932099,-79.03575
+END:VEVENT
+BEGIN:VEVENT
+UID:c-chpl-trails-and-tales-20261212@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Trails & Tales audiobook walk · Chapel Hill Public Library
+LOCATION:Chapel Hill Public Library\, 100 Library Dr\, Chapel Hill\, NC 275
+ 14
+DESCRIPTION:Monthly adult walking and book-talk club combining an easy grou
+ p walk around Pritchard Park with casual conversation about what everyone 
+ is listening to or reading.\n\nSecond Saturday of the month\n\nHow to join
+ : Register free on the Chapel Hill Public Library event page before 10am.\
+ n\nhttps://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
+ g-group-36284\n\nListed on Same Time Next Week.
+URL:https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
+ g-group-36284
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
+ l, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Chapel Hill Public Library":geo:35
+ .932099,-79.03575
+END:VEVENT
+BEGIN:VEVENT
+UID:c-chpl-trails-and-tales-20270109@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Trails & Tales audiobook walk · Chapel Hill Public Library
+LOCATION:Chapel Hill Public Library\, 100 Library Dr\, Chapel Hill\, NC 275
+ 14
+DESCRIPTION:Monthly adult walking and book-talk club combining an easy grou
+ p walk around Pritchard Park with casual conversation about what everyone 
+ is listening to or reading.\n\nSecond Saturday of the month\n\nHow to join
+ : Register free on the Chapel Hill Public Library event page before 10am.\
+ n\nhttps://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
+ g-group-36284\n\nListed on Same Time Next Week.
+URL:https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
+ g-group-36284
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
+ l, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Chapel Hill Public Library":geo:35
+ .932099,-79.03575
+END:VEVENT
+BEGIN:VEVENT
+UID:c-chpl-storytime-adults-20261209@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261209T183000
+DTEND;TZID=America/New_York:20261209T193000
+SUMMARY:Storytime for Adults · Chapel Hill Public Library
+LOCATION:Chapel Hill Public Library (Meeting Room A)\, 100 Library Dr\, Cha
+ pel Hill\, NC 27514
+DESCRIPTION:Monthly adult read-aloud and literary gathering (ages 18+) host
+ ed by Chapel Hill Public Library.\n\nSecond Wednesday of the month (18+)\n
+ \nHow to join: Register free on the Chapel Hill Public Library event page.
+ \n\nhttps://chapelhillpubliclibrary.org/event/byobook-club-21629\n\nListed
+  on Same Time Next Week.
+URL:https://chapelhillpubliclibrary.org/event/byobook-club-21629
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
+ l, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Chapel Hill Public Library (Meetin
+ g Room A)":geo:35.932099,-79.03575
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20261130@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261130T190000
+DTEND;TZID=America/New_York:20261130T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20261207@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20261214@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20261221@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20261228@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20270104@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20270111@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261125@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261125T190000
+DTEND;TZID=America/New_York:20261125T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261202@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261209@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261223@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20261230@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20270106@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-cake-and-cards-20270113@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T210000
+SUMMARY:Cake & Cards game night · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Wednesday game night with a fresh cake from the brewery\
+ , a resident Mah Jong group you can join\, and house board and card games.
+ \n\nHow to join: Just show up around 7pm—join the resident Mah Jong tabl
+ e\, borrow a house game\, or bring your own.\n\nhttps://www.dingodogbrewin
+ g.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
 END:VEVENT
 END:VCALENDAR
