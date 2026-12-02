@@ -459,12 +459,15 @@
       "firstTime": "Register on the Claymakers website first. It's a one-day sampler, so you don't need to know anything beforehand. Clothes you don't mind getting messy are a good idea.",
       "url": "https://www.claymakers.org/classes",
       "verifyNote": "Spots are limited, so register early. Winter 2027 dates aren't announced yet.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "isClass": true,
       "geo": [
         35.980271,
         -78.877919
-      ]
+      ],
+      "hold": true,
+      "holdReason": "Dec 5 and Dec 6 one-day wheel sessions are sold out (waitlist only); restore when next open session is posted",
+      "holdSince": "2026-12-02"
     },
     {
       "id": "d-craft-night",
@@ -528,9 +531,9 @@
       "description": "Weekly social crafting night for knitters, crocheters, cross-stitchers and paper crafters at a downtown brewery.",
       "howToJoin": "Just show up",
       "firstTime": "Just show up and bring a work in progress, like knitting or cross-stitch. It's a relaxed social night, so you can chat as much or as little as you like.",
-      "url": "https://www.discoverdurham.com/events/craft-draft/",
+      "url": "https://crankarmbrewing.com/events/",
       "verifyNote": "Meets every Tuesday. Check holiday weeks.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.999817,
         -78.904662
@@ -624,9 +627,9 @@
       "description": "Free weekly downtown group run for all paces that ends back at the brewery for social time.",
       "howToJoin": "Just show up",
       "firstTime": "Just show up. Pick the 2-, 3- or 5-mile route, then head back to the brewery to hang out. Bring water.",
-      "url": "https://www.discoverdurham.com/events/crunk-run-club/",
+      "url": "https://crunkrunclub.com/",
       "verifyNote": "Check the day with the brewery before you go: it's usually listed on Mondays, but some listings say Tuesdays.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.999817,
         -78.904662
@@ -1011,13 +1014,14 @@
       "cost": "Free for guests (dues if you join)",
       "description": "Durham's oldest Toastmasters club (est. 1953): friendly public-speaking practice with the same members twice a month.",
       "howToJoin": "Visit as a guest (turn between Hot Dog House and Wendy's); contact via durhamtoastmasters.org",
-      "url": "http://www.durhamtoastmasters.org/",
+      "url": "https://1203.toastmastersclubs.org/",
       "verifyNote": "Check meeting schedule around holiday weeks. Another option is Bull City Toastmasters: 2nd and 4th Thursdays at 6:30pm, 245 NC-54 Ste 101 (hybrid).",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-12-02",
       "geo": [
         36.021051,
         -78.950463
-      ]
+      ],
+      "evidence": "1203.toastmastersclubs.org confirms Durham Toastmasters Club (Club 1203) active site (checked Dec 2, 2026)."
     },
     {
       "id": "d-improv-jam",
@@ -1848,9 +1852,9 @@
       "description": "Bring any project (stitching, sketching, scrapbooking) and meet other makers over a beer. Hosted by The Anna Effect.",
       "howToJoin": "Just show up",
       "firstTime": "Just show up with any project, like stitching, sketching or scrapbooking. You can work quietly or chat with other makers.",
-      "url": "https://www.visitraleigh.com/event/bring-your-own-craft-night-at-raleigh-brewing/103060/",
+      "url": "https://www.raleighbrewing.com/events",
       "verifyNote": "Dates are posted through Dec 30, 2026, and it may end around 8:30. Check that it continues in 2027.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.793005,
         -78.686029
@@ -1916,14 +1920,15 @@
       "description": "Inclusive social run club for all levels, explicitly pitched as a way to exercise and meet people. The bar's Tuesday trivia starts right after.",
       "howToJoin": "Arrive 5-10 minutes early to sign a waiver on your phone; ask for the directors, Aaron or Tyler",
       "firstTime": "Arrive 5-10 minutes early to sign a waiver on your phone, and ask for the directors, Aaron or Tyler. Routes are 1-5 miles, so pick what suits you. Bring water.",
-      "url": "https://www.visitraleigh.com/event/stonewall-run-club-meet-up/104057/",
+      "url": "https://stonewallraleigh.org/run-club/",
       "verifyNote": "Meets at Wolfe & Porter.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.781125,
         -78.655823
       ],
-      "short": "Stonewall Run Club"
+      "short": "Stonewall Run Club",
+      "evidence": "stonewallraleigh.org/run-club lists Run Club every Tuesday & Thursday at 6:30pm year-round, free to participate with waiver (checked Dec 2, 2026)."
     },
     {
       "id": "r-run-walk-club",
@@ -2098,7 +2103,8 @@
       "solo": true,
       "pick": true,
       "dates": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-18"
       ],
       "start": "18:30",
       "timeNote": "The group rotates between Triangle Rock Club gyms each Friday: Dec 11 here at Salvage Yard (Dec 4 Morrisville). Optional group dinner around 8:45pm.",
@@ -2110,7 +2116,7 @@
       "firstTime": "RSVP on Meetup first. Beginners and people who can't belay yet are welcome, and your first visit includes rental gear. Dinner afterward is part of the routine.",
       "url": "https://www.meetup.com/raleighrockclimbing/",
       "verifyNote": "Later Raleigh Fridays aren't visible yet. Check the Meetup page each week.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.810022,
         -78.617104
@@ -2240,9 +2246,9 @@
       "description": "Weekly light board game night with a new set of games each week. Whoever wins the most takes home a free 4-pack.",
       "howToJoin": "Just show up; questions to Triangletapsandtables@gmail.com",
       "firstTime": "Just show up. Each week has a new set of games, so you can jump in alongside everyone else. Questions go to Triangletapsandtables@gmail.com.",
-      "url": "https://www.visitraleigh.com/event/triangle-taps-and-tables/107076/",
+      "url": "https://www.trophybrewing.com/",
       "verifyNote": "Dates are posted through Dec 29, 2026. Check that it continues in 2027.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.761396,
         -78.658003
@@ -2513,13 +2519,14 @@
       "cost": "Free to visit (member dues apply if you join)",
       "description": "Weekly public-speaking club. Guests can just watch, with no pressure to speak until they're ready, and you see the same members every week.",
       "howToJoin": "Just show up as a guest",
-      "url": "http://843.toastmastersclubs.org/",
+      "url": "https://843.toastmastersclubs.org/",
       "verifyNote": "Check meeting schedule around holiday weeks.",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.815511,
         -78.682412
-      ]
+      ],
+      "evidence": "843.toastmastersclubs.org lists weekly Mondays at 7pm at 1901 Ridge Rd, Raleigh, next meeting Mon Dec 7, 2026 (checked Dec 2, 2026)."
     },
     {
       "id": "r-science-cafe",
@@ -2724,7 +2731,7 @@
       "timeNote": "Every Sunday at 8am on a different local trail.",
       "venue": "A different local trail each week",
       "noMap": true,
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "An all-paces group trail run that explores a new local trail each week. A standing weekly run is an easy way to become a familiar face.",
       "howToJoin": "Find the week's trail on Bull City Running's Facebook, Instagram, X/Twitter or Strava club.",
       "firstTime": "Check Bull City Running's Facebook, Instagram, X/Twitter or Strava club for the week's trail, then arrive for the 8am start. It's for all paces. Bring water.",
@@ -4249,7 +4256,7 @@
       "end": "19:30",
       "venue": "Durham County Library – South Regional Library (Adult Programming Room)",
       "address": "4505 S Alston Ave, Durham, NC 27713",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "Adults meet on the third Tuesday of every month to talk about a work of fiction. Everyone has read the same book, so there's always something to talk about.",
       "howToJoin": "Come to the Adult Programming Room at 6:30pm. Check the library's event page for this month's book.",
       "firstTime": "Read what you can of the month's book. It's fine to mostly listen at your first meeting. Arrive a few minutes early to get a seat and say hello.",
@@ -4291,7 +4298,7 @@
       "end": "11:30",
       "venue": "Durham County Library – North Regional Library (North Meeting Room)",
       "address": "221 Milton Rd, Durham, NC 27712",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A Monday-morning social group for knitters, crocheters and anyone doing other handwork. Bring a project and chat while you work; beginners can get tips from experienced crafters.",
       "howToJoin": "Drop in with whatever project you're working on.",
       "firstTime": "Bring any project, even a simple one, and a question to ask. Regulars come to show off their work and help people who are stuck.",
@@ -4364,7 +4371,7 @@
       "end": "10:00",
       "venue": "The Bike Library (TBL Cafe)",
       "address": "600 W Cabarrus St #113, Raleigh, NC 27603",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A casual, entry-level Sunday morning group run from The Bike Library's cafe in the Platform Raleigh courtyard. Pace varies by group, and everyone gets coffee afterward, which makes it easy to get to know the regulars.",
       "howToJoin": "Just show up at the TBL Cafe by 9am. The run heads out at 9:05am.",
       "firstTime": "Arrive a few minutes early and tell the run leader it's your first time so they can point you to a group at your pace. Coffee afterward is a relaxed time to talk.",
@@ -4402,7 +4409,7 @@
       "end": "21:00",
       "venue": "The Bike Library",
       "address": "600 W Cabarrus St #113, Raleigh, NC 27603",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A third-Friday open mic at a downtown bike shop and cafe, open to musicians, poets, storytellers and people who just want to listen. Talking with performers between sets is an easy way to meet people.",
       "howToJoin": "Show up on the third Friday. If you want to perform, arrive early and ask about a slot.",
       "firstTime": "You don't have to perform, and listeners are welcome. If you'd like to play or read, arrive early and ask the host how the sign-up list works.",
@@ -4434,7 +4441,7 @@
       "end": "21:00",
       "venue": "The Bike Library",
       "address": "600 W Cabarrus St #113, Raleigh, NC 27603",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "An evening of Spanish conversation and music, with Spanish-inspired drinks from the cafe. You don't need to speak Spanish to join in.",
       "howToJoin": "Just show up any time between 6 and 9pm.",
       "firstTime": "No Spanish is needed. It's fine to say you're a beginner and practice a few phrases. Sitting at a shared table is the easiest way into a conversation.",
@@ -4471,7 +4478,7 @@
       "end": "08:30",
       "venue": "DuPont Circle, Platform Raleigh Apartments (The Bike Library)",
       "address": "600 W Cabarrus St, Raleigh, NC 27603",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A casual, no-drop ride of 5–8 miles with a coffee stop, hosted by The Bike Library and billed as good for beginners. The coffee stop gives the group time to talk.",
       "howToJoin": "Bring a bike and a helmet and meet at DuPont Circle at Platform Raleigh Apartments by 7am.",
       "firstTime": "No-drop means the group waits for everyone, so you won't be left behind. Tell the ride leader it's your first time.",
@@ -4503,7 +4510,7 @@
       "end": "20:30",
       "venue": "The Bike Library",
       "address": "600 W Cabarrus St #113, Raleigh, NC 27603",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A bring-your-own-project craft night at a downtown bike shop and cafe. Working side by side makes it easy to start a conversation.",
       "howToJoin": "Just show up with whatever project you're working on.",
       "firstTime": "Bring something portable and low-mess. Asking someone what they're making is an easy opener. The cafe runs a slow bar that night, with no espresso or steamed-milk drinks.",
@@ -5146,7 +5153,7 @@
       "timeNote": "Rolls out at 7:30am. Rain can move it to another morning, so check the Oaks & Spokes calendar.",
       "venue": "Oak City Cycling (ride ends at Dix Park)",
       "address": "707 N Person St, Raleigh, NC 27604",
-      "cost": "Not listed",
+      "cost": "Free",
       "description": "A short, social first-Friday ride from Oak City Cycling to Dix Park, where riders brew or pour coffee outdoors and hang out.",
       "howToJoin": "Just show up with a bike",
       "firstTime": "Bring a thermos or your own coffee gear, or grab a cup on the way. Regulars often bring gear to share if you bring your own beans and water.",
@@ -5692,7 +5699,9 @@
       "dates": [
         "2026-12-06",
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-19",
+        "2026-12-20"
       ],
       "start": "16:00",
       "end": "21:45",
@@ -5705,7 +5714,7 @@
       "firstTime": "Ages 15+. You'll be outdoors and on your feet among big crowds, loud music and bright lights. Wear closed sneakers and warm layers; holiday-themed clothes are encouraged. Snacks, drinks and a meal are provided.",
       "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
       "evidence": "CERVIS event 3352 '2026 Holiday Express Event Volunteers' (eventdetail.php?event_id=3352&org_id=0105), meeting location Pullen Park, 520 Ashe Ave., Raleigh, NC 27606, all shifts 4:00 PM to 9:45 PM: Sun Dec 6 'Night 6' Spots Available 5; Sat Dec 12 'Night 12' Spots Available 2; Sun Dec 13 'Night 13' Spots Available 15. Sat Dec 5 full. Sat Dec 19 and Sun Dec 20 are makeup dates only. Ages 15+; meal provided. Checked Nov 13, 2026.",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.779352,
         -78.661965
@@ -9037,6 +9046,98 @@
       "firstTime": "Great for solo newcomers: the resident Mah Jong table welcomes players, and the vibe is relaxed and neighborly.",
       "url": "https://www.dingodogbrewing.com/events",
       "evidence": "dingodogbrewing.com/events lists Cake and Cards weekly Wednesdays 7–9pm, active Nov 18 and Nov 25, 2026 (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-beer-and-banjos-speakeasy",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Tue"
+        ]
+      },
+      "title": "Beer & Banjos acoustic series · Speakeasy Carrboro",
+      "short": "Beer & Banjos",
+      "category": "music",
+      "start": "19:00",
+      "end": "22:00",
+      "venue": "Speakeasy Carrboro",
+      "address": "100 E Main St, Carrboro, NC 27510",
+      "geo": [
+        35.910254,
+        -79.072191
+      ],
+      "cost": "Free (no cover; tips for musicians encouraged)",
+      "description": "Long-running weekly acoustic roots, bluegrass, and folk music night featuring rotating North Carolina musicians in downtown Carrboro.",
+      "howToJoin": "Just show up—no cover charge and no tickets needed.",
+      "firstTime": "Easy to drop in solo and sit at the bar or shared tables; music starts at 7pm every Tuesday.",
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "evidence": "speakeasycarrboro.com/live-music lists Beer and Banjos every Tuesday at 7:00 PM (Dec 1, 8, 15, 22, 29, 2026), always free with no cover (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "c-karaoke-speakeasy",
+      "city": "chapelhill",
+      "kind": "event",
+      "entry": "show",
+      "tier": "regular",
+      "recurrence": {
+        "type": "weekly",
+        "days": [
+          "Thu",
+          "Sun"
+        ]
+      },
+      "title": "Karaoke night · Speakeasy Carrboro",
+      "short": "Karaoke night",
+      "category": "music",
+      "start": "21:00",
+      "end": "23:30",
+      "venue": "Speakeasy Carrboro",
+      "address": "100 E Main St, Carrboro, NC 27510",
+      "geo": [
+        35.910254,
+        -79.072191
+      ],
+      "cost": "Free (no cover)",
+      "description": "Lively twice-weekly neighborhood karaoke night hosted by Empress at Speakeasy in downtown Carrboro.",
+      "howToJoin": "Just show up and put your song in with the host—free entry.",
+      "firstTime": "Friendly regulars cheer for every singer; totally fine to come solo and listen before signing up.",
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "evidence": "speakeasycarrboro.com/live-music lists Karaoke Night w/Empress every Thursday and Sunday at 9:00 PM throughout December 2026, always free with no cover (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "r-bike-library-book-club",
+      "city": "raleigh",
+      "kind": "event",
+      "entry": "show",
+      "tier": "confirmed",
+      "title": "Second Thursday Book Club · The Bike Library",
+      "short": "Bike Library book club",
+      "category": "books",
+      "dates": [
+        "2026-12-10"
+      ],
+      "start": "18:00",
+      "end": "19:00",
+      "timeNote": "Second Thursday of the month (December pick: Stoner by John Williams)",
+      "venue": "The Bike Library (TBL Cafe)",
+      "address": "600 W Cabarrus St #113, Raleigh, NC 27603",
+      "geo": [
+        35.774565,
+        -78.653018
+      ],
+      "cost": "Free",
+      "description": "Casual monthly neighborhood book discussion hosted at The Bike Library Cafe in downtown Raleigh.",
+      "howToJoin": "Just show up at the cafe; check the events page for each month's book pick.",
+      "firstTime": "No membership needed—grab a drink at the cafe counter and join the table even if you didn't finish every chapter.",
+      "url": "https://thebikelibrary.com/events",
+      "evidence": "thebikelibrary.com/events JSON lists 2nd Thursday Book Club at TBL Cafe on Thu Dec 10, 2026, 6:00–7:00pm (checked Dec 2, 2026).",
       "lastChecked": "2026-12-02"
     }
   ]

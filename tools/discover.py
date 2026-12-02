@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover newly posted upcoming events from 24 reliable Triangle anchor hubs.
+"""Discover newly posted upcoming events from 25 reliable Triangle anchor hubs.
 
 Uses structured JSON APIs wherever available (WordPress Tribe Events APIs and
 Squarespace `?format=json` calendars), standard iCal (`.ics`) feeds, structured
@@ -75,6 +75,7 @@ SQUARESPACE_HUBS = [
     ("Durham Art Guild", "https://www.durhamartguild.org/events", "durham"),
     ("Transfer Co. Food Hall", "https://www.transfercofoodhall.com/upcoming-events", "raleigh"),
     ("Claymakers", "https://www.claymakers.org/events", "durham"),
+    ("The Bike Library", "https://thebikelibrary.com/events", "raleigh"),
 ]
 
 # Optional standard RFC 5545 iCal (.ics) feeds: (source_name, ics_url, default_city)
@@ -89,8 +90,8 @@ HTML_HUBS = [
      {"jam", "blues", "open", "sunday", "tuesday", "thursday"}),
     ("Black Sheep Comedy", "https://www.blacksheepcomedy.com/classes", "chapelhill",
      {"level 1", "intro", "beginner", "improv", "sketch", "weeks"}),
-    ("Speakeasy Carrboro", "https://www.speakeasycarrboro.com/events/", "chapelhill",
-     {"open mic", "karaoke", "music", "weekly", "monthly"}),
+    ("Speakeasy Carrboro", "https://www.speakeasycarrboro.com/live-music/", "chapelhill",
+     {"open mic", "karaoke", "banjo", "acoustic", "cabaret", "weekly", "monthly"}),
 ]
 
 MON_MAP = {

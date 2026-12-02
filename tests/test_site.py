@@ -90,6 +90,10 @@ class TestBuild(unittest.TestCase):
         ld = json.loads(html[ld_start:ld_end].replace("<\\/", "</"))
         self.assertEqual(ld["@context"], "https://schema.org")
         self.assertGreater(len(ld["@graph"]), 10)
+        timed = [x for x in ld["@graph"] if x.get("@type") == "Event" and "T" in x.get("startDate", "")]
+        self.assertGreater(len(timed), 10)
+        self.assertTrue(all(x["startDate"].endswith(("-05:00", "-04:00")) and "endDate" in x for x in timed))
+        self.assertTrue(any(isinstance(x.get("location", {}).get("geo"), dict) for x in timed))
         self.assertTrue((ROOT / "print" / "corkboard-flyer.pdf").exists())
 
     def test_candidates_and_discover_helpers(self):
@@ -343,14 +347,16 @@ class TestDiscoverAndTriage(unittest.TestCase):
             self.assertEqual(rejected[0]["id"], "r-nope")
             self.assertEqual(rejected[0]["reason"], "Too promotional")
 
-        # Verify lint catches missing vtype on volunteer listing
+        # Verify lint catches missing vtype on volunteer listing and aggregator URLs
         vol = [{
             "id": "d-vol-test", "city": "durham", "kind": "event", "category": "volunteer",
             "philanthropy": True, "title": "Test Shift", "entry": "signup",
             "tier": "confirmed", "dates": ["2026-12-20"],
+            "url": "https://www.visitraleigh.com/event/test/123/",
         }]
         warns = build.lint_events(vol, dt.date(2026, 12, 10), build.holidays([2026]))
         self.assertTrue(any("missing vtype" in w for w in warns))
+        self.assertTrue(any("aggregator URL" in w for w in warns))
 
 
 class TestClientJS(unittest.TestCase):

@@ -27,8 +27,14 @@ import struct
 import zlib
 from collections import defaultdict
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
+NY = ZoneInfo("America/New_York")
+AGGREGATOR_HOSTS = (
+    "visitraleigh.com", "visitchapelhill.org", "discoverdurham.com",
+    "triangleonthecheap.com", "allevents.in", "patch.com",
+)
 HORIZON_DAYS = 42
 ICS_PAST_DAYS = 7
 DAYS = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
@@ -288,6 +294,9 @@ def lint_events(events, today, hol):
             warnings.append(f"missing geo pin: {eid} ({e['address']})")
         if e.get("philanthropy") and not e.get("vtype"):
             warnings.append(f"missing vtype on volunteer listing: {eid}")
+        u_low = (e.get("url") or "").lower()
+        if any(host in u_low for host in AGGREGATOR_HOSTS):
+            warnings.append(f"aggregator URL (link organizer page instead): {eid} ({e.get('url')})")
         for field in ("title", "description", "firstTime", "timeNote", "howToJoin", "verifyNote", "schedule"):
             val = e.get(field) or ""
             m_hit = stale_re.search(val)
@@ -482,6 +491,12 @@ ICON_SVG = (
 )
 
 
+def _ny_iso(day_iso, hm_str):
+    y, m, dd = map(int, day_iso.split("-"))
+    hh, mm = map(int, hm_str.split(":"))
+    return dt.datetime(y, m, dd, hh, mm, tzinfo=NY).isoformat()
+
+
 def structured_data_json(client, today, site_url):
     """Compact Schema.org WebSite + upcoming 7-day Event JSON-LD for search indexing."""
     cutoff = (today + dt.timedelta(days=7)).isoformat()
@@ -498,18 +513,28 @@ def structured_data_json(client, today, site_url):
         if not upcoming:
             continue
         day = upcoming[0]
+        loc = {
+            "@type": "Place",
+            "name": e.get("venue") or e["title"],
+            **({"address": e["address"]} if e.get("address") else {}),
+        }
+        if e.get("geo") and len(e["geo"]) == 2:
+            loc["geo"] = {"@type": "GeoCoordinates", "latitude": e["geo"][0], "longitude": e["geo"][1]}
         item = {
             "@type": "Event",
             "name": e["title"],
-            "startDate": f"{day}T{e['start']}:00" if e.get("start") else day,
+            "startDate": _ny_iso(day, e["start"]) if e.get("start") else day,
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "eventStatus": "https://schema.org/EventScheduled",
-            "location": {
-                "@type": "Place",
-                "name": e.get("venue") or e["title"],
-                **({"address": e["address"]} if e.get("address") else {}),
-            },
+            "location": loc,
         }
+        if e.get("start"):
+            end_hm = e.get("end") or plus_two(e["start"])
+            end_day = (d(day) + dt.timedelta(days=1)).isoformat() if end_hm <= e["start"] else day
+            item["endDate"] = _ny_iso(end_day, end_hm)
+        is_free, _ = cost_info(e.get("cost"))
+        if is_free:
+            item["isAccessibleForFree"] = True
         if e.get("description"):
             item["description"] = e["description"]
         if e.get("url"):

@@ -833,7 +833,7 @@ a { color: var(--ink-fg); }
     var h = '<section class="plansec"><div class="secthead"><h2>Upcoming shifts</h2>' +
       (roles.length ? '<button type="button" class="jumplink" data-jump="ongoing-roles">Jump to ongoing roles \u2193</button>' : '') + '</div>';
     if (shifts.length) {
-      h += '<div class="items">' + shifts.slice(0, 40).map(function (x) { return rowHtml(x.e, x.k, true); }).join('') + '</div>';
+      h += '<div class="items">' + shifts.map(function (x) { return rowHtml(x.e, x.k, true); }).join('') + '</div>';
     } else {
       h += '<p class="none">No dated shifts listed' + (state.city === 'all' ? ' right now.' : ' here right now. ') +
         (state.city === 'all' ? '' : '<button type="button" class="linkish footlink" data-city="all">Show the whole Triangle</button>.') + '</p>';
@@ -1007,14 +1007,21 @@ a { color: var(--ink-fg); }
   function openModal(html, label) {
     if (!modalOpen) lastFocus = document.activeElement;
     sheet.innerHTML = '<button type="button" class="close" data-close="1" aria-label="Close">' + I.close + '</button>' + html;
-    sheet.setAttribute('aria-label', label);
+    var h = sheet.querySelector('h2');
+    if (h) {
+      h.id = 'sheet-title';
+      sheet.setAttribute('aria-labelledby', 'sheet-title');
+      sheet.removeAttribute('aria-label');
+    } else {
+      sheet.removeAttribute('aria-labelledby');
+      sheet.setAttribute('aria-label', label);
+    }
     modal.hidden = false;
     modalOpen = true;
     setBgInert(true);
     updateDocTitle(label);
     document.body.classList.add('noscroll');
     sheet.scrollTop = 0;
-    var h = sheet.querySelector('h2');
     (h || sheet).focus({ preventScroll: true });
   }
   function hideModal() {
@@ -1095,9 +1102,11 @@ a { color: var(--ink-fg); }
     var e = EV[id];
     if (!e) return;
     if (!k && e.kind !== 'program') k = nextDate(e);
+    var wasOpen = modalOpen;
     openModal(detailHtml(e, k), e.title);
-    if (push && !pushed) pushHash('ev-' + id + (k ? '-' + compact(k) : ''));
-    else if (push && pushed) { try { history.replaceState(history.state, '', '#ev-' + id + (k ? '-' + compact(k) : '')); } catch (err) { /* ignore */ } }
+    var hash = 'ev-' + id + (k ? '-' + compact(k) : '');
+    if (push && !pushed && !wasOpen) pushHash(hash);
+    else if (push) { try { history.replaceState(history.state, '', '#' + hash); } catch (err) { /* ignore */ } }
   }
 
   var subFeed = null;
@@ -1275,6 +1284,15 @@ a { color: var(--ink-fg); }
   }
   window.addEventListener('hashchange', route);
   window.addEventListener('popstate', route);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) return;
+    var fresh = nyNow();
+    if (fresh.day !== TODAY || fresh.hm !== NOW_HM) {
+      var dayChanged = fresh.day !== TODAY;
+      TODAY = fresh.day; NOW_HM = fresh.hm;
+      if (!modalOpen && (dayChanged || state.view === 'week')) render();
+    }
+  });
   route();
 })();
 </script>

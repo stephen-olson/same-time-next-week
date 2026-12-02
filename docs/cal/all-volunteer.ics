@@ -1094,7 +1094,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3315 Vinson Ct, Raleigh, N
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261206@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261206T160000
 DTEND;TZID=America/New_York:20261206T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -1113,7 +1113,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -1132,9 +1132,47 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T214500
+SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
+  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
+ mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
+ t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
+ Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
+ y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
+ ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-2-20261219@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261219T160000
+DTEND;TZID=America/New_York:20261219T214500
+SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
+  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
+ mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
+ t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
+ Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
+ y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
+ ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-2-20261220@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261220T160000
+DTEND;TZID=America/New_York:20261220T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
 LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
 DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival

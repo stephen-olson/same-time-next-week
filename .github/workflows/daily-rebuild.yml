@@ -35,6 +35,7 @@ jobs:
 
           build_and_push() {
             TZ=America/New_York python3 -I build.py --today "$TODAY"
+            python3 -m unittest discover -s tests
             if git diff --quiet -- docs; then
               echo "Already up to date for $TODAY."
               return 0

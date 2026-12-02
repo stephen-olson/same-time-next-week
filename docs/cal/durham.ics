@@ -354,42 +354,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
  997239,-78.903792
 END:VEVENT
 BEGIN:VEVENT
-UID:d-intro-to-pottery-wheel-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Intro to wheel\, one day · Claymakers
-LOCATION:Claymakers\, 470 Salem St\, Durham\, NC 27703
-DESCRIPTION:One-day wheel sampler at Durham's long-running community clay s
- tudio\; its roughly 7-week classes include open-studio access.\n\nClass ti
- mes aren't listed yet.\n\nHow to join: Sold out. Join the waitlist on the 
- Claymakers class page\, or join their newsletter for the next session\n\nB
- efore you go: Spots are limited\, so register early. Winter 2027 dates are
- n't announced yet.\n\nhttps://www.claymakers.org/classes\n\nListed on Same
-  Time Next Week.
-URL:https://www.claymakers.org/classes
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="470 Salem St, Durham, NC 2
- 7703";X-APPLE-RADIUS=70;X-TITLE="Claymakers":geo:35.980271,-78.877919
-END:VEVENT
-BEGIN:VEVENT
-UID:d-intro-to-pottery-wheel-20261206@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Intro to wheel\, one day · Claymakers
-LOCATION:Claymakers\, 470 Salem St\, Durham\, NC 27703
-DESCRIPTION:One-day wheel sampler at Durham's long-running community clay s
- tudio\; its roughly 7-week classes include open-studio access.\n\nClass ti
- mes aren't listed yet.\n\nHow to join: Sold out. Join the waitlist on the 
- Claymakers class page\, or join their newsletter for the next session\n\nB
- efore you go: Spots are limited\, so register early. Winter 2027 dates are
- n't announced yet.\n\nhttps://www.claymakers.org/classes\n\nListed on Same
-  Time Next Week.
-URL:https://www.claymakers.org/classes
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="470 Salem St, Durham, NC 2
- 7703";X-APPLE-RADIUS=70;X-TITLE="Claymakers":geo:35.980271,-78.877919
-END:VEVENT
-BEGIN:VEVENT
 UID:d-craft-night-20261210@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T170000
@@ -425,7 +389,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261201@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261201T183000
 DTEND;TZID=America/New_York:20261201T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -434,16 +398,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261208@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261208T183000
 DTEND;TZID=America/New_York:20261208T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -452,16 +416,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261215@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -470,16 +434,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261222@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -488,16 +452,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261229@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -506,16 +470,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20270105@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -524,16 +488,16 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20270112@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -542,9 +506,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
  gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
- \n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
+ Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
+ ame Time Next Week.
+URL:https://crankarmbrewing.com/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
  lding)":geo:35.999817,-78.904662
@@ -837,7 +801,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261130@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
 DTEND;TZID=America/New_York:20261130T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -846,16 +810,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261207@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
 DTEND;TZID=America/New_York:20261207T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -864,16 +828,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261214@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261214T183000
 DTEND;TZID=America/New_York:20261214T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -882,16 +846,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261221@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -900,16 +864,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261228@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -918,16 +882,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20270104@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -936,16 +900,16 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20270111@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -954,9 +918,9 @@ DESCRIPTION:Free weekly downtown group run for all paces that ends back at
  the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
  l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
  day with the brewery before you go: it's usually listed on Mondays\, but s
- ome listings say Tuesdays.\n\nhttps://www.discoverdurham.com/events/crunk-
- run-club/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/crunk-run-club/
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
  817,-78.904662

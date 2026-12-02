@@ -14,7 +14,7 @@ Things to do with people in Durham, Raleigh, and Chapel Hill & Carrboro, NC: jam
 | `docs/cal/*.ics` | Calendar feeds for Apple, Google and Outlook. |
 | `UPDATE.md` | The weekly listing check: rules and steps. |
 | `tools/snapshot.py` | Saves the date and time lines from each organizer page for the weekly check (with a Playwright Chromium fallback for JS-rendered calendars). |
-| `tools/discover.py` | Scans 24 Triangle anchor hubs (WordPress Tribe & Squarespace JSON APIs, Chapel Hill Public Library, iCal `.ics`, and HTML hubs) for newly posted hikes, jams, dances, classes, and volunteer shifts and writes `discover.json` on the `snapshots` branch. |
+| `tools/discover.py` | Scans 25 Triangle anchor hubs (WordPress Tribe & Squarespace JSON APIs, Chapel Hill Public Library, iCal `.ics`, and HTML hubs) for newly posted hikes, jams, dances, classes, and volunteer shifts and writes `discover.json` on the `snapshots` branch. |
 | `tools/triage.py` | Diffs this week's snapshots against last week's and writes `briefing.md` on the `snapshots` branch (expiring confirmed events, dead links/cancellations, changed pages, held watch, thin-topic radar, and fresh leads). |
 | `tools/candidates.py` | CLI helper (`list`, `promote`, `reject`) to review `data/candidates.json` without hand-editing JSON and remember rejected leads in `data/rejected.json`. |
 | `.github/workflows/daily-rebuild.yml` | Rebuilds the site every morning so dates roll forward on their own, even if the weekly check doesn't run. No Claude usage. |
@@ -36,7 +36,7 @@ Every day at about 5am Eastern, a GitHub Action rebuilds the site from `data/eve
 
 Every week:
 
-1. Monday evening (20:17 UTC, with a backup at 05:17 UTC Tuesday), a GitHub Action saves page copies from each organizer, scans 24 Triangle anchor hubs, and builds a week-over-week triage briefing (`briefing.md`) on the `snapshots` branch.
+1. Monday evening (20:17 UTC, with a backup at 05:17 UTC Tuesday), a GitHub Action saves page copies from each organizer, scans 25 Triangle anchor hubs, and builds a week-over-week triage briefing (`briefing.md`) on the `snapshots` branch.
 2. Tuesday at about 15:00 UTC (10am Eastern), right after the owner's weekly Claude usage resets, a scheduled Claude Code cloud session follows `UPDATE.md`. Starting from `briefing.md`, it prioritizes expiring events, dead links, cancellations, and changed pages, scouts fresh Triangle leads (from `discover.json`, TikTok, Reddit, and local volunteer hubs) into `data/candidates.json`, runs tests, rebuilds the site and publishes it.
 
 ## How listings work
