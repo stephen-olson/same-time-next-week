@@ -320,7 +320,12 @@ def fetch_with_browser(urls):
     with sync_playwright() as p:
         # Use a Chrome UA matching Chromium's TLS fingerprint to avoid Safari-on-Chrome WAF 403s.
         browser = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
-        ctx = browser.new_context(user_agent=CHROME_UA, locale="en-US", viewport={"width": 1280, "height": 900})
+        ctx = browser.new_context(
+            user_agent=CHROME_UA,
+            locale="en-US",
+            timezone_id="America/New_York",
+            viewport={"width": 1280, "height": 900},
+        )
         page = ctx.new_page()
         page.set_default_timeout(25_000)
         for url in urls:

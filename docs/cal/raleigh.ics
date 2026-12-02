@@ -3025,6 +3025,65 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
  5
 END:VEVENT
 BEGIN:VEVENT
+UID:r-feet-friendly-fridays-20261204@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261204T183000
+DTEND;TZID=America/New_York:20261204T203000
+SUMMARY:Beginner line dancing · John Chavis Community Center
+LOCATION:John Chavis Community Center\, 505 Martin Luther King Jr Blvd\, Ra
+ leigh\, NC 27601
+DESCRIPTION:Feet Friendly Fridays teaches the basic steps of hip-hop and so
+ ul line dancing and how to follow called cues\, so new dances come easier.
+  Expect a good workout.\n\nFinal fall session on Dec 4\n\nHow to join: Reg
+ ister for the date you want in Raleigh RecLink (search 'Feet Friendly Frid
+ ays') by the day before\, or call the center at 919-996-6590.\n\nhttps://n
+ craleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=5168731
+ 99\n\nListed on Same Time Next Week.
+URL:https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&
+ FMID=516873199
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="505 Martin Luther King Jr 
+ Blvd, Raleigh, NC 27601";X-APPLE-RADIUS=70;X-TITLE="John Chavis Community 
+ Center":geo:35.768126,-78.630052
+END:VEVENT
+BEGIN:VEVENT
+UID:r-candle-making-night-20261204@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261204T183000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Candle making night · Brier Creek Community Center
+LOCATION:Brier Creek Community Center\, 10810 Globe Rd\, Raleigh\, NC 27617
+DESCRIPTION:A Gals & Pals Night Out craft evening from Raleigh Parks: make 
+ candles\, sip a mocktail and meet other adults. The series is meant for ma
+ king new friends as much as crafts.\n\nHow to join: Register in Raleigh Re
+ cLink (activity CCGALSPALS-001) by Dec 3\, or call the center at 919-996-3
+ 301.\n\nhttps://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Modul
+ e=AR&FMID=517706770\n\nListed on Same Time Next Week.
+URL:https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&
+ FMID=517706770
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="10810 Globe Rd, Raleigh, N
+ C 27617";X-APPLE-RADIUS=70;X-TITLE="Brier Creek Community Center":geo:35.9
+ 00998,-78.807901
+END:VEVENT
+BEGIN:VEVENT
+UID:r-ornament-making-night-20261211@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Ornament making night · Kiwanis Community Center
+LOCATION:Kiwanis Community Center\, 2525 Noble Rd\, Raleigh\, NC 27608
+DESCRIPTION:A Gals & Pals Night Out craft evening from Raleigh Parks: make 
+ handmade holiday ornaments\, sip a mocktail and meet other adults.\n\nHow 
+ to join: Register in Raleigh RecLink (activity CCGALSPALS-028) by Dec 10\,
+  or call the center at 919-996-3135.\n\nhttps://ncraleighweb.myvscloud.com
+ /webtrac/web/iteminfo.html?Module=AR&FMID=517607774\n\nListed on Same Time
+  Next Week.
+URL:https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&
+ FMID=517607774
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2525 Noble Rd, Raleigh, NC
+  27608";X-APPLE-RADIUS=70;X-TITLE="Kiwanis Community Center":geo:35.814458
+ ,-78.631553
+END:VEVENT
+BEGIN:VEVENT
 UID:r-wheel-throwing-class-20261211@same-time-next-week
 DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261211T180000
@@ -3080,9 +3139,81 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2110 Blue Ridge Rd, Raleig
 END:VEVENT
 BEGIN:VEVENT
 UID:r-potluck-and-games-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261205T173000
 DTEND;TZID=America/New_York:20261205T200000
+SUMMARY:Potluck\, games & song swap · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave\, Ral
+ eigh\, NC 27607
+DESCRIPTION:A monthly all-ages community evening: a shared potluck dinner\,
+  then family-friendly board games and a song swap.\n\nPotluck dinner at 5:
+ 30pm\; games and song swap 6:30–8pm\n\nHow to join: Just show up\; bring
+ ing a dish to share is welcome but optional\n\nhttps://uufr.org/connect/sa
+ turday-socials/\n\nListed on Same Time Next Week.
+URL:https://uufr.org/connect/saturday-socials/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
+UID:r-potluck-and-games-20270109@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T200000
+SUMMARY:Potluck\, games & song swap · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave\, Ral
+ eigh\, NC 27607
+DESCRIPTION:A monthly all-ages community evening: a shared potluck dinner\,
+  then family-friendly board games and a song swap.\n\nPotluck dinner at 5:
+ 30pm\; games and song swap 6:30–8pm\n\nHow to join: Just show up\; bring
+ ing a dish to share is welcome but optional\n\nhttps://uufr.org/connect/sa
+ turday-socials/\n\nListed on Same Time Next Week.
+URL:https://uufr.org/connect/saturday-socials/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
+UID:r-potluck-and-games-20270313@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270313T173000
+DTEND;TZID=America/New_York:20270313T200000
+SUMMARY:Potluck\, games & song swap · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave\, Ral
+ eigh\, NC 27607
+DESCRIPTION:A monthly all-ages community evening: a shared potluck dinner\,
+  then family-friendly board games and a song swap.\n\nPotluck dinner at 5:
+ 30pm\; games and song swap 6:30–8pm\n\nHow to join: Just show up\; bring
+ ing a dish to share is welcome but optional\n\nhttps://uufr.org/connect/sa
+ turday-socials/\n\nListed on Same Time Next Week.
+URL:https://uufr.org/connect/saturday-socials/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
+UID:r-potluck-and-games-20270410@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270410T173000
+DTEND;TZID=America/New_York:20270410T200000
+SUMMARY:Potluck\, games & song swap · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave\, Ral
+ eigh\, NC 27607
+DESCRIPTION:A monthly all-ages community evening: a shared potluck dinner\,
+  then family-friendly board games and a song swap.\n\nPotluck dinner at 5:
+ 30pm\; games and song swap 6:30–8pm\n\nHow to join: Just show up\; bring
+ ing a dish to share is welcome but optional\n\nhttps://uufr.org/connect/sa
+ turday-socials/\n\nListed on Same Time Next Week.
+URL:https://uufr.org/connect/saturday-socials/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
+UID:r-potluck-and-games-20270508@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270508T173000
+DTEND;TZID=America/New_York:20270508T200000
 SUMMARY:Potluck\, games & song swap · UU Fellowship of Raleigh
 LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave\, Ral
  eigh\, NC 27607
@@ -3402,6 +3533,139 @@ URL:https://www.theatreraleigh.com/open-mic-night
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3031 Barrow Dr, Raleigh, N
  C 27616";X-APPLE-RADIUS=70;X-TITLE="The Green Room, Theatre Raleigh":geo:3
  5.866823,-78.58759
+END:VEVENT
+BEGIN:VEVENT
+UID:r-produce-giveaway-20261206@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261206T163000
+DTEND;TZID=America/New_York:20261206T183000
+SUMMARY:Share It! produce giveaway · Moore Square
+LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
+DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
+ ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
+ ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
+ ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
+ and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
+ 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
+ for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
+ g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
+ 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T110000
+DTEND;TZID=America/New_York:20261203T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261205@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261215@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261215T110000
+DTEND;TZID=America/New_York:20261215T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T110000
+DTEND;TZID=America/New_York:20261216T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261229@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261230@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
 END:VEVENT
 BEGIN:VEVENT
 UID:r-go-club-20261130@same-time-next-week
@@ -4970,5 +5234,43 @@ URL:https://shepherds-table.org/volunteer/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
   of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-ncsu-contra-dance-20270116@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270116T183000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Contra dance · Talley Student Union (NCSU)
+LOCATION:Talley Student Union\, Coastal Ballroom (NCSU)\, 2610 Cates Ave\, 
+ Raleigh\, NC 27606
+DESCRIPTION:Open-to-the-public contra dance hosted by NCSU Contra Club and 
+ listed with Triangle Country Dancers\, with live string music and a caller
+  teaching every dance.\n\nBeginner lesson at 6:30pm\; live-band dancing 7
+ –10pm\n\nHow to join: Pay at the door (cash or Venmo)\; no registration 
+ or partner needed.\n\nhttps://www.tcdancers.org/new-events/2027/01/16/ncsu
+ -contra-dance\n\nListed on Same Time Next Week.
+URL:https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2610 Cates Ave, Raleigh, N
+ C 27606";X-APPLE-RADIUS=70;X-TITLE="Talley Student Union, Coastal Ballroom
+  (NCSU)":geo:35.783968,-78.670919
+END:VEVENT
+BEGIN:VEVENT
+UID:r-ncsu-contra-dance-20270221@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270221T183000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Contra dance · Talley Student Union (NCSU)
+LOCATION:Talley Student Union\, Coastal Ballroom (NCSU)\, 2610 Cates Ave\, 
+ Raleigh\, NC 27606
+DESCRIPTION:Open-to-the-public contra dance hosted by NCSU Contra Club and 
+ listed with Triangle Country Dancers\, with live string music and a caller
+  teaching every dance.\n\nBeginner lesson at 6:30pm\; live-band dancing 7
+ –10pm\n\nHow to join: Pay at the door (cash or Venmo)\; no registration 
+ or partner needed.\n\nhttps://www.tcdancers.org/new-events/2027/01/16/ncsu
+ -contra-dance\n\nListed on Same Time Next Week.
+URL:https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2610 Cates Ave, Raleigh, N
+ C 27606";X-APPLE-RADIUS=70;X-TITLE="Talley Student Union, Coastal Ballroom
+  (NCSU)":geo:35.783968,-78.670919
 END:VEVENT
 END:VCALENDAR

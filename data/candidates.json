@@ -84,5 +84,81 @@
     "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
     "lastChecked": "2026-12-02",
     "whyItQualifies": "Established local conservation nonprofit (TLC), recurring monthly-style Saturday birding series (#7), free, verified live via TLC's events API for Dec 5, 2026."
+  },
+  {
+    "id": "r-ncma-art-and-arcana",
+    "city": "raleigh",
+    "kind": "event",
+    "entry": "signup",
+    "tier": "confirmed",
+    "title": "Art & Arcana D&D adventure · NC Museum of Art",
+    "short": "Museum D&D adventure",
+    "category": "games",
+    "dates": [
+      "2026-12-09"
+    ],
+    "start": "17:30",
+    "end": "20:30",
+    "venue": "NC Museum of Art, West Building Café",
+    "address": "2110 Blue Ridge Rd, Raleigh, NC 27607",
+    "geo": [
+      35.810503,
+      -78.702178
+    ],
+    "cost": "$40 ($30 members)",
+    "description": "Guided one-shot tabletop RPG adventure inspired by the museum's art collection, led by Tall Tale RPG.",
+    "howToJoin": "Buy a ticket on the NCMA event page.",
+    "firstTime": "Designed as a bite-sized standalone adventure with guidance for newcomers.",
+    "url": "https://ncartmuseum.org/event/art-and-arcana-a-museum-inspired-dd-adventure-with-tall-tale-rpg/",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Surfaced by discover.py from NCMA's Tribe JSON API; established institution, social tabletop format built for newcomers, $40 is within the one-day cap."
+  },
+  {
+    "id": "c-ncbg-forest-bathing",
+    "city": "chapelhill",
+    "kind": "event",
+    "entry": "signup",
+    "tier": "confirmed",
+    "title": "Almost Winter Forest Bathing Walk · NC Botanical Garden",
+    "short": "Forest bathing walk",
+    "category": "fitness",
+    "dates": [
+      "2026-12-05"
+    ],
+    "start": "13:00",
+    "end": "15:30",
+    "venue": "North Carolina Botanical Garden",
+    "address": "100 Old Mason Farm Rd, Chapel Hill, NC 27517",
+    "cost": "$35",
+    "description": "Guided slow-paced nature walk through the Botanical Garden grounds focused on mindful observation and seasonal transition.",
+    "howToJoin": "Register on the NC Botanical Garden event page.",
+    "firstTime": "Beginner-friendly guided group walk; no prior experience needed.",
+    "url": "https://ncbg.unc.edu/event/goodbye-to-fall-forest-bathing-walk/",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Surfaced by discover.py from NCBG's Tribe JSON API; established UNC host, $35 within cap, strengthens Chapel Hill active/outdoors calendar."
+  },
+  {
+    "id": "r-tlc-nature-journaling-hike",
+    "city": "raleigh",
+    "kind": "event",
+    "entry": "signup",
+    "tier": "confirmed",
+    "title": "Nature journaling hike · Williamson Preserve",
+    "short": "Nature journaling hike",
+    "category": "art",
+    "dates": [
+      "2026-12-06"
+    ],
+    "start": "09:00",
+    "end": "11:30",
+    "venue": "Williamson Farm and Nature Preserve (Triangle Land Conservancy)",
+    "address": "4429 Old Country Mial Rd, Raleigh, NC 27610",
+    "cost": "Free",
+    "description": "Guided group hike combining easy trail walking with nature sketching and journaling stops led by Triangle Land Conservancy.",
+    "howToJoin": "Register free on Triangle Land Conservancy's event page.",
+    "firstTime": "Bring a notebook and pen/pencils; open to beginners and solo attendees.",
+    "url": "https://triangleland.org/event/nature-journaling-hike",
+    "lastChecked": "2026-12-02",
+    "whyItQualifies": "Surfaced by discover.py from TLC's Tribe JSON API; established conservation host, free group outing combining outdoors + sketching."
   }
 ]

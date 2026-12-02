@@ -3884,15 +3884,12 @@
       "firstTime": "Wear clothes that can get damp. Arrive a few minutes early.",
       "url": "https://thescrapexchange.as.me/Papermaking",
       "verifyNote": "Materials aren't specified, so check the booking page.",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "isClass": true,
       "geo": [
         35.986733,
         -78.927537
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-11-24"
+      ]
     },
     {
       "id": "d-yay-you-re-gonna-crochet",
@@ -3950,15 +3947,12 @@
       "howToJoin": "Book online on The Scrap Exchange's booking page.",
       "firstTime": "The stamp and the item to print on are included. Arrive a few minutes early.",
       "url": "https://thescrapexchange.as.me/Stamp",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "isClass": true,
       "geo": [
         35.986733,
         -78.927537
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-11-24"
+      ]
     },
     {
       "id": "d-sips-and-scribbles-adult-jour",
@@ -3983,15 +3977,12 @@
       "howToJoin": "Book online on The Scrap Exchange's booking page.",
       "firstTime": "All supplies are provided. Bring a drink if you'd like.",
       "url": "https://thescrapexchange.as.me/Party",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "isClass": true,
       "geo": [
         35.986733,
         -78.927537
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-11-24"
+      ]
     },
     {
       "id": "r-snowman-hat-workshop",
@@ -5437,12 +5428,11 @@
       "isClass": true,
       "solo": true,
       "dates": [
-        "2026-11-20",
         "2026-12-04"
       ],
       "start": "18:30",
       "end": "20:30",
-      "timeNote": "The center is closed Nov 27, and this fall session ends Dec 4.",
+      "timeNote": "Final fall session on Dec 4",
       "venue": "John Chavis Community Center",
       "address": "505 Martin Luther King Jr Blvd, Raleigh, NC 27601",
       "cost": "$5 per class",
@@ -5451,14 +5441,11 @@
       "firstTime": "Wear comfortable shoes you can move in and bring water. Ages 13+.",
       "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=516873199",
       "evidence": "Raleigh Parks RecLink, ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=516873199 ('Feet Friendly Fridays', JCCCFEETFRIDAYS-014): Fridays 9/4–12/4/2026, 6:30–8:30pm, John Chavis CC MP Room 2, ages 13+, beginner description (basic steps, following voice cues); search listing shows fee $5.00. Activity calendar view shows Fri Nov 20 and Fri Dec 4 '75 of 75 Available'. Nov 27 is also listed there, but the city's holiday closures page says community centers are closed that day, so it's left out. Checked Nov 13, 2026.",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.768126,
         -78.630052
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-12-01"
+      ]
     },
     {
       "id": "r-candle-making-night",
@@ -5484,14 +5471,11 @@
       "firstTime": "No experience needed, and all materials are provided. Ages 18+.",
       "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517706770",
       "evidence": "Raleigh Parks RecLink, ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517706770 ('Gals & Pals: Night Out - Candle Making', CCGALSPALS-001): Fri 12/04/2026, 6:30–8:00pm, Brier Creek Community Center, 10810 Globe Rd; ages 18–99; $12.00 resident/non-resident; 'We provide all needed materials'; series text describes mingling and making new friends with a project and mocktail; status Available, enrollment 7 of 15 (option=enrollmentcounts). Online registration closes 1 day before. Checked Nov 13, 2026.",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.900998,
         -78.807901
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-12-01"
+      ]
     },
     {
       "id": "r-ornament-making-night",
@@ -5517,14 +5501,11 @@
       "firstTime": "No experience needed, and all materials are provided. Ages 18+.",
       "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774",
       "evidence": "Raleigh Parks RecLink, ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774 ('Gals & Pals: Night Out - Handmade Ornaments', CCGALSPALS-028): custom dates show only Fri 12/11/2026, 6:30–8:00pm, Kiwanis Community Center, 2525 Noble Rd; ages 18–99; $15.00 resident/non-resident; 'We provide all needed materials'; status Available, enrollment 0 of 10. Checked Nov 13, 2026.",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.814458,
         -78.631553
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
-      "holdSince": "2026-12-01"
+      ]
     },
     {
       "id": "r-wheel-throwing-class",
@@ -5602,7 +5583,11 @@
       "category": "games",
       "solo": true,
       "dates": [
-        "2026-12-05"
+        "2026-12-05",
+        "2027-01-09",
+        "2027-03-13",
+        "2027-04-10",
+        "2027-05-08"
       ],
       "start": "17:30",
       "end": "20:00",
@@ -5614,8 +5599,8 @@
       "howToJoin": "Just show up; bringing a dish to share is welcome but optional",
       "firstTime": "Dinner is in Founders Hall. Afterward, games are in Peace Hall room 201 and the song swap is in the Music Room. Bring a favorite game, or a song, poem or story to share, if you like.",
       "url": "https://uufr.org/connect/saturday-socials/",
-      "evidence": "uufr.org/connect/saturday-socials: monthly Saturday potluck at 5:30 pm in Founders Hall, activities 6:30-8:00 pm (games in 201 Peace Hall, song swap in Music Room), 'events for all ages'; lists dates 'Dec 5, Jan 9, Mar 13, Apr 10, May 8' (all Saturdays in 2026-27; page also lists a Hanukkah party, which begins Dec 4, 2026). (checked Nov 13, 2026)",
-      "lastChecked": "2026-12-01",
+      "evidence": "uufr.org/connect/saturday-socials lists Monthly Saturday Night Potluck and Community Gathering: Dec 5, Jan 9, Mar 13, Apr 10, May 8 at 5:30 p.m. in Founders Hall (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.801007,
         -78.678515
@@ -6008,11 +5993,7 @@
       "philanthropy": true,
       "solo": true,
       "dates": [
-        "2026-11-22",
-        "2026-11-29",
-        "2026-12-06",
-        "2026-12-13",
-        "2026-12-20"
+        "2026-12-06"
       ],
       "start": "16:30",
       "end": "18:30",
@@ -6024,11 +6005,13 @@
       "howToJoin": "Pick a Sunday and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good's volunteer portal (free account).",
       "firstTime": "Expect lifting tables and produce crates and chatting with guests as they choose items; dress for the weather. Ages 18+.",
       "url": "https://volunteer.activategood.org/timeslots/uHy4omHr2n",
-      "evidence": "Activate Good / Golden portal: 'Share it!' (Food 4 Thought Raleigh), Moore Square, 4:30-6:30PM EST, Ages 18+, 3 spots available on each of Sun Nov 22 (/timeslots/uHy4omHr2n), Nov 29 (/timeslots/KKB2pQPGS3), Dec 6 (/timeslots/YgPDisUgKX), Dec 13 (/timeslots/HAjIAnEaTI), Dec 20 (/timeslots/K5QtITuqTt) (checked Nov 13, 2026)",
-      "lastChecked": "2026-11-13",
-      "hold": true,
-      "holdReason": "Couldn't confirm dates with the organizer",
-      "holdSince": "2026-11-24"
+      "evidence": "volunteer.activategood.org/timeslots/uHy4omHr2n lists Share It! produce giveaway at Moore Square on Sun Dec 6, 2026, 4:30–6:30pm EST plus additional dates (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02",
+      "verifyNote": "Check Activate Good for additional December Sunday slots.",
+      "geo": [
+        35.776735,
+        -78.635645
+      ]
     },
     {
       "id": "r-cafe-shift",
@@ -6042,13 +6025,16 @@
       "philanthropy": true,
       "solo": true,
       "dates": [
-        "2026-12-06",
-        "2026-12-13",
-        "2026-12-20"
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "start": "11:00",
       "end": "14:00",
-      "timeNote": "11am-2pm shift each date; Dec 13 and Dec 20 also have a 12-3pm shift, and Dec 20 an 8-11am shift. Ages 15+.",
+      "timeNote": "Shift times vary by day (8–11am, 11am–2pm, or 12–3pm); pick your slot on Activate Good",
       "venue": "A Place at the Table",
       "address": "300 W Hargett St, Raleigh, NC 27601",
       "cost": "Free",
@@ -6056,15 +6042,12 @@
       "howToJoin": "Sign up for a Sunday timeslot ('Community and Good Food for All!') on Activate Good's volunteer portal (free account).",
       "firstTime": "Tasks rotate among greeting at the door, running food and drinks, clearing tables and washing dishes; you can also share a meal with guests. Ages 15+.",
       "url": "https://volunteer.activategood.org/timeslots/MmelKFTo6h",
-      "evidence": "Activate Good / Golden portal: 'Community and Good Food for All!' (A Place at the Table), 300 W Hargett St, Ages 15+: Sun Dec 6 11AM-2PM 2 spots (/timeslots/MmelKFTo6h); Sun Dec 13 11AM-2PM 2 spots (/timeslots/wuApjRpVO8) and 12-3PM 2 spots (/timeslots/Fj3zCJ7FdF); Sun Dec 20 8-11AM 2 spots (/timeslots/l92JJ3i9Bz), 11AM-2PM 2 spots (/timeslots/WKUg3WWkc1), 12-3PM 1 spot (/timeslots/F4rFnAJYc3) (checked Nov 13, 2026)",
-      "lastChecked": "2026-11-13",
+      "evidence": "volunteer.activategood.org/timeslots/MmelKFTo6h lists open cafe volunteer slots for Dec 3, 5, 15, 16, 29, 30, 2026 (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.778474,
         -78.643532
-      ],
-      "hold": true,
-      "holdReason": "Couldn't confirm dates with the organizer",
-      "holdSince": "2026-11-24"
+      ]
     },
     {
       "id": "d-sunday-salsa-social",
@@ -6806,27 +6789,24 @@
       "philanthropy": true,
       "solo": true,
       "dates": [
-        "2026-11-27"
+        "2027-01-29"
       ],
       "start": "10:00",
       "end": "12:00",
-      "timeNote": "Friday after Thanksgiving; long pants and closed-toe shoes required",
+      "timeNote": "Long pants and closed-toe shoes required",
       "venue": "Briggs Ave Community Garden + Preserve",
-      "address": "1314 S Briggs Ave, Durham, NC 27707",
+      "address": "1209 S Briggs Ave, Durham, NC 27703",
       "cost": "Free",
       "description": "Group workday removing invasive plants with Keep Durham Beautiful. Tools and gloves are provided.",
       "howToJoin": "Register on the Keep Durham Beautiful event page",
       "firstTime": "Register online; meeting spot and parking details are emailed 1-2 days before. Long pants and closed-toe shoes are required. Ages 13-15 need an adult.",
-      "url": "https://keepdurhambeautiful.squarespace.com/events/2026/briggs-ipr-nov",
-      "evidence": "keepdurhambeautiful.squarespace.com/events/2026/briggs-ipr-nov: 'Friday, November 27, 2026, 10:00 AM - 12:00 PM... remove harmful invasive plants from the Briggs Ave Community Garden & Preserve (1314 S Briggs Ave)... Tools and gloves will be provided... REGISTER TO ATTEND BELOW' (checked Nov 17, 2026)",
-      "lastChecked": "2026-11-24",
+      "url": "https://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan",
+      "evidence": "keepdurhambeautiful.org/events/2027/briggs-ipr-jan lists Invasive Plant Removal at Briggs Ave Preserve on Fri Jan 29, 2027, 10:00am–12:00pm (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02",
       "geo": [
         35.968624,
         -78.877829
-      ],
-      "hold": true,
-      "holdReason": "One-off Nov 27 workday passed",
-      "holdSince": "2026-12-02"
+      ]
     },
     {
       "id": "r-go-club",
@@ -8698,6 +8678,127 @@
       "url": "https://www.blacksheepcomedy.com/classes",
       "verifyNote": "Spots are limited; check availability on the Black Sheep Comedy classes page.",
       "evidence": "blacksheepcomedy.com/classes: Sketch Level 1: Intro to Comedy Writing, 7 weeks, 3 hours, $225 ($200 early bird), starts Jan 5, 2027, Tuesdays @ 6:30 PM at The ArtsCenter (400 Roberson St, Carrboro), Register & More Info open (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "d-kdb-panther-creek-workday",
+      "city": "durham",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Tree nursery workday · Panther Creek Forest Farm",
+      "short": "Tree nursery workday",
+      "category": "volunteer",
+      "philanthropy": true,
+      "vtype": "outdoors",
+      "dates": [
+        "2026-12-13"
+      ],
+      "start": "09:00",
+      "end": "13:00",
+      "venue": "Panther Creek Forest Farm (Keep Durham Beautiful & Project Pando)",
+      "address": "4305 Redwood Rd, Durham, NC 27704",
+      "geo": [
+        36.046234,
+        -78.773406
+      ],
+      "cost": "Free",
+      "description": "Hands-on group workday potting up one-year-old native tree seedlings and rebuilding shade structures at a community tree nursery that gives away free trees across Durham.",
+      "howToJoin": "Register on the Keep Durham Beautiful event page.",
+      "firstTime": "No nursery or building experience needed. Wear work clothes, long pants, and closed-toe shoes; tools and materials are provided.",
+      "url": "https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec",
+      "evidence": "keepdurhambeautiful.org/events/panther-creek-workday-dec lists Potting + Infrastructure Workday At Panther Creek Forest Farm on Sun Dec 13, 2026, 9:00am–1:00pm (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "d-kdb-forest-hills-invasives",
+      "city": "durham",
+      "kind": "event",
+      "entry": "signup",
+      "tier": "confirmed",
+      "title": "Invasive plant removal · Forest Hills Park",
+      "short": "Invasive plant removal",
+      "category": "volunteer",
+      "philanthropy": true,
+      "vtype": "outdoors",
+      "dates": [
+        "2026-12-19"
+      ],
+      "start": "09:00",
+      "end": "11:00",
+      "timeNote": "Also Friday Dec 18, 3–5pm",
+      "venue": "Forest Hills Park (Keep Durham Beautiful)",
+      "address": "1639 University Dr, Durham, NC 27707",
+      "geo": [
+        35.981841,
+        -78.912955
+      ],
+      "cost": "Free",
+      "description": "Group park restoration workday pulling invasive plants alongside Keep Durham Beautiful volunteers in Forest Hills Park.",
+      "howToJoin": "Sign up on the Keep Durham Beautiful event page.",
+      "firstTime": "Closed-toe shoes and long pants are required; tools and gloves are provided.",
+      "url": "https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19",
+      "evidence": "keepdurhambeautiful.org/events lists Invasive Plant Removal at Forest Hills Park on Fri Dec 18 (3–5pm) and Sat Dec 19 (9–11am), 2026 (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "d-freemans-craft-club",
+      "city": "durham",
+      "kind": "event",
+      "entry": "show",
+      "tier": "confirmed",
+      "title": "Craft Club · Freeman's Creative",
+      "short": "Craft Club",
+      "category": "art",
+      "dates": [
+        "2026-12-06",
+        "2026-12-13"
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "timeNote": "Meets most Sundays; check the calendar around holidays",
+      "venue": "Freeman's Creative",
+      "address": "2020 Chapel Hill Rd #25, Durham, NC 27707",
+      "geo": [
+        35.988854,
+        -78.92787
+      ],
+      "cost": "Free",
+      "description": "Casual Sunday afternoon social crafting circle in the shop's classroom. Bring knitting, crochet, mending, embroidery, or any portable project and chat with other makers.",
+      "howToJoin": "Just show up with whatever you're working on.",
+      "firstTime": "All skill levels and fiber/craft projects welcome; everyone sits around shared tables in the classroom.",
+      "url": "https://www.freemanscreative.com/calendar",
+      "evidence": "freemanscreative.com/calendar lists Craft Club at the Shop on Sundays Dec 6 and Dec 13, 2026, 3:00–5:00pm (checked Dec 2, 2026).",
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "r-ncsu-contra-dance",
+      "city": "raleigh",
+      "kind": "event",
+      "entry": "show",
+      "tier": "confirmed",
+      "title": "Contra dance · Talley Student Union (NCSU)",
+      "short": "NCSU contra dance",
+      "category": "dance",
+      "dates": [
+        "2027-01-16",
+        "2027-02-21"
+      ],
+      "start": "18:30",
+      "end": "22:00",
+      "timeNote": "Beginner lesson at 6:30pm; live-band dancing 7–10pm",
+      "venue": "Talley Student Union, Coastal Ballroom (NCSU)",
+      "address": "2610 Cates Ave, Raleigh, NC 27606",
+      "geo": [
+        35.783968,
+        -78.670919
+      ],
+      "cost": "$15 ($10 with NCSU ID)",
+      "description": "Open-to-the-public contra dance hosted by NCSU Contra Club and listed with Triangle Country Dancers, with live string music and a caller teaching every dance.",
+      "howToJoin": "Pay at the door (cash or Venmo); no registration or partner needed.",
+      "firstTime": "Come at 6:30pm for the beginner lesson. Partners rotate every dance, so showing up solo is the norm.",
+      "url": "https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance",
+      "evidence": "tcdancers.org/new-events lists NCSU Contra Dance on Sat Jan 16 and Sun Feb 21, 2027, 6:30–10pm, beginner lesson 6:30, $15 general / $10 NCSU ID (checked Dec 2, 2026).",
       "lastChecked": "2026-12-02"
     }
   ]

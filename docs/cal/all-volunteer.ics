@@ -1308,6 +1308,157 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
  679,-78.58744
 END:VEVENT
 BEGIN:VEVENT
+UID:r-produce-giveaway-20261206@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261206T163000
+DTEND;TZID=America/New_York:20261206T183000
+SUMMARY:Share It! produce giveaway · Moore Square
+LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
+DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
+ ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
+ ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
+ ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
+ and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
+ 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
+ for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
+ g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
+ 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T110000
+DTEND;TZID=America/New_York:20261203T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261205@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261215@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261215T110000
+DTEND;TZID=America/New_York:20261215T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T110000
+DTEND;TZID=America/New_York:20261216T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261229@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261230@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:d-invasive-plant-removal-20270129@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270129T100000
+DTEND;TZID=America/New_York:20270129T120000
+SUMMARY:Invasive plant removal · Briggs Ave Preserve
+LOCATION:Briggs Ave Community Garden + Preserve\, 1209 S Briggs Ave\, Durha
+ m\, NC 27703
+DESCRIPTION:Group workday removing invasive plants with Keep Durham Beautif
+ ul. Tools and gloves are provided.\n\nLong pants and closed-toe shoes requ
+ ired\n\nHow to join: Register on the Keep Durham Beautiful event page\n\nh
+ ttps://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan\n\nListed on
+  Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1209 S Briggs Ave, Durham,
+  NC 27703";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
+ ve":geo:35.968624,-78.877829
+END:VEVENT
+BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20261212@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T100000
@@ -2975,5 +3126,41 @@ URL:https://shepherds-table.org/volunteer/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
   of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-panther-creek-workday-20261213@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T130000
+SUMMARY:Tree nursery workday · Panther Creek Forest Farm
+LOCATION:Panther Creek Forest Farm (Keep Durham Beautiful & Project Pando)\
+ , 4305 Redwood Rd\, Durham\, NC 27704
+DESCRIPTION:Hands-on group workday potting up one-year-old native tree seed
+ lings and rebuilding shade structures at a community tree nursery that giv
+ es away free trees across Durham.\n\nHow to join: Register on the Keep Dur
+ ham Beautiful event page.\n\nhttps://www.keepdurhambeautiful.org/events/pa
+ nther-creek-workday-dec\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4305 Redwood Rd, Durham, N
+ C 27704";X-APPLE-RADIUS=70;X-TITLE="Panther Creek Forest Farm (Keep Durham
+  Beautiful & Project Pando)":geo:36.046234,-78.773406
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T110000
+SUMMARY:Invasive plant removal · Forest Hills Park
+LOCATION:Forest Hills Park (Keep Durham Beautiful)\, 1639 University Dr\, D
+ urham\, NC 27707
+DESCRIPTION:Group park restoration workday pulling invasive plants alongsid
+ e Keep Durham Beautiful volunteers in Forest Hills Park.\n\nAlso Friday De
+ c 18\, 3–5pm\n\nHow to join: Sign up on the Keep Durham Beautiful event 
+ page.\n\nhttps://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-
+ dec19\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1639 University Dr, Durham
+ , NC 27707";X-APPLE-RADIUS=70;X-TITLE="Forest Hills Park (Keep Durham Beau
+ tiful)":geo:35.981841,-78.912955
 END:VEVENT
 END:VCALENDAR

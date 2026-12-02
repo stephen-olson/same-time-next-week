@@ -3339,6 +3339,57 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
  03792
 END:VEVENT
 BEGIN:VEVENT
+UID:d-scraps-to-sheets-handmade-p-20261205@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T130000
+SUMMARY:Handmade papermaking · The Scrap Exchange
+LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
+DESCRIPTION:Turn scrap materials into sheets of handmade paper. It's a hand
+ s-on Saturday morning workshop with other makers.\n\nSaturday 11am–1pm\,
+  one-time workshop. Ages 16+.\n\nHow to join: Book online on The Scrap Exc
+ hange's booking page.\n\nBefore you go: Materials aren't specified\, so ch
+ eck the booking page.\n\nhttps://thescrapexchange.as.me/Papermaking\n\nLis
+ ted on Same Time Next Week.
+URL:https://thescrapexchange.as.me/Papermaking
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
+ m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
+ -78.927537
+END:VEVENT
+BEGIN:VEVENT
+UID:d-make-your-own-linocut-stamp-20261219@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Linocut stamp making · The Scrap Exchange
+LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
+DESCRIPTION:Carve your own linocut stamp and print it on an upcycled item. 
+ It's a beginner-friendly taste of printmaking.\n\nSaturday 11am–1pm\, on
+ e-time workshop. Ages 16+.\n\nHow to join: Book online on The Scrap Exchan
+ ge's booking page.\n\nhttps://thescrapexchange.as.me/Stamp\n\nListed on Sa
+ me Time Next Week.
+URL:https://thescrapexchange.as.me/Stamp
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
+ m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
+ -78.927537
+END:VEVENT
+BEGIN:VEVENT
+UID:d-sips-and-scribbles-adult-jour-20261219@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261219T140000
+DTEND;TZID=America/New_York:20261219T160000
+SUMMARY:Adult journaling party · The Scrap Exchange
+LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
+DESCRIPTION:A social art-journaling party for adults. The party format make
+ s it easy to talk with others at the table.\n\nSaturday 2–4pm. Ages 18+.
+ \n\nHow to join: Book online on The Scrap Exchange's booking page.\n\nhttp
+ s://thescrapexchange.as.me/Party\n\nListed on Same Time Next Week.
+URL:https://thescrapexchange.as.me/Party
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
+ m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
+ -78.927537
+END:VEVENT
+BEGIN:VEVENT
 UID:d-fiction-book-club-20261215@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T183000
@@ -4584,6 +4635,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
  81,-78.922105
 END:VEVENT
 BEGIN:VEVENT
+UID:d-invasive-plant-removal-20270129@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270129T100000
+DTEND;TZID=America/New_York:20270129T120000
+SUMMARY:Invasive plant removal · Briggs Ave Preserve
+LOCATION:Briggs Ave Community Garden + Preserve\, 1209 S Briggs Ave\, Durha
+ m\, NC 27703
+DESCRIPTION:Group workday removing invasive plants with Keep Durham Beautif
+ ul. Tools and gloves are provided.\n\nLong pants and closed-toe shoes requ
+ ired\n\nHow to join: Register on the Keep Durham Beautiful event page\n\nh
+ ttps://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan\n\nListed on
+  Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1209 S Briggs Ave, Durham,
+  NC 27703";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
+ ve":geo:35.968624,-78.877829
+END:VEVENT
+BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
@@ -5676,5 +5745,77 @@ URL:https://www.thebluenotegrill.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
   NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
  78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-panther-creek-workday-20261213@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T130000
+SUMMARY:Tree nursery workday · Panther Creek Forest Farm
+LOCATION:Panther Creek Forest Farm (Keep Durham Beautiful & Project Pando)\
+ , 4305 Redwood Rd\, Durham\, NC 27704
+DESCRIPTION:Hands-on group workday potting up one-year-old native tree seed
+ lings and rebuilding shade structures at a community tree nursery that giv
+ es away free trees across Durham.\n\nHow to join: Register on the Keep Dur
+ ham Beautiful event page.\n\nhttps://www.keepdurhambeautiful.org/events/pa
+ nther-creek-workday-dec\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4305 Redwood Rd, Durham, N
+ C 27704";X-APPLE-RADIUS=70;X-TITLE="Panther Creek Forest Farm (Keep Durham
+  Beautiful & Project Pando)":geo:36.046234,-78.773406
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T110000
+SUMMARY:Invasive plant removal · Forest Hills Park
+LOCATION:Forest Hills Park (Keep Durham Beautiful)\, 1639 University Dr\, D
+ urham\, NC 27707
+DESCRIPTION:Group park restoration workday pulling invasive plants alongsid
+ e Keep Durham Beautiful volunteers in Forest Hills Park.\n\nAlso Friday De
+ c 18\, 3–5pm\n\nHow to join: Sign up on the Keep Durham Beautiful event 
+ page.\n\nhttps://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-
+ dec19\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1639 University Dr, Durham
+ , NC 27707";X-APPLE-RADIUS=70;X-TITLE="Forest Hills Park (Keep Durham Beau
+ tiful)":geo:35.981841,-78.912955
+END:VEVENT
+BEGIN:VEVENT
+UID:d-freemans-craft-club-20261206@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261206T150000
+DTEND;TZID=America/New_York:20261206T170000
+SUMMARY:Craft Club · Freeman's Creative
+LOCATION:Freeman's Creative\, 2020 Chapel Hill Rd #25\, Durham\, NC 27707
+DESCRIPTION:Casual Sunday afternoon social crafting circle in the shop's cl
+ assroom. Bring knitting\, crochet\, mending\, embroidery\, or any portable
+  project and chat with other makers.\n\nMeets most Sundays\; check the cal
+ endar around holidays\n\nHow to join: Just show up with whatever you're wo
+ rking on.\n\nhttps://www.freemanscreative.com/calendar\n\nListed on Same T
+ ime Next Week.
+URL:https://www.freemanscreative.com/calendar
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2020 Chapel Hill Rd #25, D
+ urham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Freeman's Creative":geo:35.988
+ 854,-78.92787
+END:VEVENT
+BEGIN:VEVENT
+UID:d-freemans-craft-club-20261213@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Craft Club · Freeman's Creative
+LOCATION:Freeman's Creative\, 2020 Chapel Hill Rd #25\, Durham\, NC 27707
+DESCRIPTION:Casual Sunday afternoon social crafting circle in the shop's cl
+ assroom. Bring knitting\, crochet\, mending\, embroidery\, or any portable
+  project and chat with other makers.\n\nMeets most Sundays\; check the cal
+ endar around holidays\n\nHow to join: Just show up with whatever you're wo
+ rking on.\n\nhttps://www.freemanscreative.com/calendar\n\nListed on Same T
+ ime Next Week.
+URL:https://www.freemanscreative.com/calendar
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2020 Chapel Hill Rd #25, D
+ urham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Freeman's Creative":geo:35.988
+ 854,-78.92787
 END:VEVENT
 END:VCALENDAR

@@ -787,6 +787,139 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
  679,-78.58744
 END:VEVENT
 BEGIN:VEVENT
+UID:r-produce-giveaway-20261206@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261206T163000
+DTEND;TZID=America/New_York:20261206T183000
+SUMMARY:Share It! produce giveaway · Moore Square
+LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
+DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
+ ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
+ ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
+ ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
+ and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
+ 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
+ for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
+ g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
+ 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261203@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261203T110000
+DTEND;TZID=America/New_York:20261203T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261205@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261215@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261215T110000
+DTEND;TZID=America/New_York:20261215T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261216@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261216T110000
+DTEND;TZID=America/New_York:20261216T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261229@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
+UID:r-cafe-shift-20261230@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
+LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
+DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
+ \, run food and drinks\, bus tables and wash dishes alongside regulars and
+  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
+ 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
+ Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
+ lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
+ lots/MmelKFTo6h\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
+  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
+ -78.643532
+END:VEVENT
+BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20261212@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T100000
