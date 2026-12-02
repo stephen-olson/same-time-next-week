@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import discover  # noqa: E402
 import snapshot  # noqa: E402
+import triage  # noqa: E402
 
 
 class TestBuild(unittest.TestCase):
@@ -131,6 +132,150 @@ class TestSnapshot(unittest.TestCase):
         found = snapshot.ld_events([blob])
         self.assertEqual(len(found), 1)
         self.assertIn("Contra Dance", found[0])
+
+    def test_json_api_events_and_normalize_url(self):
+        tribe = json.dumps({
+            "events": [{
+                "title": "Speed Hike",
+                "start_date": "2027-01-30 09:00:00",
+                "venue": {"venue": "Johnston Mill"},
+                "url": "https://triangleland.org/event/speed-hike",
+            }]
+        })
+        lines = snapshot.json_api_events(tribe)
+        self.assertEqual(len(lines), 1)
+        self.assertIn("Speed Hike", lines[0])
+        self.assertIn("2027-01-30", lines[0])
+        self.assertEqual(snapshot.normalize_url("https://volunteer.tablenc.org"), "https://volunteer.tablenc.org/")
+        self.assertEqual(snapshot.normalize_url("https://example.org/events."), "https://example.org/events")
+
+
+class TestDiscoverAndTriage(unittest.TestCase):
+    def test_discover_city_and_noise_filters(self):
+        self.assertEqual(discover.infer_city("Carrboro, NC", "raleigh"), "chapelhill")
+        self.assertEqual(discover.infer_city("Garner, NC", None), "raleigh")
+        self.assertIsNone(discover.infer_city("Cary, NC", "raleigh"))
+        self.assertIsNone(discover.infer_city("Hillsborough, NC", "chapelhill"))
+        self.assertIsNone(discover.infer_city("Virtual / Zoom", "durham"))
+        self.assertEqual(discover.infer_city("", "durham"), "durham")
+        self.assertTrue(discover.is_noise("Nature Tales Story Time"))
+        self.assertTrue(discover.is_noise("Fiddleheads: Preschool Nature Explorers"))
+        self.assertFalse(discover.is_noise("Beginner Contra Dance"))
+        self.assertFalse(discover.is_noise("Invasive Plant Removal Workday"))
+
+    def test_triage_end_to_end_diff_expiring_redflags_and_held(self):
+        today = dt.date(2026, 12, 10)
+        events = [
+            {
+                "id": "d-expiring-jam", "city": "durham", "kind": "event", "category": "music",
+                "title": "Bluegrass Jam · The Shop", "entry": "show", "tier": "confirmed",
+                "dates": ["2026-12-14"], "lastChecked": "2026-12-09",
+                "url": "https://example.org/jam",
+            },
+            {
+                "id": "r-dead-class", "city": "raleigh", "kind": "event", "category": "art",
+                "title": "Pottery Night · Studio", "entry": "signup", "tier": "regular",
+                "recurrence": {"type": "weekly", "days": ["thu"]}, "lastChecked": "2026-11-20",
+                "url": "https://example.org/pottery", "isClass": True,
+            },
+            {
+                "id": "c-changed-dance", "city": "chapelhill", "kind": "event", "category": "dance",
+                "title": "Contra Dance · Century Center", "entry": "show", "tier": "regular",
+                "recurrence": {"type": "weekly", "days": ["fri"]}, "lastChecked": "2026-12-09",
+                "url": "https://example.org/contra",
+            },
+            {
+                "id": "d-old-held", "city": "durham", "kind": "event", "category": "games",
+                "title": "Old Game Night", "entry": "show", "tier": "confirmed",
+                "dates": ["2026-09-01"], "hold": True, "holdSince": "2026-10-01",
+                "holdReason": "No dates", "url": "https://example.org/old",
+            },
+            {
+                "id": "c-restorable", "city": "chapelhill", "kind": "event", "category": "volunteer",
+                "philanthropy": True, "title": "Garden Workday · Botanical", "entry": "signup",
+                "tier": "confirmed", "dates": ["2026-11-01"], "hold": True, "holdSince": "2026-11-25",
+                "holdReason": "Waiting on Dec dates", "url": "https://example.org/garden",
+            },
+        ]
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            ev_path = root / "events.json"
+            ev_path.write_text(json.dumps({"events": events}), encoding="utf-8")
+
+            prev_dir = root / "prev"
+            (prev_dir / "pages").mkdir(parents=True)
+            (prev_dir / "pages" / "contra.txt").write_text(
+                "URL: https://example.org/contra\nFetched: 2026-12-03T05:00:00Z (HTTP 200)\n\n"
+                "Every Friday 7:30pm, $10 at the door. Free cancellation policy 24 hours prior.\n",
+                encoding="utf-8",
+            )
+            (prev_dir / "index.json").write_text(json.dumps({
+                "fetchedAt": "2026-12-03T05:00:00Z",
+                "pages": {
+                    "https://example.org/contra": {
+                        "listings": ["c-changed-dance"], "status": 200,
+                        "file": "pages/contra.txt", "excerptChars": 120, "structuredEvents": 0,
+                    }
+                },
+            }), encoding="utf-8")
+
+            cur_dir = root / "cur"
+            (cur_dir / "pages").mkdir(parents=True)
+            (cur_dir / "pages" / "jam.txt").write_text(
+                "URL: https://example.org/jam\nFetched: 2026-12-10T05:00:00Z (HTTP 200)\n\n"
+                "Bluegrass Jam next dates: Dec 14, Dec 28, and Jan 11 at 7pm.\n",
+                encoding="utf-8",
+            )
+            (cur_dir / "pages" / "contra.txt").write_text(
+                "URL: https://example.org/contra\nFetched: 2026-12-10T05:00:00Z (HTTP 200)\n\n"
+                "Every Friday 8:00pm, $12 at the door. Dec 25 Canceled for holiday. Free cancellation policy 24 hours prior.\n",
+                encoding="utf-8",
+            )
+            (cur_dir / "pages" / "garden.txt").write_text(
+                "URL: https://example.org/garden\nFetched: 2026-12-10T05:00:00Z (HTTP 200)\n\n"
+                "Garden Workday returns Dec 19 and Jan 9 from 9am-12pm.\n",
+                encoding="utf-8",
+            )
+            (cur_dir / "index.json").write_text(json.dumps({
+                "fetchedAt": "2026-12-10T05:00:00Z",
+                "pages": {
+                    "https://example.org/jam": {"listings": ["d-expiring-jam"], "status": 200, "file": "pages/jam.txt", "excerptChars": 120, "structuredEvents": 0},
+                    "https://example.org/pottery": {"listings": ["r-dead-class"], "status": 404, "error": "HTTP 404"},
+                    "https://example.org/contra": {"listings": ["c-changed-dance"], "status": 200, "file": "pages/contra.txt", "excerptChars": 140, "structuredEvents": 0},
+                    "https://example.org/old": {"listings": ["d-old-held"], "status": 200, "file": "pages/jam.txt", "excerptChars": 120, "structuredEvents": 0},
+                    "https://example.org/garden": {"listings": ["c-restorable"], "status": 200, "file": "pages/garden.txt", "excerptChars": 120, "structuredEvents": 0},
+                },
+            }), encoding="utf-8")
+
+            summary = triage.triage(cur_dir, prev_dir=prev_dir, today=today, events_path=ev_path, save_baseline=True)
+            # Expiring confirmed spotted future dates Dec 28 & Jan 11
+            self.assertEqual([x["id"] for x in summary["expiring"]], ["d-expiring-jam"])
+            self.assertIn("2026-12-28", summary["expiring"][0]["spottedDates"])
+            self.assertIn("2027-01-11", summary["expiring"][0]["spottedDates"])
+            # Red flags caught 404 + stale check + new cancellation on contra (ignoring cancellation policy noise)
+            rf_ids = {x["id"]: x for x in summary["redFlags"]}
+            self.assertIn("r-dead-class", rf_ids)
+            self.assertTrue(rf_ids["r-dead-class"]["deadUrls"])
+            self.assertEqual(rf_ids["r-dead-class"]["staleDays"], 20)
+            self.assertIn("c-changed-dance", rf_ids)
+            self.assertTrue(rf_ids["c-changed-dance"]["flags"][0]["isNew"])
+            # Week-over-week change detected on contra
+            self.assertEqual([x["id"] for x in summary["changed"]], ["c-changed-dance"])
+            # Held 8+ week prune + restore signal detected
+            self.assertEqual([x["id"] for x in summary["heldPrune"]], ["d-old-held"])
+            self.assertEqual([x["id"] for x in summary["heldRestore"]], ["c-restorable"])
+            self.assertIn("2026-12-19", summary["heldRestore"][0]["futureDates"])
+            # Baseline saved so a same-week backup run preserves the 7-day baseline!
+            self.assertTrue((cur_dir / "prev" / "index.json").exists())
+            cur2_dir = root / "cur2"
+            (cur2_dir / "pages").mkdir(parents=True)
+            (cur2_dir / "index.json").write_text(json.dumps({"fetchedAt": "2026-12-10T14:00:00Z", "pages": {}}), encoding="utf-8")
+            chosen = triage.resolve_baseline_dir({"fetchedAt": "2026-12-10T14:00:00Z"}, cur_dir)
+            self.assertEqual(chosen, cur_dir / "prev")
+            md = (cur_dir / "briefing.md").read_text(encoding="utf-8")
+            self.assertIn("Weekly Listing Check Briefing (2026-12-10)", md)
+            self.assertIn("d-expiring-jam", md)
+            self.assertIn("2026-12-28", md)
 
 
 class TestClientJS(unittest.TestCase):

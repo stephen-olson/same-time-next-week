@@ -24,12 +24,15 @@ import pathlib
 import re
 import ssl
 import urllib.error
+import urllib.parse
 import urllib.request
 import zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_7) AppleWebKit/605.1.15 "
       "(KHTML, like Gecko) Version/18.0 Safari/605.1.15")
+CHROME_UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+             "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 MAX_BYTES = 4_000_000       # stop reading a page after this much
 MAX_EXCERPT = 8_000         # characters of excerpt kept per page
 MAX_LINE = 300              # characters kept per line
@@ -45,7 +48,7 @@ KEY = re.compile(
     rf"|\b(?:mon|tue|wed|thu|fri|sat|sun)[.,]?\s+(?:\d|{MONTH}\b)"  # Thu, Nov 19
     r"|\b\d{1,2}(?::\d\d)?\s*(?:am|pm|a\.m\.|p\.m\.)"     # 7:30pm
     r"|\$\s?\d"                                          # $15
-    r"|\b(?:free|cancel\w*|postpone\w*|resched\w*|closed|hiatus|no longer|weekly|monthly|every)\b",
+    r"|\b(?:free|cancel\w*|postpone\w*|resched\w*|closed|hiatus|sold\s+out|waitlist|no longer|weekly|monthly|every)\b",
     re.I)
 URL_RE = re.compile(r"https?://[^\s)\]'\"<>,;]+", re.I)
 BARE_RE = re.compile(
@@ -62,11 +65,12 @@ STOP = {
 README = """# Page copies for the weekly listing check
 
 Every Monday evening (with a backup early Tuesday) a GitHub Action (`.github/workflows/page-snapshots.yml` on `main`)
-opens each organizer page linked from `data/events.json` and saves the lines that mention
-dates, times, prices or the listing's name. The weekly check runs in a cloud session that
-can't open most websites, so it reads these instead.
+opens each organizer page linked from `data/events.json`, saves the lines mentioning dates, times, prices or the
+listing's name, scans Triangle anchor hubs for fresh events, and builds a week-over-week triage briefing.
 
-- `index.json`: every page, when it was fetched, its HTTP status and its excerpt file.
+- `briefing.md`: prioritized weekly check briefing (expiring dates, red flags, week-over-week diffs, held watch, fresh leads).
+- `discover.json`: newly discovered upcoming events from Triangle anchor hubs.
+- `index.json`: every fetched page, its HTTP status and its excerpt file.
 - `pages/*.txt`: the excerpts.
 
 This branch is replaced every week. Nothing here appears on the site.
@@ -161,6 +165,37 @@ def ld_events(blobs):
     return list(dict.fromkeys(found))[:60]
 
 
+def json_api_events(body):
+    """Extract event summaries when an organizer URL returns application/json (e.g., Tribe/Squarespace APIs)."""
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return []
+    items = []
+    if isinstance(data, dict):
+        for key in ("events", "upcoming", "items"):
+            if isinstance(data.get(key), list):
+                items = data[key]
+                break
+    elif isinstance(data, list):
+        items = data
+    out = []
+    for ev in items[:60]:
+        if not isinstance(ev, dict):
+            continue
+        title = ev.get("title") or ev.get("name") or ""
+        start = ev.get("start_date") or ev.get("startDate") or ""
+        if isinstance(start, (int, float)) and start > 1_000_000_000_000:
+            start = datetime.datetime.fromtimestamp(start / 1000, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        venue = ev.get("venue") or ev.get("location") or {}
+        place = venue.get("venue") or venue.get("addressTitle") or venue.get("name") or "" if isinstance(venue, dict) else str(venue)
+        bits = [title, start, place, ev.get("url") or ev.get("fullUrl") or ""]
+        line = " | ".join(str(b).strip() for b in bits if b)
+        if line:
+            out.append(line)
+    return out
+
+
 def title_words(listings):
     words = set()
     for e in listings:
@@ -200,6 +235,14 @@ def excerpt(text, words):
     return "\n".join(out)
 
 
+def normalize_url(u):
+    u = u.rstrip(".,:;)'\"")
+    p = urllib.parse.urlsplit(u)
+    if p.scheme in ("http", "https") and p.netloc and p.path == "":
+        u = urllib.parse.urlunsplit((p.scheme, p.netloc, "/", p.query, p.fragment))
+    return u
+
+
 def listing_urls(e):
     found = [e["url"]] if e.get("url") else []
     for field in ("evidence", "verifyNote"):
@@ -208,7 +251,7 @@ def listing_urls(e):
         found += ["https://" + m.group(1) for m in BARE_RE.finditer(s)]
     clean = []
     for u in found:
-        u = u.rstrip(".,:;)'\"")
+        u = normalize_url(u)
         if u not in clean:
             clean.append(u)
     return clean[:MAX_URLS_PER_LISTING]
@@ -275,17 +318,18 @@ def fetch_with_browser(urls):
         return {}
     out = {}
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        ctx = browser.new_context(user_agent=UA, locale="en-US", viewport={"width": 1280, "height": 900})
+        # Use a Chrome UA matching Chromium's TLS fingerprint to avoid Safari-on-Chrome WAF 403s.
+        browser = p.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
+        ctx = browser.new_context(user_agent=CHROME_UA, locale="en-US", viewport={"width": 1280, "height": 900})
         page = ctx.new_page()
         page.set_default_timeout(25_000)
         for url in urls:
             try:
                 resp = page.goto(url, wait_until="domcontentloaded", timeout=25_000)
                 try:
-                    page.wait_for_load_state("networkidle", timeout=6_000)
+                    page.wait_for_load_state("networkidle", timeout=7_000)
                 except Exception:
-                    page.wait_for_timeout(1500)
+                    page.wait_for_timeout(2000)
                 status = resp.status if resp else 200
                 if status >= 400:
                     out[url] = {"status": status, "error": f"HTTP {status}"}
@@ -304,6 +348,19 @@ def fetch_with_browser(urls):
 
 
 def render(url, res, listings, fetched_at):
+    via = ", rendered via headless browser" if res.get("rendered") else ""
+    head = [
+        f"URL: {url}",
+        f"Fetched: {fetched_at} (HTTP {res['status']}{via}"
+        + (f", ended at {res['finalUrl']}" if res["finalUrl"] != url else "") + ")",
+        f"For listings: {', '.join(e['id'] for e in listings)}",
+    ]
+    if res.get("type") == "application/json":
+        events = json_api_events(res["body"])
+        body = "\n".join(f"- {line}" for line in events)
+        parts = ["\n".join(head), "Events from JSON API (title | start | place | url):\n" + (body or "(none found)")]
+        return "\n\n".join(parts) + "\n", len(body), len(events)
+
     page = Page()
     try:
         page.feed(res["body"])
@@ -312,13 +369,6 @@ def render(url, res, listings, fetched_at):
         pass
     events = ld_events(page.ld)
     body = excerpt("".join(page.parts), title_words(listings))
-    via = ", rendered via headless browser" if res.get("rendered") else ""
-    head = [
-        f"URL: {url}",
-        f"Fetched: {fetched_at} (HTTP {res['status']}{via}"
-        + (f", ended at {res['finalUrl']}" if res["finalUrl"] != url else "") + ")",
-        f"For listings: {', '.join(e['id'] for e in listings)}",
-    ]
     title = re.sub(r"\s+", " ", page.title).strip() or page.meta.get("og:title", "")
     if title:
         head.append(f"Page title: {title[:200]}")
@@ -360,10 +410,11 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(10) as pool:
         results = dict(zip(by_url, pool.map(fetch, by_url)))
 
+    ok_types = ("text/html", "application/xhtml+xml", "text/plain", "application/json")
     rendered_cache = {}
     retry_urls = []
     for url, res in results.items():
-        if "error" not in res and res["type"] in ("text/html", "application/xhtml+xml", "text/plain"):
+        if "error" not in res and res["type"] in ok_types:
             rendered_cache[url] = render(url, res, by_url[url], fetched_at)
             _, chars, n_events = rendered_cache[url]
             if args.browser and needs_browser(res, chars, n_events):
@@ -388,7 +439,7 @@ def main():
         entry = {"listings": [e["id"] for e in listings], "status": res["status"]}
         if "error" in res:
             entry["error"] = res["error"]
-        elif res["type"] not in ("text/html", "application/xhtml+xml", "text/plain"):
+        elif res["type"] not in ok_types:
             entry["error"] = f"not a web page ({res['type']})"
         else:
             name = "pages/" + hashlib.sha1(url.encode()).hexdigest()[:12] + ".txt"

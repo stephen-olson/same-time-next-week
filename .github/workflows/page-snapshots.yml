@@ -22,18 +22,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Get the listings
-        run: git clone -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" site
+      - name: Get the listings and previous snapshots
+        run: |
+          git clone -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" site
+          git clone -q --depth 1 --branch snapshots "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/prev-snapshots" || true
 
       - name: Install headless browser for JS-rendered calendars
         run: |
           python3 -m pip install -q playwright
           python3 -m playwright install --with-deps chromium
 
-      - name: Save page copies and anchor-hub discovery leads
+      - name: Save page copies, discovery leads, and weekly triage briefing
         run: |
+          TODAY="$(TZ=America/New_York date +%F)"
           python3 site/tools/snapshot.py --browser "$RUNNER_TEMP/snapshots"
-          python3 -I site/tools/discover.py "$RUNNER_TEMP/snapshots/discover.json" --today "$(TZ=America/New_York date +%F)" || true
+          python3 -I site/tools/discover.py "$RUNNER_TEMP/snapshots/discover.json" --today "$TODAY" || true
+          if [ -f "$RUNNER_TEMP/prev-snapshots/index.json" ]; then
+            python3 -I site/tools/triage.py "$RUNNER_TEMP/snapshots" --prev "$RUNNER_TEMP/prev-snapshots" --save-baseline --today "$TODAY"
+          else
+            python3 -I site/tools/triage.py "$RUNNER_TEMP/snapshots" --today "$TODAY"
+          fi
 
       - name: Replace the snapshots branch
         working-directory: ${{ runner.temp }}/snapshots
