@@ -708,7 +708,7 @@ a { color: var(--ink-fg); }
       var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
       if (m) tag = m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '');
     }
-    if (e.multi) {
+    if (e.multi && !/\b\d+\s*weeks?\b/i.test(e.title || '')) {
       var wm = ((e.costShort || '') + ' ' + (e.rtext || '')).match(/\b(\d+)\s*weeks?\b/i);
       var wks = wm ? wm[1] + ' wks' : 'multi-week';
       return tag ? tag + ' (' + wks + ')' : wks;

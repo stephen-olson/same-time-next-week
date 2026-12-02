@@ -418,16 +418,17 @@ class TestClientJS(unittest.TestCase):
             var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
             if (m) tag = m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '');
           }
-          if (e.multi) {
+          if (e.multi && !/\b\d+\s*weeks?\b/i.test(e.title || '')) {
             var wm = ((e.costShort || '') + ' ' + (e.rtext || '')).match(/\b(\d+)\s*weeks?\b/i);
             var wks = wm ? wm[1] + ' wks' : 'multi-week';
             return tag ? tag + ' (' + wks + ')' : wks;
           }
           return tag;
         }
-        assert.strictEqual(priceTag({ costShort: '$384.50 for 10 weeks', multi: true }), '$384.50 (10 wks)');
-        assert.strictEqual(priceTag({ costShort: '$200 early bird', rtext: 'Tuesdays, 7 weeks', multi: true }), '$200 (7 wks)');
-        assert.strictEqual(priceTag({ costShort: '$230', rtext: 'Two sections', multi: true }), '$230 (multi-week)');
+        assert.strictEqual(priceTag({ title: 'Pottery · Claymakers', costShort: '$384.50 for 10 weeks', multi: true }), '$384.50 (10 wks)');
+        assert.strictEqual(priceTag({ title: 'Wheel · Durham Arts Council (9 weeks)', costShort: '$349 for 9 weeks', multi: true }), '$349');
+        assert.strictEqual(priceTag({ title: 'Improv Level 1', costShort: '$200 early bird', rtext: 'Tuesdays, 7 weeks', multi: true }), '$200 (7 wks)');
+        assert.strictEqual(priceTag({ title: 'Intro to improv', costShort: '$230', rtext: 'Two sections', multi: true }), '$230 (multi-week)');
         assert.strictEqual(priceTag({ costShort: 'Free' }), 'Free');
         console.log('Node JS tests passed.');
         """
