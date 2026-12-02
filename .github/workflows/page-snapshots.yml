@@ -25,8 +25,13 @@ jobs:
       - name: Get the listings
         run: git clone -q --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" site
 
+      - name: Install headless browser for JS-rendered calendars
+        run: |
+          python3 -m pip install -q playwright
+          python3 -m playwright install --with-deps chromium
+
       - name: Save page copies
-        run: python3 -I site/tools/snapshot.py "$RUNNER_TEMP/snapshots"
+        run: python3 site/tools/snapshot.py --browser "$RUNNER_TEMP/snapshots"
 
       - name: Replace the snapshots branch
         working-directory: ${{ runner.temp }}/snapshots

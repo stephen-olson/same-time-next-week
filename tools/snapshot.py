@@ -2,33 +2,39 @@
 """Save the date and time lines from every organizer page the weekly check looks at.
 
 The weekly listing check runs in a cloud session that can't open most websites.
-A GitHub Action (.github/workflows/page-snapshots.yml) runs this script on Monday evening (backup early Tuesday)
-and saves the results on the `snapshots` branch, where the check reads them.
+A GitHub Action (.github/workflows/page-snapshots.yml) runs this script on Monday evening
+(backup early Tuesday) and saves the results on the `snapshots` branch, where the check reads them.
 
 Only short excerpts are kept: lines that mention a date, time, price or the listing's
 name, plus any events the page lists in its structured data.
 
-Usage: python3 -I tools/snapshot.py OUT_DIR
+Usage:
+  python3 -I tools/snapshot.py OUT_DIR
+  python3 tools/snapshot.py --browser OUT_DIR   # also render JS/403 pages with Playwright Chromium
 """
+import argparse
 import concurrent.futures
 import datetime
+import gzip
 import hashlib
 import html.parser
+import http.cookiejar
 import json
 import pathlib
 import re
 import ssl
-import sys
 import urllib.error
 import urllib.request
+import zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 "
-      "(KHTML, like Gecko) Version/17.0 Safari/605.1.15")
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_7) AppleWebKit/605.1.15 "
+      "(KHTML, like Gecko) Version/18.0 Safari/605.1.15")
 MAX_BYTES = 4_000_000       # stop reading a page after this much
 MAX_EXCERPT = 8_000         # characters of excerpt kept per page
 MAX_LINE = 300              # characters kept per line
 MAX_URLS_PER_LISTING = 4
+BROWSER_MIN_CHARS = 120     # retry in headless Chromium if static HTML yielded less than this
 
 MONTH = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
 KEY = re.compile(
@@ -168,8 +174,6 @@ def excerpt(text, words):
     lines = [re.sub(r"\s+", " ", line).strip() for line in text.split("\n")]
     lines = [line for line in lines if line]
     lows = [line.lower() for line in lines]
-    # A word that shows up all over the page (like "improv" on an improv theater's
-    # site) doesn't point to this listing, so match on the rarer words when there are any.
     counts = {w: sum(1 for low in lows if re.search(rf"\b{re.escape(w)}", low)) for w in words}
     rare = {w for w, c in counts.items() if 0 < c <= 10} or {w for w, c in counts.items() if c}
     named, dated = [], []
@@ -213,15 +217,43 @@ def listing_urls(e):
 CTX = ssl.create_default_context()
 
 
+def decode_body(raw, encoding):
+    enc = (encoding or "").lower().strip()
+    if enc == "gzip":
+        try:
+            return gzip.decompress(raw)
+        except OSError:
+            return raw
+    if enc == "deflate":
+        try:
+            return zlib.decompress(raw)
+        except zlib.error:
+            try:
+                return zlib.decompress(raw, -zlib.MAX_WBITS)
+            except zlib.error:
+                return raw
+    return raw
+
+
 def fetch(url, tries=2):
+    # Per-request CookieJar handles sites like VolunteerHub that set a session cookie before 302 redirecting.
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPSHandler(context=CTX),
+        urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
+    )
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
-        "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate",
+        "Upgrade-Insecure-Requests": "1",
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "none",
     })
     try:
-        with urllib.request.urlopen(req, timeout=40, context=CTX) as r:
-            raw = r.read(MAX_BYTES)
+        with opener.open(req, timeout=40) as r:
+            raw = decode_body(r.read(MAX_BYTES), r.headers.get("Content-Encoding"))
             charset = r.headers.get_content_charset() or "utf-8"
             return {"status": r.status, "finalUrl": r.geturl(),
                     "type": r.headers.get_content_type(),
@@ -234,6 +266,43 @@ def fetch(url, tries=2):
         return {"status": None, "error": f"{type(err).__name__}: {str(err)[:150]}"}
 
 
+def fetch_with_browser(urls):
+    """Fallback for JS-rendered calendars and WAF-blocked pages using Playwright Chromium."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("browser fallback skipped (playwright not installed)")
+        return {}
+    out = {}
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        ctx = browser.new_context(user_agent=UA, locale="en-US", viewport={"width": 1280, "height": 900})
+        page = ctx.new_page()
+        page.set_default_timeout(25_000)
+        for url in urls:
+            try:
+                resp = page.goto(url, wait_until="domcontentloaded", timeout=25_000)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=6_000)
+                except Exception:
+                    page.wait_for_timeout(1500)
+                status = resp.status if resp else 200
+                if status >= 400:
+                    out[url] = {"status": status, "error": f"HTTP {status}"}
+                else:
+                    out[url] = {
+                        "status": status,
+                        "finalUrl": page.url,
+                        "type": "text/html",
+                        "body": page.content()[:MAX_BYTES],
+                        "rendered": True,
+                    }
+            except Exception as err:
+                out[url] = {"status": None, "error": f"Browser: {type(err).__name__}: {str(err)[:120]}"}
+        browser.close()
+    return out
+
+
 def render(url, res, listings, fetched_at):
     page = Page()
     try:
@@ -243,9 +312,10 @@ def render(url, res, listings, fetched_at):
         pass
     events = ld_events(page.ld)
     body = excerpt("".join(page.parts), title_words(listings))
+    via = ", rendered via headless browser" if res.get("rendered") else ""
     head = [
         f"URL: {url}",
-        f"Fetched: {fetched_at} (HTTP {res['status']}"
+        f"Fetched: {fetched_at} (HTTP {res['status']}{via}"
         + (f", ended at {res['finalUrl']}" if res["finalUrl"] != url else "") + ")",
         f"For listings: {', '.join(e['id'] for e in listings)}",
     ]
@@ -264,10 +334,21 @@ def render(url, res, listings, fetched_at):
     return "\n\n".join(parts) + "\n", len(body), len(events)
 
 
+def needs_browser(res, chars=0, n_events=0):
+    if "error" in res:
+        return res.get("status") in (403, 429, None)
+    if res.get("type") in ("text/html", "application/xhtml+xml"):
+        return chars < BROWSER_MIN_CHARS and n_events == 0
+    return False
+
+
 def main():
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    out = pathlib.Path(sys.argv[1])
+    ap = argparse.ArgumentParser()
+    ap.add_argument("out", help="output directory for snapshots")
+    ap.add_argument("--browser", action="store_true", help="retry JS-rendered and 403 pages in headless Chromium")
+    args = ap.parse_args()
+
+    out = pathlib.Path(args.out)
     (out / "pages").mkdir(parents=True, exist_ok=True)
     data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
     events = data["events"] if isinstance(data, dict) else data
@@ -279,6 +360,28 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(10) as pool:
         results = dict(zip(by_url, pool.map(fetch, by_url)))
 
+    rendered_cache = {}
+    retry_urls = []
+    for url, res in results.items():
+        if "error" not in res and res["type"] in ("text/html", "application/xhtml+xml", "text/plain"):
+            rendered_cache[url] = render(url, res, by_url[url], fetched_at)
+            _, chars, n_events = rendered_cache[url]
+            if args.browser and needs_browser(res, chars, n_events):
+                retry_urls.append(url)
+        elif args.browser and needs_browser(res):
+            retry_urls.append(url)
+
+    if retry_urls:
+        browser_res = fetch_with_browser(retry_urls)
+        for url, bres in browser_res.items():
+            if "error" not in bres:
+                text, chars, n_events = render(url, bres, by_url[url], fetched_at)
+                prev_chars = rendered_cache[url][1] if url in rendered_cache else -1
+                prev_events = rendered_cache[url][2] if url in rendered_cache else -1
+                if (chars + n_events * 50) > (prev_chars + prev_events * 50) or "error" in results[url]:
+                    results[url] = bres
+                    rendered_cache[url] = (text, chars, n_events)
+
     index = {"fetchedAt": fetched_at, "pages": {}}
     for url, res in results.items():
         listings = by_url[url]
@@ -289,16 +392,19 @@ def main():
             entry["error"] = f"not a web page ({res['type']})"
         else:
             name = "pages/" + hashlib.sha1(url.encode()).hexdigest()[:12] + ".txt"
-            text, chars, n_events = render(url, res, listings, fetched_at)
+            text, chars, n_events = rendered_cache[url]
             (out / name).write_text(text, encoding="utf-8")
             entry.update(file=name, excerptChars=chars, structuredEvents=n_events)
+            if res.get("rendered"):
+                entry["rendered"] = True
             if res["finalUrl"] != url:
                 entry["finalUrl"] = res["finalUrl"]
         index["pages"][url] = entry
     (out / "index.json").write_text(json.dumps(index, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     (out / "README.md").write_text(README, encoding="utf-8")
     saved = sum(1 for v in index["pages"].values() if "file" in v)
-    print(f"saved {saved} of {len(index['pages'])} pages ({fetched_at})")
+    browser_saved = sum(1 for v in index["pages"].values() if v.get("rendered"))
+    print(f"saved {saved} of {len(index['pages'])} pages ({browser_saved} via browser, {fetched_at})")
 
 
 if __name__ == "__main__":

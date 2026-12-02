@@ -1,37 +1,38 @@
 <title>Same Time Next Week · Community and events in Durham, Raleigh &amp; Chapel Hill, NC</title>
-<meta name="description" content="Jams, dances, classes, run clubs, game nights and volunteer shifts in Durham, Raleigh, Chapel Hill and Carrboro, NC. Every listing is re-checked weekly.">
+<meta name="description" content="Jams, dances, classes, run clubs, game nights and volunteer shifts in Durham, Raleigh, Chapel Hill and Carrboro, NC. Mostly weekly and monthly, checked every week.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700;800&family=Big+Shoulders+Display:wght@800;900&family=Kalam:wght@700&display=swap">
 <style>
-/* Layout: the page is a light corkboard in every mode (no dark version). The masthead scrolls away; a slim bar with the city switch and section tabs stays pinned to the top.
-   On wide screens the week is a board of day columns. The board texture is a small tiled speckle (plain shapes, no SVG filters) that scrolls with the page.
-   Listings are paper tickets: time on top, and the round calendar button on the ticket stub adds that date to your own calendar.
-   Event details open as a taped-up flyer: a centered dialog on desktop and a bottom sheet on phones.
-   All tilts are static and only applied when the visitor has not asked for reduced motion. */
+/* Layout: a warm light corkboard in every mode (no dark version). The masthead scrolls away;
+   a slim bar with the section tabs and area switcher stays pinned to the top.
+   On wide screens the week is a board of day columns. The cork texture is a lightweight tiled
+   speckle (plain SVG shapes, no SVG filters) that scrolls smoothly with the page.
+   Listings are notched paper tickets with a perforated calendar stub; details open as a
+   taped-up flyer (centered dialog on desktop, bottom sheet on phones).
+   All subtle paper tilts are static and disabled when reduced motion is preferred. */
 :root {
-  --bg: #D5B68B; --board-hi: rgba(255, 238, 206, .34); --board-lo: rgba(110, 70, 30, .12);
-  --board-muted: #45362A; --board-line: rgba(70, 45, 20, .22); --brand: #20419A;
-  --paper: #FFFDF7; --stub: #F6EEDF; --surface: #FFFDF7; --surface-2: #F3ECDF; --hover: #FFF6E3; --paper-edge: rgba(70, 45, 20, 0);
-  --fg: #231A12; --muted: #66584A; --line: #E7DDCC; --perf: #CDBC9F; --btn-line: rgba(60, 40, 20, .32);
+  --bg: #D5B68B; --board-hi: rgba(255, 240, 212, .38); --board-lo: rgba(110, 70, 30, .14);
+  --board-muted: #45362A; --board-line: rgba(70, 45, 20, .2); --brand: #1D3B8B;
+  --paper: #FFFDF7; --stub: #F5ECDC; --surface: #FFFDF7; --surface-2: #F3ECDF; --hover: #FFF6E3; --paper-edge: rgba(70, 45, 20, .06);
+  --fg: #231A12; --fg-place: #524438; --muted: #66584A; --line: #E7DDCC; --perf: #C9B799; --btn-line: rgba(60, 40, 20, .32);
   --chip: #FBF7EF; --chip-line: rgba(60, 40, 20, .24);
-  --ink: #2346A0; --ink-tint: #E5EBFA; --ink-fg: #1B3A85; --on-ink: #FFFDF7; --sticker-edge: #FFFFFF;
+  --ink: #20419A; --ink-tint: #E5EBFA; --ink-fg: #1B3A85; --on-ink: #FFFDF7; --sticker-edge: #FFFFFF;
   --give: #1D7447; --give-tint: #DCF0E2; --give-paper: #EDF7EF; --give-stub: #DCEFE1; --give-hover: #E2F3E6; --give-fg: #135532;
   --today: #C7372B; --today-fg: #FFFFFF; --hol: #8A1D14;
   --pin: #D23A2C; --pin-hi: #F59A8D; --pin-lo: #93231A; --on-pin: #FFFFFF;
-  --pick: #8A5200; --sun: #F4D35E; --note: #FFF0A8; --tape: rgba(243, 226, 176, .82);
-  --scrim: rgba(40, 24, 10, .5);
+  --pick: #8A5200; --note: #FFF0A8; --tape: rgba(243, 226, 176, .84);
+  --scrim: rgba(36, 22, 10, .52);
   --lift: 0 1px 1px rgba(70, 45, 20, .2), 0 3px 8px rgba(70, 45, 20, .12);
-  --shadow: 0 2px 4px rgba(50, 30, 10, .18), 0 22px 60px rgba(50, 30, 10, .3);
-  --grain-rough: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.011' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .26 0 0 0 0 .1 .34 0 0 0 -.13'/%3E%3C/filter%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .33 0 0 0 0 .2 0 0 0 0 .08 2.4 0 0 0 -1.36'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .96 0 0 0 0 .86 0 2.4 0 0 -1.34'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23c)'/%3E%3Crect width='300' height='300' filter='url(%23a)'/%3E%3Crect width='300' height='300' filter='url(%23b)'/%3E%3C/svg%3E");
+  --lift-hover: 0 1px 2px rgba(70, 45, 20, .22), 0 8px 18px rgba(70, 45, 20, .18);
+  --shadow: 0 2px 4px rgba(50, 30, 10, .18), 0 22px 60px rgba(50, 30, 10, .32);
   --grain: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22180%22 height=%22180%22 fill=%22none%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M58.3 27.2h0M117.2 13.0h0M96.5 65.8h0M10.4 91.3h0M6.7 78.1h0M12.6 16.3h0M76.4 148.8h0M22.3 40.2h0M112.9 170.6h0M103.9 71.4h0M175.7 8.4h0M154.5 52.1h0M26.0 21.2h0M55.5 146.9h0M32.5 104.7h0M115.0 67.0h0M98.6 11.3h0M10.7 37.1h0M122.5 77.0h0M56.5 105.4h0M81.6 54.0h0M143.0 125.8h0M43.9 103.4h0M94.5 157.5h0M131.3 51.8h0M176.4 21.3h0M75.3 136.3h0M27.4 88.0h0M7.1 120.3h0M137.6 103.1h0M157.6 56.5h0M125.2 107.0h0M104.4 82.1h0M151.2 170.0h0M85.3 119.5h0M10.9 126.3h0M116.5 178.8h0M116.5 -1.2h0M147.9 51.2h0M69.4 120.4h0M4.1 83.1h0M30.2 21.1h0M10.6 138.3h0M23.3 44.6h0M70.4 156.9h0M14.5 80.9h0M98.9 159.0h0M147.5 155.5h0M50.1 74.8h0M64.6 159.2h0M172.4 27.2h0M31.7 41.8h0M42.0 87.3h0M106.0 47.3h0M0.7 75.4h0M180.7 75.4h0M66.5 101.9h0M171.6 124.3h0M92.8 111.2h0M121.7 9.7h0M161.9 140.4h0M157.4 143.6h0M70.6 71.8h0M18.6 114.2h0M11.2 12.1h0M37.6 29.2h0M61.2 9.5h0M0.0 27.2h0M180.0 27.2h0M18.3 65.4h0M4.6 157.4h0M110.5 26.7h0M45.4 62.5h0M65.5 22.1h0M152.8 178.8h0M152.8 -1.2h0M83.9 87.1h0M15.5 18.4h0M61.7 47.7h0M149.2 29.1h0M4.2 171.2h0M95.1 26.4h0M97.8 4.9h0M95.1 176.1h0M155.4 125.3h0M47.0 66.0h0M30.1 138.9h0M95.9 140.2h0M59.3 40.1h0M146.1 177.3h0M153.5 145.1h0M147.3 133.2h0M40.8 93.2h0M64.0 5.2h0M5.0 50.3h0M46.7 124.7h0M172.2 80.5h0M168.7 177.8h0M171.9 65.6h0M39.7 40.8h0M35.4 36.8h0M112.3 162.1h0M151.3 86.3h0M117.5 143.9h0M15.3 118.9h0M163.8 140.8h0M135.0 86.0h0M32.1 142.0h0M59.9 144.1h0M174.9 71.3h0M72.2 170.4h0M130.5 30.6h0M22.9 27.2h0M162.9 145.2h0M26.3 148.8h0M176.5 118.3h0M63.1 98.8h0M23.6 2.6h0M174.8 116.9h0M94.8 168.1h0M78.1 156.9h0M148.7 38.0h0M45.3 52.7h0M43.3 105.6h0M46.7 75.4h0M23.6 163.8h0M63.7 82.5h0M105.0 162.8h0M75.7 165.2h0M90.3 95.7h0M94.2 3.4h0M79.2 33.0h0M0.7 143.9h0M180.7 143.9h0M31.0 85.2h0M130.5 100.2h0M58.7 93.3h0M100.0 141.2h0M19.1 100.9h0M44.7 49.8h0M139.0 91.4h0M101.1 136.8h0M164.2 79.8h0M110.3 91.0h0M92.2 124.7h0M81.4 96.0h0M86.0 169.5h0M125.9 157.8h0M169.6 46.7h0M100.7 169.8h0M151.2 24.7h0M21.9 79.6h0M13.1 43.3h0M13.2 120.5h0M141.1 161.5h0%22 stroke=%22%235C3B17%22 stroke-opacity=%22.30%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M27.8 128.9h0M118.8 25.7h0M158.9 174.2h0M39.5 171.5h0M71.7 87.7h0M178.2 149.8h0M-1.8 149.8h0M29.1 77.7h0M92.8 61.0h0M35.2 57.3h0M130.0 3.5h0M99.7 79.3h0M3.3 59.7h0M112.3 92.2h0M11.6 177.3h0M141.9 174.9h0M18.9 47.8h0M7.1 140.2h0M48.7 23.3h0M76.0 164.1h0M147.4 46.5h0M26.9 165.5h0M102.7 126.1h0M16.1 10.4h0M123.9 76.6h0M13.0 168.9h0M114.2 144.3h0M15.1 154.1h0M12.0 155.3h0M81.7 61.0h0M99.6 166.8h0M48.2 23.3h0M94.8 42.9h0M19.7 29.1h0M9.1 36.3h0M56.2 54.9h0M136.7 52.2h0M90.0 32.0h0M62.5 3.3h0M45.1 2.8h0M132.0 99.2h0M34.1 85.5h0M168.2 19.1h0M147.4 77.8h0M89.1 150.2h0M70.8 91.2h0M123.8 176.8h0M61.7 149.8h0M127.2 114.5h0M72.8 62.6h0M9.8 23.4h0M12.7 133.4h0M46.0 29.4h0M15.2 151.4h0M156.7 120.7h0M50.7 43.6h0M52.8 82.7h0M28.4 80.2h0M47.4 173.1h0M175.1 98.5h0M44.0 173.8h0%22 stroke=%22%237A5228%22 stroke-opacity=%22.16%22 stroke-width=%222.6%22/%3E%3Cpath d=%22M55.7 64.2h0M0.2 68.7h0M180.2 68.7h0M85.4 90.5h0M36.2 90.9h0M0.9 47.6h0M180.9 47.6h0M16.2 71.9h0M7.5 4.0h0M54.8 41.9h0M105.4 95.3h0M135.1 118.4h0M128.9 158.2h0M70.1 58.7h0M177.3 26.9h0M130.3 115.8h0M7.9 150.4h0M160.5 112.9h0M132.1 146.2h0M25.1 94.3h0M90.8 150.3h0M144.8 148.8h0M105.1 160.7h0M122.9 124.8h0M41.4 5.6h0M24.0 64.9h0M18.9 150.4h0M100.5 113.0h0M112.7 122.5h0M88.1 0.6h0M88.1 180.6h0M143.6 134.7h0M90.5 96.3h0M118.7 11.9h0M132.6 45.4h0M13.4 47.8h0M131.3 36.9h0M133.2 175.6h0M88.9 68.9h0M86.2 123.1h0M138.1 111.1h0M115.7 13.9h0M26.5 45.7h0M133.8 54.8h0M102.2 2.2h0M10.9 48.4h0M121.0 124.6h0M121.6 52.4h0M93.0 83.6h0M83.9 21.3h0M160.9 35.9h0M176.1 168.5h0M3.2 82.6h0M147.6 174.3h0M80.9 48.4h0M37.8 170.2h0M37.9 104.7h0M25.5 94.3h0M171.5 23.9h0M147.6 91.6h0M159.6 126.6h0M41.6 161.6h0M87.5 4.5h0M0.6 88.5h0M180.6 88.5h0M81.1 54.4h0M25.3 61.9h0M56.9 151.2h0M0.3 135.1h0M180.3 135.1h0M151.0 21.6h0M166.8 128.3h0M162.3 52.2h0M67.0 70.7h0M179.8 106.1h0M-0.2 106.1h0M64.9 77.0h0M49.5 8.7h0M18.3 150.2h0M51.4 168.4h0M44.9 47.8h0M92.0 34.2h0M67.2 172.1h0M159.2 146.2h0M113.6 164.4h0M169.3 98.9h0M129.5 8.9h0M131.8 81.2h0M135.5 116.0h0M51.5 8.8h0M166.8 22.9h0M85.0 61.9h0M53.6 133.0h0M175.7 46.8h0M118.1 54.2h0M100.3 71.0h0M30.1 29.1h0M37.4 163.1h0M89.5 39.6h0M163.1 179.4h0M163.1 -0.6h0M81.0 25.1h0M34.6 16.3h0M61.6 16.4h0M43.0 46.5h0M102.5 159.7h0M134.9 74.3h0M74.5 94.4h0M67.8 60.9h0M11.2 50.0h0M174.2 22.7h0M90.6 113.3h0M155.3 38.9h0M48.8 44.7h0M72.0 80.3h0M171.7 152.8h0M157.1 3.9h0M5.8 127.7h0M161.2 85.2h0M105.7 0.0h0M105.7 180.0h0M70.5 166.8h0M148.6 154.0h0M175.0 44.7h0M19.6 27.8h0M94.0 122.8h0M169.5 129.9h0M116.5 137.7h0%22 stroke=%22%23FFF4DE%22 stroke-opacity=%22.45%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M82.3 99.3h0M7.1 140.8h0M41.9 165.6h0M116.2 54.7h0M23.0 45.3h0M114.5 125.7h0M20.2 12.7h0M94.4 104.9h0M69.9 40.2h0M108.2 1.9h0M54.3 82.9h0M172.6 116.0h0M159.1 85.6h0M42.3 44.5h0M172.9 126.8h0M55.3 3.9h0M89.7 121.4h0M75.6 46.3h0M120.1 166.5h0M40.8 6.1h0M60.8 75.7h0M122.9 35.7h0M143.5 133.0h0M90.9 36.9h0M174.6 56.1h0M147.6 41.5h0M39.9 136.9h0M53.1 171.3h0M89.2 33.7h0M40.2 75.1h0M119.8 170.8h0M26.3 70.8h0M38.3 175.3h0M25.5 9.3h0M10.8 70.8h0M161.7 159.0h0M131.9 179.6h0M131.9 -0.4h0M167.7 59.3h0M33.4 168.5h0M134.3 5.7h0M119.6 68.2h0M67.3 59.7h0M30.5 0.5h0M30.5 180.5h0M50.4 63.3h0M172.0 22.3h0M173.6 37.3h0M64.2 147.9h0M148.0 77.8h0M8.9 85.2h0M67.1 165.5h0M34.7 65.6h0M161.5 5.5h0M73.9 146.1h0M138.0 7.3h0M6.3 11.3h0M165.6 46.3h0M134.5 161.7h0M61.0 49.0h0M172.4 111.1h0M47.2 129.0h0M57.0 49.6h0M0.7 136.0h0M180.7 136.0h0M165.0 114.1h0M169.8 4.4h0M42.1 85.5h0M172.2 171.7h0M69.6 45.2h0M77.4 88.8h0M167.1 32.9h0M144.5 132.9h0M148.1 139.1h0M109.3 59.0h0M57.5 65.1h0M140.8 14.2h0M35.5 135.5h0M44.5 11.7h0M6.1 99.5h0M58.6 176.4h0M159.0 177.8h0M47.7 15.1h0M17.4 89.7h0M127.8 80.5h0M42.2 75.0h0M111.7 121.3h0M134.6 152.5h0M119.6 21.8h0M151.4 52.9h0M102.0 67.1h0M132.9 35.9h0M44.5 44.2h0M27.6 159.2h0M104.1 58.7h0M71.3 178.6h0M91.3 41.6h0M145.5 117.6h0M178.4 18.4h0M85.5 147.4h0M151.3 164.6h0M7.3 52.9h0M21.5 34.1h0M175.1 105.0h0M167.4 67.0h0M155.9 80.8h0M46.8 140.0h0M170.2 19.0h0M107.3 111.6h0M39.2 66.4h0M25.4 36.7h0M45.9 107.9h0M117.3 36.6h0M2.0 58.9h0M122.1 33.3h0M56.2 36.6h0M143.2 98.6h0M11.4 18.2h0M71.2 99.0h0M115.1 16.4h0M29.5 125.2h0M73.8 51.0h0M55.4 171.6h0M56.2 102.0h0M64.3 75.0h0M155.6 179.4h0M155.6 -0.6h0M65.5 35.5h0M131.0 36.7h0M1.1 162.3h0M76.3 147.7h0M73.1 158.9h0M83.0 29.3h0M2.7 99.3h0M115.3 163.8h0M16.0 112.0h0M66.8 90.8h0M26.3 51.0h0M93.8 166.6h0M19.6 88.3h0M144.9 174.0h0M35.5 22.8h0M169.8 175.6h0M86.9 9.6h0%22 stroke=%22%233F2810%22 stroke-opacity=%22.35%22 stroke-width=%220.8%22/%3E%3C/svg%3E");
   --bar: #FFFDF7; --seg: #F1E8D8; --seg-line: rgba(60, 40, 20, .16);
-  --bar-shadow: 0 1px 0 rgba(70, 45, 20, .16), 0 6px 14px -6px rgba(50, 30, 10, .3);
-  --lift-hover: 0 1px 1px rgba(70, 45, 20, .2), 0 7px 16px rgba(70, 45, 20, .2);
+  --bar-shadow: 0 1px 0 rgba(70, 45, 20, .16), 0 6px 14px -6px rgba(50, 30, 10, .28);
   --f-display: "Big Shoulders Display", "Avenir Next Condensed", "DIN Condensed", "Arial Narrow", sans-serif;
   --f-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --f-hand: "Kalam", "Bradley Hand", "Segoe Print", cursive;
-  color-scheme: light; /* one look: the light corkboard, even when the phone is in dark mode */
+  color-scheme: light; /* one look: the warm light corkboard */
 }
 
 * { box-sizing: border-box; }
@@ -55,38 +56,56 @@ a { color: var(--ink-fg); }
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-.lg-bg { fill: var(--brand); } .lg-dot { fill: var(--bg); } .lg-hi { fill: var(--pin); }
-
-/* Masthead (scrolls away): the wordmark on the left and the tagline beside it on the right, one lockup on rough cork, so it reads as spray-painted.
-   Below 700px the wordmark stacks on two lines so the tagline fits beside it. Kept small so the listings start high on the first screen. */
-.site { position: relative; isolation: isolate; padding-bottom: 8px; }
-.site::before {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background-image: var(--grain-rough); background-size: 300px 300px;
-  -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent); mask-image: linear-gradient(to bottom, #000 62%, transparent);
+.skip {
+  position: fixed; top: -100px; left: 16px; z-index: 80; padding: 10px 16px; border-radius: 8px;
+  background: var(--fg); color: var(--on-ink); font-weight: 700; text-decoration: none; box-shadow: var(--shadow);
 }
-.bar { display: flex; align-items: center; gap: clamp(9px, 2.8vw, 13px); padding-block: 8px 0; }
-.brand { flex: none; display: inline-flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none; }
-.brand svg { width: 34px; height: 34px; flex: none; }
-.brand b { display: block; font-family: var(--f-display); font-weight: 900; font-size: clamp(19px, 6vw, 28px); line-height: .88; letter-spacing: .012em; text-transform: uppercase; white-space: nowrap; }
+.skip:focus { top: 12px; }
+
+/* Masthead: pinned-ticket emblem, condensed wordmark, handwritten tagline and editorial weekly-check stamp.
+   Kept compact so listings start high on the first screen. No SVG filters. */
+.site {
+  position: relative; padding-block: 9px 10px;
+  background: linear-gradient(to bottom, rgba(255, 246, 224, .28), rgba(110, 70, 30, .06));
+  box-shadow: inset 0 -1px 0 rgba(70, 45, 20, .14);
+}
+.bar { display: flex; align-items: center; gap: clamp(9px, 2.4vw, 14px); }
+.brand { flex: none; display: inline-flex; align-items: center; gap: 9px; color: var(--brand); text-decoration: none; border-radius: 6px; }
+.brand-mark { width: 32px; height: 32px; flex: none; filter: drop-shadow(0 1px 1.5px rgba(60, 35, 10, .24)); }
+.brand b {
+  display: block; font-family: var(--f-display); font-weight: 900; font-size: clamp(19px, 5.4vw, 27px);
+  line-height: .88; letter-spacing: .014em; text-transform: uppercase; white-space: nowrap;
+}
 .brand b > span { display: block; }
-.motto { margin: 0; min-width: 0; color: var(--brand); font-family: var(--f-hand); font-weight: 700; font-size: clamp(11px, 3.25vw, 14px); line-height: 1.22; text-wrap: balance; }
-@media (min-width: 700px) {
-  .bar { gap: 16px; }
-  .brand b { font-size: 32px; line-height: .9; }
-  .brand b > span { display: inline; }
-  .motto { max-width: 16em; }
+.motto {
+  margin: 0; min-width: 0; color: var(--brand); font-family: var(--f-hand); font-weight: 700;
+  font-size: clamp(11.5px, 3.1vw, 14px); line-height: 1.22; text-wrap: balance;
+  padding-left: clamp(9px, 2.4vw, 14px); border-left: 1.5px solid rgba(29, 59, 139, .24);
 }
-@media (min-width: 860px) {
-  .site { padding-bottom: 10px; }
-  .bar { padding-top: 12px; gap: 18px; }
-  .brand { gap: 14px; }
-  .brand svg { width: 46px; height: 46px; }
+.stamp {
+  display: none; margin-left: auto; flex: none; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 4px; border: 1.5px dashed rgba(29, 59, 139, .38);
+  background: rgba(255, 253, 247, .42); color: var(--brand);
+  font-family: var(--f-display); font-size: 13.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  cursor: pointer;
+}
+.stamp:hover { background: rgba(255, 253, 247, .74); border-style: solid; }
+.stamp-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--give); flex: none; }
+@media (min-width: 700px) {
+  .site { padding-block: 10px 11px; }
+  .bar { gap: 16px; }
+  .brand { gap: 11px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .brand b { font-size: 33px; line-height: .9; }
+  .brand b > span { display: inline; }
+  .motto { max-width: 24em; padding-left: 16px; font-size: 14.5px; }
+}
+@media (min-width: 920px) {
   .brand b { font-size: 36px; }
-  .motto { font-size: 14.5px; }
+  .stamp { display: inline-flex; }
 }
 
-/* Slim sticky bar: the city switch and the section tabs stay on screen */
+/* Slim sticky bar: section tabs and area switch stay on screen */
 .tabsbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bar); box-shadow: var(--bar-shadow); }
 .navrow { display: flex; flex-direction: column; gap: 2px; padding-top: 8px; }
 .tabs { display: flex; overflow-x: auto; scrollbar-width: none; }
@@ -99,15 +118,15 @@ a { color: var(--ink-fg); }
 .tabs a[aria-current="page"] { color: var(--fg); border-bottom-color: var(--pin); }
 .tabs a:focus-visible { outline-offset: -3px; border-radius: 6px; }
 .cityswitch { order: -1; display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: var(--seg); box-shadow: inset 0 0 0 1px var(--seg-line); }
-.cityswitch button { flex: 1 1 0; min-height: 40px; border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 13.5px; font-weight: 700; padding: 3px 12px; border-radius: 999px; white-space: nowrap; }
+.cityswitch button {
+  flex: 1 1 0; min-height: 40px; border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  font-size: 13.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+}
 .cityswitch button:hover { color: var(--fg); }
 .cityswitch button[aria-pressed="true"] { background: var(--fg); color: var(--on-ink); box-shadow: 0 1px 2px rgba(30, 20, 10, .25); }
-/* Phones: four areas share one row, so "Chapel Hill & Carrboro" wraps onto two lines and "All" stays narrow. */
-.cityswitch button { padding: 3px 8px; }
 .cityswitch button.long { flex-grow: 1.6; white-space: normal; line-height: 1.1; }
 .cityswitch button.long span { white-space: nowrap; }
 .cityswitch button.all { flex-grow: 1; }
-.pill { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--pin); color: var(--on-pin); font-size: 11.5px; font-weight: 800; display: inline-grid; place-items: center; }
 @media (min-width: 700px) {
   .navrow { flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; padding-top: 0; }
   .tabs { margin-left: -12px; }
@@ -116,23 +135,17 @@ a { color: var(--ink-fg); }
   .cityswitch button { flex: none; padding: 3px 14px; font-size: 14px; }
   .cityswitch button.long { white-space: nowrap; }
 }
-/* Small phones: the tabs fit without the row scrolling sideways. */
 @media (max-width: 399.98px) {
   .tabs a { gap: 4px; padding: 3px 4px 0; font-size: 13.5px; }
-  .tabs .pill { min-width: 17px; height: 17px; padding: 0 4px; font-size: 10.5px; }
 }
 
 /* Intro */
-.intro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding-block: 24px 0; }
+.intro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding-block: 22px 0; }
 .intro > div:first-child { min-width: 0; }
 .intro h1 { font-family: var(--f-display); font-weight: 900; font-size: clamp(34px, 4vw, 44px); line-height: .95; letter-spacing: .012em; text-transform: uppercase; margin: 0 0 6px; text-wrap: balance; }
 .intro p { margin: 0; color: var(--board-muted); max-width: 62ch; font-weight: 500; }
-/* This week and Calendar: the area switch already names the place, so the heading is for screen readers only. */
 .intro.compact { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.intro.compact h1 { font-family: var(--f-body); font-weight: 700; font-size: 17px; line-height: 1.3; letter-spacing: 0; text-transform: none; margin: 0; }
-.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
-.quiet { border: 0; background: none; padding: 8px 2px; color: var(--ink-fg); font-weight: 700; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
-.quiet:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 16px; border-radius: 8px;
   font-size: 14.5px; font-weight: 700; text-decoration: none; border: 1.5px solid var(--btn-line);
@@ -143,44 +156,34 @@ a { color: var(--ink-fg); }
 .btn.primary:hover { opacity: .9; }
 .btn.sm { padding: 7px 12px; font-size: 13.5px; border-radius: 7px; }
 .btn:disabled { cursor: default; opacity: .7; }
-.textbtn { height: 38px; padding: 0 14px; border-radius: 8px; border: 1.5px solid var(--btn-line); background: var(--paper); color: var(--fg); cursor: pointer; font-size: 14px; font-weight: 700; box-shadow: var(--lift); }
 .linkish { border: 0; background: none; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .linkish:hover { text-decoration: underline; text-underline-offset: 3px; }
 .fine { margin: 14px 0 0; color: var(--muted); font-size: 13.5px; }
-
-/* Search and category stickers. They wrap onto as many rows as they need, so every topic shows without scrolling sideways. */
-.filters { display: flex; flex-wrap: wrap; gap: 8px 6px; padding-block: 12px 2px; }
-.fbreak { flex-basis: 100%; height: 0; }
-.vhead { margin: 26px 0 12px; font-family: var(--f-display); font-size: 21px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--fg); }
 .rules { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
 .footlink { color: var(--ink-fg); text-decoration: underline; text-underline-offset: 3px; }
-.searchhead { margin-top: 24px; align-items: center; }
-/* The count and the Clear search pill share the heading line; the "for ..." line sits under them. */
-.searchhead .sub { order: 1; flex-basis: 100%; margin-top: 4px; }
-.thinhint { margin-top: 10px; border: 0; background: none; padding: 6px 0; color: var(--ink-fg); font-size: 14.5px; font-weight: 700; cursor: pointer; }
-.thinhint:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Topic stickers: wrap naturally so every topic shows without sideways scrolling. */
+.filters { display: flex; flex-wrap: wrap; gap: 8px 6px; padding-block: 12px 2px; }
 .fchip {
   flex: none; display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; min-height: 34px;
   padding: 5px 12px; border-radius: 999px; border: 1.5px solid var(--chip-line); background: var(--chip);
   color: var(--fg); cursor: pointer; white-space: nowrap;
 }
 .fchip:hover { border-color: var(--fg); }
-.fchip.more { border-style: dashed; }
+.fchip.empty { border-style: dashed; color: var(--muted); }
 .fchip[aria-pressed="true"] {
-  background: var(--ink); border-color: var(--ink); color: var(--on-ink);
+  background: var(--ink); border-color: var(--ink); border-style: solid; color: var(--on-ink);
   box-shadow: 0 0 0 2.5px var(--sticker-edge), 0 3px 5px 1px rgba(30, 20, 10, .3);
 }
 .fchip[aria-pressed="true"]::before {
   content: ""; width: 13px; height: 13px; flex: none; margin-left: -2px; background: currentColor;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8.5 3.2 3L13 4.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8.5 3.2 3L13 4.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8.5 3.2 3L13 4.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8.5 3.2 3L13 4.5' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .fchip.give .ic { color: var(--give); }
 .fchip.give[aria-pressed="true"] { background: var(--give); border-color: var(--give); color: var(--on-ink); }
 .fchip.give[aria-pressed="true"] .ic { display: none; }
-.fsep { flex: none; width: 1px; margin: 4px 3px; background: var(--chip-line); }
-.fclear { flex: none; border: 0; background: none; color: var(--ink-fg); font-weight: 700; font-size: 14px; cursor: pointer; padding: 7px 6px; }
-/* Phones: smaller stickers that grow and shrink with the screen, so all the topics fit in three short rows on most phones.
-   A picked sticker is filled in with no check mark, so picking one never makes the rows rewrap. */
+/* Phones: smaller stickers that scale with screen width so topics pack cleanly without rewrapping when tapped. */
 @media (max-width: 699.98px) {
   .filters { gap: 6px 5px; padding-block: 10px 4px; }
   .fchip { padding: 4px clamp(8px, 2.6vw, 11px); font-size: clamp(12px, 3.35vw, 14px); }
@@ -188,11 +191,19 @@ a { color: var(--ink-fg); }
   .fchip.give[aria-pressed="true"] .ic { display: inline; color: inherit; }
 }
 
-/* Day groups and tickets. Ticket rhythm: 12px top and bottom, 14px left, 4px between time, title and where/cost. */
+/* Day groups and notched paper tickets */
 .day { margin-top: 28px; }
-#view > .day:first-child { margin-top: 14px; } /* the first day sits close to the stickers */
+#view > .day:first-child { margin-top: 14px; }
 .dayhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; padding-bottom: 10px; }
-.dayhead h2 { font-family: var(--f-display); font-weight: 900; font-size: 32px; line-height: .95; letter-spacing: .015em; text-transform: uppercase; margin: 0; }
+.dayhead h2 {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--f-display); font-weight: 900; font-size: 32px; line-height: .95; letter-spacing: .015em; text-transform: uppercase; margin: 0;
+}
+.day.istoday .dayhead h2::before {
+  content: ""; width: 11px; height: 11px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle at 34% 30%, var(--pin-hi) 0, var(--pin) 48%, var(--pin-lo) 100%);
+  box-shadow: 0 1px 2px rgba(90, 20, 10, .38);
+}
 .dayhead .sub { color: var(--board-muted); font-size: 14.5px; font-weight: 700; }
 .dayhead .hol, .hol { color: var(--hol); font-weight: 700; font-size: 13.5px; }
 .none { color: var(--board-muted); padding: 4px 0; margin: 0; font-weight: 500; }
@@ -204,10 +215,14 @@ a { color: var(--ink-fg); }
 }
 .row::before {
   content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 4px;
-  background-color: var(--paper); background-image: linear-gradient(to left, var(--stub) var(--stub-w), transparent var(--stub-w));
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle 5px at calc(100% - var(--stub-w)) 0, var(--bg) 96%, transparent 100%),
+    radial-gradient(circle 5px at calc(100% - var(--stub-w)) 100%, var(--bg) 96%, transparent 100%),
+    linear-gradient(to left, var(--stub) var(--stub-w), transparent var(--stub-w));
   box-shadow: var(--lift), inset 0 0 0 1px var(--paper-edge);
 }
-.row::after { content: ""; position: absolute; top: 8px; bottom: 8px; right: calc(var(--stub-w) - 1px); border-left: 2px dashed var(--perf); pointer-events: none; }
+.row::after { content: ""; position: absolute; top: 9px; bottom: 9px; right: calc(var(--stub-w) - 1px); border-left: 2px dashed var(--perf); pointer-events: none; }
 .row:hover::before { background-color: var(--hover); box-shadow: var(--lift-hover), inset 0 0 0 1px var(--paper-edge); }
 .row .time {
   grid-area: time; padding: 12px 12px 0 14px; color: var(--ink-fg);
@@ -215,15 +230,25 @@ a { color: var(--ink-fg); }
 }
 .row .time .d { display: inline; }
 .row .time .d::after { content: " · "; }
+.row .time .ended-lbl { color: var(--muted); font-family: var(--f-body); font-size: 11.5px; font-weight: 700; letter-spacing: 0; text-transform: none; margin-left: 6px; }
+.row.ended { opacity: .66; }
+.row.ended:hover { opacity: .92; }
 .row .main { grid-area: main; display: block; width: 100%; min-width: 0; border: 0; background: none; padding: 4px 12px 12px 14px; text-align: left; cursor: pointer; color: inherit; }
 .row .main:focus-visible { outline-offset: -2px; border-radius: 4px; }
 .row .title { display: block; font-weight: 700; font-size: 16px; line-height: 1.3; text-wrap: pretty; }
+.row .title .tsep { color: var(--muted); font-weight: 400; }
+.row .title .tplace { color: var(--fg-place); font-weight: 500; }
 .row .meta { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.4; margin-top: 4px; }
 .row .gobtn { grid-area: go; align-self: center; justify-self: center; }
-.row.give::before { background-color: var(--give-paper); background-image: linear-gradient(to left, var(--give-stub) var(--stub-w), transparent var(--stub-w)); }
+.row.give::before {
+  background-color: var(--give-paper);
+  background-image:
+    radial-gradient(circle 5px at calc(100% - var(--stub-w)) 0, var(--bg) 96%, transparent 100%),
+    radial-gradient(circle 5px at calc(100% - var(--stub-w)) 100%, var(--bg) 96%, transparent 100%),
+    linear-gradient(to left, var(--give-stub) var(--stub-w), transparent var(--stub-w));
+}
 .row.give:hover::before { background-color: var(--give-hover); }
 .row.give .time { color: var(--give-fg); }
-/* Keyboard focus rings the whole ticket where :has() is supported; otherwise the button's own outline shows. */
 @supports selector(:has(a)) {
   .row .main:focus-visible { outline: none; }
   .row:has(> .main:focus-visible)::before { box-shadow: 0 0 0 3px var(--ink), var(--lift); }
@@ -232,37 +257,32 @@ a { color: var(--ink-fg); }
   width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; padding: 0; font-size: 17px;
   border: 1.5px solid var(--btn-line); background: var(--paper); color: var(--fg); cursor: pointer; box-shadow: 0 1px 2px rgba(60, 40, 20, .14);
 }
-.gobtn:hover { border-color: var(--fg); }
-.gobtn[aria-pressed="true"] {
-  border-color: transparent; color: var(--on-pin);
-  background: radial-gradient(circle at 34% 30%, var(--pin-hi) 0, var(--pin) 45%, var(--pin-lo) 100%);
-  box-shadow: 0 2px 3px rgba(90, 20, 10, .35), 0 5px 8px -3px rgba(90, 20, 10, .35);
-}
+.gobtn:hover { border-color: var(--fg); background: var(--hover); }
+.gobtn.none { visibility: hidden; }
 .gheart { color: var(--give); margin-right: 5px; font-size: 14px; }
 .flag { color: var(--fg); font-weight: 700; white-space: nowrap; }
-.more-wrap { margin-top: 28px; }
+.more-wrap { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
 .more-wrap .btn { box-shadow: var(--lift); }
-/* Wider screens: the week becomes a board of day columns; other ticket lists become a grid. */
+.latersec { margin-top: 34px; padding-top: 20px; border-top: 1.5px dashed var(--board-line); }
+.latersec .secthead { margin-bottom: 6px; }
+.latersec .monthlbl {
+  margin: 20px 0 10px; font-family: var(--f-display); font-size: 22px; font-weight: 800;
+  letter-spacing: .04em; text-transform: uppercase; color: var(--board-muted);
+}
+.latersec .monthlbl:first-of-type { margin-top: 10px; }
+
+/* Wider screens: day columns align strictly on the top baseline; other lists use a responsive grid. */
 @media (min-width: 720px) {
   #view .items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px 18px; }
-  #view .day .items, #view .daypanel .items { display: flex; flex-direction: column; gap: 10px; }
+  #view .day .items { display: flex; flex-direction: column; gap: 10px; }
   #view:has(> .day) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 0 28px; align-items: start; }
-  #view > .day { min-width: 0; margin: 0; padding-top: 26px; }
-  #view > .empty-state, #view > .more-wrap, #view > .suggest { grid-column: 1 / -1; }
+  #view > .day, #view > .day:first-child { min-width: 0; margin-top: 0; padding-top: 24px; }
+  #view > .empty-state, #view > .more-wrap, #view > .latersec, #view > .suggest { grid-column: 1 / -1; }
   .dayhead h2 { font-size: 34px; }
-  /* One day page picked: that day takes the whole board, and its tickets use the same grid as search results. */
-  #view.oneday > .day { grid-column: 1 / -1; }
-  #view.oneday .day .items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px 18px; }
-}
-/* Phones, one day picked: the "See the whole week" pill stays on the heading line; the date moves under it.
-   (Under 360px a long day name and the pill can't share a line, so the original order stays.) */
-@media (min-width: 360px) and (max-width: 719.98px) {
-  #view.oneday .dayhead .sub, #view.oneday .dayhead .hol { order: 1; }
-  #view.oneday .dayhead .sub { flex-basis: 100%; }
 }
 
 /* Stickers (category and status labels) */
-.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .tag {
   display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 6px; white-space: nowrap;
   font-size: 12.5px; font-weight: 800; background: var(--ink); color: var(--on-ink);
@@ -272,73 +292,21 @@ a { color: var(--ink-fg); }
 .tag.signup { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--btn-line); }
 .tag.pick { background: transparent; color: var(--pick); box-shadow: inset 0 0 0 1.5px var(--pick); }
 .tag.city { background: var(--surface-2); color: var(--fg); box-shadow: none; }
+.tag.vcat { background: var(--give-tint); color: var(--give-fg); box-shadow: none; }
 
-/* Calendar */
-.monthnav { display: flex; align-items: center; gap: 8px; margin: 24px 0 14px; }
-.monthnav h2 { font-family: var(--f-display); font-weight: 900; font-size: 32px; line-height: 1; letter-spacing: .015em; text-transform: uppercase; margin: 0 6px; min-width: 8.4ch; }
-.iconbtn { width: 38px; height: 38px; border-radius: 8px; border: 1.5px solid var(--btn-line); background: var(--paper); color: var(--fg); cursor: pointer; display: grid; place-items: center; font-size: 17px; box-shadow: var(--lift); }
-.iconbtn:disabled { opacity: .45; cursor: default; box-shadow: none; }
-.callayout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 26px; align-items: start; }
-.cal { background: var(--paper); border-radius: 4px; overflow: hidden; min-width: 0; box-shadow: var(--lift), inset 0 0 0 1px var(--paper-edge); }
-.dow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); background: var(--stub); border-bottom: 1px solid var(--line); }
-.dow div { padding: 8px 10px; font-family: var(--f-display); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
-.cell { min-width: 0; min-height: 118px; padding: 6px; display: flex; flex-direction: column; gap: 3px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); cursor: pointer; }
-.cell:nth-child(7n) { border-right: 0; }
-.cell.lastrow { border-bottom: 0; }
-.cell:hover { background: var(--hover); }
-.cell.out { background: var(--surface-2); cursor: default; }
-.cell.out .num { opacity: .4; }
-.cell.past .chip, .cell.past .more, .cell.past .dots { opacity: .5; }
-.cell.past .num { color: var(--muted); }
-.cell.sel { box-shadow: inset 0 0 0 2px var(--ink); }
-.cellhead { display: flex; align-items: center; gap: 4px; min-width: 0; }
-.num { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 0; background: transparent; color: var(--fg); padding: 0; cursor: pointer; font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.cell.today .num { background: var(--today); color: var(--today-fg); }
-/* Holidays get a dashed ring in the holiday red, so they never look like a second "today". */
-.cell.hasHol .num { border: 1.5px dashed var(--hol); }
-.cell.today.hasHol .num { border: 0; }
-.calkey { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 8px 12px; border-top: 1px solid var(--line); background: var(--stub); color: var(--muted); font-size: 12.5px; font-weight: 700; line-height: 1.3; }
-.calkey span { display: inline-flex; align-items: center; gap: 6px; }
-.calkey i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
-.calkey i.give { background: var(--give); }
-.calkey i.hol { width: 15px; height: 15px; background: none; border: 1.5px dashed var(--hol); }
-.cell .hol { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-.chip { display: flex; align-items: flex-start; gap: 4px; width: 100%; min-width: 0; text-align: left; cursor: pointer; border: 0; border-radius: 4px; padding: 3px 6px; font-size: 12px; font-weight: 500; line-height: 1.3; background: var(--ink-tint); color: var(--ink-fg); }
-.chip:hover { box-shadow: inset 0 0 0 1px var(--ink); }
-.chip.give { background: var(--give-tint); color: var(--give-fg); }
-.chip.give:hover { box-shadow: inset 0 0 0 1px var(--give); }
-.chip.going { box-shadow: inset 0 0 0 1.5px currentColor; }
-.chip .t { flex: none; font-weight: 700; font-variant-numeric: tabular-nums; }
-.chip .n { min-width: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow-wrap: break-word; } /* two lines instead of cutting names short */
-.chip .star, .tag .star { color: var(--pick); }
-.more { border: 0; background: none; padding: 1px 6px; text-align: left; cursor: pointer; font-size: 12px; font-weight: 700; color: var(--muted); }
-.dots { display: none; }
-.daypanel { min-width: 0; }
-.dp-head { padding: 2px 0 12px; }
-.dp-head h3 { font-family: var(--f-display); font-weight: 900; font-size: 34px; margin: 2px 0 0; line-height: 1; letter-spacing: .015em; text-transform: uppercase; }
-.eyebrow { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--board-muted); }
-.horizon { color: var(--board-muted); font-size: 14px; margin: 16px 0 0; }
-.holnote { margin: 10px 0 0; font-size: 14px; padding: 8px 11px; border-radius: 3px; background: var(--note); color: var(--fg); }
-@media (max-width: 980px) { .callayout { grid-template-columns: minmax(0, 1fr); } #daypanel { scroll-margin-top: 72px; } }
-@media (max-width: 699.98px) { #daypanel { scroll-margin-top: calc(108px + env(safe-area-inset-top, 0px)); } }
-@media (max-width: 640px) {
-  .monthnav { gap: 6px; }
-  .monthnav h2 { font-size: 27px; min-width: 0; margin: 0 4px; }
-  .dow div { padding: 6px 0; text-align: center; font-size: 12px; letter-spacing: .04em; }
-  .cell { min-height: 58px; padding: 5px 2px; align-items: center; gap: 5px; }
-  .cellhead { justify-content: center; }
-  .chip, .more, .cell .hol { display: none; }
-  .dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; max-width: 40px; }
-  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink); }
-  .dot.give { background: var(--give); }
+/* Flyers: volunteer role cards, empty states, suggestion note */
+.secthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.secthead h2 { font-family: var(--f-display); font-weight: 900; font-size: 30px; line-height: 1; letter-spacing: .015em; text-transform: uppercase; margin: 0; }
+.secthead .sub { color: var(--board-muted); font-size: 14.5px; font-weight: 600; margin: 0; }
+.secthead .jumplink {
+  margin-left: auto; align-self: center; padding: 6px 13px; border: 0; border-radius: 999px; background: var(--paper); color: var(--ink-fg);
+  font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; box-shadow: var(--lift); text-decoration: none; white-space: nowrap;
 }
-
-/* Flyers: role cards, empty states, the suggestion note */
-.jgroup { margin-top: 30px; }
-.jgroup > h2, .secthead h2 { font-family: var(--f-display); font-weight: 900; font-size: 30px; line-height: 1; letter-spacing: .015em; text-transform: uppercase; margin: 0; }
-.jsub { color: var(--board-muted); margin: 6px 0 20px; max-width: 70ch; font-weight: 500; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px 18px; }
+.secthead .jumplink:hover { background: var(--hover); }
+.plansec { margin-top: 28px; }
+#ongoing-roles { scroll-margin-top: calc(112px + env(safe-area-inset-top, 0px)); }
+@media (min-width: 700px) { #ongoing-roles { scroll-margin-top: calc(70px + env(safe-area-inset-top, 0px)); } }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 22px 18px; }
 .card, .empty-state, .suggest { position: relative; isolation: isolate; }
 .card::before, .empty-state::before, .suggest::before {
   content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 3px; background: var(--paper);
@@ -349,188 +317,151 @@ a { color: var(--ink-fg); }
   background: var(--tape); box-shadow: 0 1px 1px rgba(60, 40, 10, .08);
   clip-path: polygon(0 0, 100% 0, 97% 25%, 100% 50%, 97% 75%, 100% 100%, 0 100%, 3% 75%, 0 50%, 3% 25%);
 }
-.card { padding: 22px 18px 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.card h3 { margin: 0; font-size: 17.5px; line-height: 1.28; }
-.card .sched { margin: 0; font-weight: 700; font-size: 14.5px; }
-.card .cdesc { margin: 0; color: var(--muted); font-size: 14.5px; }
-.card.clickable { cursor: pointer; }
-.card.clickable:hover::before { background: var(--hover); }
-.card .cactions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
-.secthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
-.secthead .btn { box-shadow: var(--lift); }
-.plansec { margin-top: 32px; }
-.dots6 { display: inline-flex; gap: 5px; }
-.dots6 i { width: 12px; height: 12px; border-radius: 50%; background: var(--line); }
-.dots6 i.on { background: radial-gradient(circle at 34% 30%, var(--pin-hi) 0, var(--pin) 50%, var(--pin-lo) 100%); }
-.empty-state { margin-top: 34px; padding: 28px 24px 24px; }
+.card { padding: 22px 18px 18px; display: flex; flex-direction: column; gap: 8px; min-width: 0; cursor: pointer; }
+.card:hover::before { background: var(--hover); box-shadow: var(--lift-hover), inset 0 0 0 1px var(--paper-edge); }
+.card h3 { margin: 2px 0 0; font-size: 17px; line-height: 1.28; }
+.card h3 .tsep { color: var(--muted); font-weight: 400; }
+.card h3 .tplace { color: var(--fg-place); font-weight: 500; }
+.card .sched { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.card .cactions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
+.empty-state { margin-top: 26px; padding: 26px 24px 24px; }
 .empty-state h2 { margin: 0 0 6px; font-family: var(--f-display); font-weight: 900; font-size: 30px; line-height: 1; text-transform: uppercase; letter-spacing: .015em; }
 .empty-state p { margin: 0 0 16px; color: var(--muted); max-width: 60ch; }
-.suggest { margin-top: 40px; padding: 24px 22px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
+.suggest { margin-top: 38px; padding: 22px 22px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; }
 .suggest::before { background: var(--note); }
 .suggest > div { min-width: 0; flex: 1 1 320px; }
-.suggest h2 { font-family: var(--f-hand); font-weight: 700; font-size: 23px; line-height: 1.2; margin: 0 0 4px; }
+.suggest h2 { font-family: var(--f-hand); font-weight: 700; font-size: 23px; line-height: 1.2; margin: 0 0 2px; }
 .suggest p { margin: 0; color: var(--fg); font-size: 14.5px; max-width: 60ch; }
 
 /* Detail sheet: a flyer taped to the board */
-.modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--scrim); padding: 24px; }
-.sheet { position: relative; background: var(--paper); color: var(--fg); width: min(600px, 100%); max-height: 100%; overflow: auto; overflow-wrap: break-word; border-radius: 4px; box-shadow: var(--shadow); padding: 36px 26px 28px; }
-.sheet::before { top: 0; width: 132px; height: 24px; margin-left: -66px; }
+.modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--scrim); padding: 20px; }
+.sheet {
+  position: relative; background-color: var(--paper); color: var(--fg); width: min(600px, 100%); max-height: 100%; overflow: auto; overflow-wrap: break-word; border-radius: 4px; box-shadow: var(--shadow); padding: 32px 26px 24px;
+  background-image:
+    linear-gradient(var(--paper) 30%, rgba(255, 253, 247, 0)),
+    linear-gradient(rgba(255, 253, 247, 0), var(--paper) 70%),
+    radial-gradient(farthest-side at 50% 0, rgba(70, 45, 20, .14), rgba(70, 45, 20, 0)),
+    radial-gradient(farthest-side at 50% 100%, rgba(70, 45, 20, .18), rgba(70, 45, 20, 0));
+  background-position: top, bottom, top, bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 36px, 100% 36px, 100% 12px, 100% 14px;
+  background-attachment: local, local, scroll, scroll;
+}
+.sheet::before { top: 0; width: 132px; height: 22px; margin-left: -66px; }
 .sheet:focus { outline: none; }
-/* The sticker row stops short of the close button. */
 .sheet > .tags { margin-right: 48px; }
 .close { position: absolute; top: 12px; right: 12px; z-index: 1; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--btn-line); background: var(--paper); color: var(--fg); cursor: pointer; display: grid; place-items: center; font-size: 16px; }
-.close:hover { border-color: var(--fg); }
-.sheet h2 { font-family: var(--f-display); font-weight: 800; font-size: 37px; letter-spacing: .005em; line-height: 1; margin: 14px 44px 8px 0; text-wrap: balance; }
+.close:hover { border-color: var(--fg); background: var(--hover); }
+.sheet h2 { font-family: var(--f-display); font-weight: 800; font-size: 36px; letter-spacing: .005em; line-height: 1; margin: 12px 44px 4px 0; text-wrap: balance; }
 .sheet h2:focus { outline: none; }
-.sheet .lede { color: var(--muted); margin: 0 0 16px; }
-.when { margin: 0; font-weight: 700; }
-/* Listings you register for: the organizer's sign-up page is the main next step, above "I'm going". */
-.joinrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
-.joinrow .btn { min-height: 46px; padding-inline: 20px; font-size: 15px; box-shadow: var(--lift); }
-.goingrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 18px 0 4px; }
-.joinrow + .goingrow { margin-top: 12px; }
-.bigbtn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; border: 2px solid var(--fg); background: var(--paper); color: var(--fg); font-size: 15.5px; font-weight: 800; cursor: pointer; }
-.bigbtn:hover { background: var(--hover); }
-.bigbtn[aria-pressed="true"] { background: var(--pin); border-color: var(--pin); color: var(--on-pin); }
-.visits { color: var(--muted); font-size: 14px; }
-.desc { margin: 16px 0 0; }
-.goodtoknow { margin: 12px 0 0; font-size: 14.5px; }
-.firsttime { margin: 16px 0 0; padding: 12px 14px; border-radius: 2px; background: var(--note); font-size: 14.5px; box-shadow: 0 1px 2px rgba(60, 40, 10, .14); }
+.sheet-venue { margin: 0 44px 10px 0; color: var(--fg-place); font-size: 16px; font-weight: 700; line-height: 1.3; }
+.sheet .lede { color: var(--muted); margin: 4px 0 14px; }
+.when { margin: 8px 0 0; font-weight: 700; }
+.timenote { margin: 4px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.holnote { margin: 10px 0 0; font-size: 14px; padding: 8px 11px; border-radius: 3px; background: var(--note); color: var(--fg); }
+.joinrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.joinrow .btn { min-height: 44px; padding-inline: 18px; font-size: 15px; box-shadow: var(--lift); }
+.desc { margin: 14px 0 0; }
+.firsttime { margin: 14px 0 0; padding: 11px 14px; border-radius: 3px; background: var(--note); font-size: 14.5px; box-shadow: 0 1px 2px rgba(60, 40, 10, .14); }
 .firsttime b { color: var(--fg); }
-.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 16px; margin: 20px 0; padding-top: 16px; border-top: 2px dashed var(--line); }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 16px 0; padding-top: 14px; border-top: 2px dashed var(--line); }
 .facts dt { font-family: var(--f-display); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
 .facts dd { margin: 0; min-width: 0; overflow-wrap: break-word; }
 .addr { color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.addcal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.addcal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 .addcal .lbl { font-size: 13.5px; font-weight: 700; color: var(--muted); margin-right: 2px; }
-.addcal .calnote { flex-basis: 100%; font-size: 13px; color: var(--muted); line-height: 1.4; }
-.addcal.top { margin-top: 14px; padding-top: 0; border-top: 0; }
 .addcal .lbl .ic { vertical-align: -2px; }
+.addcal .calnote { flex-basis: 100%; font-size: 13px; color: var(--muted); line-height: 1.4; }
 .calpick { display: grid; gap: 10px; margin-top: 16px; }
 .calpick .btn { justify-content: center; }
-.gobtn.none { visibility: hidden; }
-.note { margin-top: 16px; padding: 11px 13px; border-radius: 3px; background: var(--surface-2); font-size: 14px; }
-.upcoming { margin-top: 18px; }
-.upcoming h3, .wh { margin: 0 0 8px; font-family: var(--f-display); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.note { margin-top: 14px; padding: 10px 13px; border-radius: 3px; background: var(--surface-2); font-size: 14px; }
+.upcoming { margin-top: 16px; }
+.upcoming h3 { margin: 0 0 8px; font-family: var(--f-display); font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .datechips { display: flex; flex-wrap: wrap; gap: 6px; }
 .datechip { border: 1.5px solid var(--btn-line); background: var(--paper); color: var(--fg); cursor: pointer; padding: 5px 10px; border-radius: 6px; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .datechip:hover { border-color: var(--fg); }
 .datechip[aria-current="true"] { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
-.datechip.marked::after { content: " \2713"; }
-.checked { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
+.checked { margin: 16px 0 0; color: var(--muted); font-size: 13px; }
 .feedpick { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
 .feedpick button { text-align: left; padding: 10px 12px; border-radius: 8px; border: 1.5px solid var(--btn-line); background: var(--paper); cursor: pointer; font-weight: 700; font-size: 14px; }
-.feedpick button[aria-checked="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); }
+.feedpick button:hover { background: var(--hover); }
+.feedpick button[aria-checked="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); background: var(--hover); }
 .subbtns { display: flex; flex-wrap: wrap; gap: 8px; }
-.wf { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
-.wf legend { font-weight: 700; margin-bottom: 8px; padding: 0; }
-.wf .chips { display: flex; flex-wrap: wrap; gap: 8px 7px; }
-.sugg { border-top: 2px dashed var(--line); padding: 14px 0 4px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
-.sugg h4 { margin: 0; font-size: 17px; line-height: 1.3; }
-.sugg p { margin: 0; color: var(--muted); font-size: 14px; }
 @media (max-width: 640px) {
   .modal { place-items: end stretch; padding: env(safe-area-inset-top, 0px) 0 0; }
-  .sheet { width: 100%; max-height: 92vh; max-height: 92dvh; border-radius: 10px 10px 0 0; padding: 34px max(18px, env(safe-area-inset-right, 0px)) calc(26px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px)); }
+  .sheet { width: 100%; max-height: 92vh; max-height: 92dvh; border-radius: 10px 10px 0 0; padding: 32px max(18px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px)); }
   .sheet h2 { font-size: 32px; }
 }
 
 .toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 60; background: var(--fg); color: var(--on-ink); padding: 10px 16px; border-radius: 8px; font-size: 14.5px; font-weight: 700; box-shadow: var(--shadow); max-width: calc(100% - 32px); overflow-wrap: anywhere; }
-.foot { margin-top: 52px; padding-block: 22px calc(30px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--board-line); color: var(--board-muted); font-size: 14px; }
-.foot p { margin: 0 0 6px; max-width: 78ch; }
-/* Bigger tap areas for the small text links; the button's negative margin keeps the line spacing as it was. */
-.foot a, .foot .footlink, .checked a { padding-block: 8px; }
+.foot { margin-top: 48px; padding-block: 20px calc(28px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--board-line); color: var(--board-muted); font-size: 14px; }
+.foot p { margin: 0 0 6px; max-width: 82ch; }
+.foot a, .foot .footlink, .checked a { padding-block: 8px; white-space: nowrap; }
 .foot button.footlink { margin-block: -8px; }
 .noscript { margin: 24px 0 0; padding: 14px 16px; border-radius: 3px; background: var(--note); font-weight: 700; box-shadow: var(--lift); }
 
-/* Day pages: the next 7 days as small tear-off pages with a count of what's on. Tap one to jump to that day.
-   The row scrolls sideways inside itself only when seven pages don't fit; its padding leaves room for the pin and focus ring. */
-.weektop { display: grid; padding-top: 6px; min-width: 0; }
-#view, #weektop, #ongoing-roles, #view .day { scroll-margin-top: calc(112px + env(safe-area-inset-top, 0px)); }
-@media (min-width: 700px) { #view, #weektop, #ongoing-roles, #view .day { scroll-margin-top: calc(70px + env(safe-area-inset-top, 0px)); } }
-.strip {
-  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(42px, 1fr); gap: 5px; min-width: 0;
-  overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
-  margin: 0 -16px; padding: 6px 16px 8px;
-}
-.strip::-webkit-scrollbar { display: none; }
-.sday {
-  position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center; padding: 0 0 5px;
-  border: 0; border-radius: 3px; background: var(--paper); color: var(--fg); cursor: pointer;
-  box-shadow: var(--lift), inset 0 0 0 1px var(--paper-edge);
-}
-.sday .sd-w {
-  align-self: stretch; padding: 3px 0 2px; border-radius: 3px 3px 0 0; background: var(--stub); border-bottom: 1.5px dashed var(--perf);
-  font-family: var(--f-display); font-size: 10.5px; font-weight: 800; line-height: 1.1; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap;
-}
-.sday .sd-b { display: flex; align-items: center; gap: 3px; margin-top: 4px; }
-.sday .sd-n { font-family: var(--f-display); font-size: 18px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
-.sday .sd-c {
-  min-width: 16px; height: 15px; padding: 0 4px; border-radius: 999px; background: var(--ink-tint); color: var(--ink-fg);
-  font-size: 10px; font-weight: 800; display: inline-grid; place-items: center; font-variant-numeric: tabular-nums;
-}
-.sday.empty .sd-c { background: transparent; color: var(--muted); }
-.sday.istoday .sd-w { background: var(--today); color: var(--today-fg); border-bottom-color: transparent; }
-.sday:hover { background: var(--hover); }
-.sday:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-.sday[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); box-shadow: 0 0 0 2.5px var(--sticker-edge), 0 4px 8px 1px rgba(30, 20, 10, .3); }
-.sday[aria-pressed="true"] .sd-w { background: rgba(0, 0, 0, .14); color: inherit; border-bottom-color: transparent; }
-.sday[aria-pressed="true"] .sd-c { background: var(--on-ink); color: var(--ink-fg); }
-.sday[aria-pressed="true"]::before {
-  content: ""; position: absolute; top: -7px; left: 50%; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%;
-  background: radial-gradient(circle at 34% 30%, var(--pin-hi) 0, var(--pin) 45%, var(--pin-lo) 100%);
-  box-shadow: 0 2px 2px rgba(90, 20, 10, .35);
-}
-.dayhead .fclear[data-wkday], .dayhead .fclear[data-clearq], .secthead .jumplink {
-  margin-left: auto; align-self: center; padding: 6px 13px; border: 0; border-radius: 999px; background: var(--paper); color: var(--ink-fg);
-  font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; box-shadow: var(--lift); text-decoration: none; white-space: nowrap;
-}
-.dayhead .fclear[data-wkday]:hover, .dayhead .fclear[data-clearq]:hover, .secthead .jumplink:hover { background: var(--hover); }
-@media (min-width: 900px) {
-  .weektop { padding-top: 14px; }
-  .strip { grid-auto-columns: minmax(44px, 116px); gap: 12px; justify-content: start; }
-  .sday { padding-bottom: 9px; }
-  .sday .sd-w { font-size: 13.5px; padding: 6px 0 4px; }
-  .sday .sd-n { font-size: 32px; margin-top: 7px; }
-}
-
 /* Touch screens: small controls get at least a 40px tap height. */
 @media (pointer: coarse) {
-  .fchip, .btn.sm, .datechip, .iconbtn, .textbtn, .thinhint { min-height: 40px; }
-  .iconbtn { min-width: 40px; }
+  .fchip, .btn.sm, .datechip { min-height: 40px; }
 }
 
-/* Static tilts: paper only, never the text. Off when reduced motion is requested. */
+/* Static paper tilts: paper only, never the text. Off when reduced motion is requested. */
 @media (prefers-reduced-motion: no-preference) {
-  .chip, .btn, .fchip, .gobtn, .bigbtn, .datechip, .cityswitch button, .sday { transition: background-color .12s ease, box-shadow .12s ease, border-color .12s ease; }
-  .sday[aria-pressed="true"] { transform: rotate(-2deg); }
-  .sday[aria-pressed="true"]:nth-child(even) { transform: rotate(2deg); }
+  .btn, .fchip, .gobtn, .datechip, .cityswitch button { transition: background-color .12s ease, box-shadow .12s ease, border-color .12s ease; }
   .row::before, .card::before { transition: background-color .12s ease, box-shadow .15s ease; }
   .items > .row:nth-child(4n+1)::before { transform: rotate(-.3deg); }
   .items > .row:nth-child(4n+2)::before { transform: rotate(.25deg); }
-  .items > .row:nth-child(4n+3)::before { transform: rotate(-.1deg); }
-  .items > .row:nth-child(4n)::before { transform: rotate(.3deg); }
-  .cards > :nth-child(3n+1)::before { transform: rotate(-.5deg); }
-  .cards > :nth-child(3n+2)::before { transform: rotate(.4deg); }
+  .items > .row:nth-child(4n+3)::before { transform: rotate(-.12deg); }
+  .items > .row:nth-child(4n)::before { transform: rotate(.28deg); }
+  .cards > :nth-child(3n+1)::before { transform: rotate(-.45deg); }
+  .cards > :nth-child(3n+2)::before { transform: rotate(.35deg); }
   .card::after, .empty-state::after, .suggest::after { transform: rotate(-2.5deg); }
   .cards > :nth-child(even)::after { transform: rotate(2deg); }
-  .suggest::before { transform: rotate(.5deg); }
+  .suggest::before { transform: rotate(.45deg); }
   .sheet::before { transform: rotate(-1.5deg); }
-  .fchip[aria-pressed="true"] { transform: rotate(-1.2deg); }
-  .fchip[aria-pressed="true"]:nth-child(even) { transform: rotate(1.2deg); }
+  .fchip[aria-pressed="true"] { transform: rotate(-1.1deg); }
+  .fchip[aria-pressed="true"]:nth-child(even) { transform: rotate(1.1deg); }
   .sheet .tags .tag:first-child { transform: rotate(-2deg); }
+  .stamp { transform: rotate(-1.2deg); }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  .site { background: none; box-shadow: none; padding-bottom: 6px; border-bottom: 2px solid #000; }
+  .tabsbar, .filters, .gobtn, .more-wrap, .jumplink, .stamp, .suggest, .skip, .modal, .toast { display: none !important; }
+  .row { grid-template-columns: 1fr; break-inside: avoid; }
+  .row::before { background: #fff !important; box-shadow: none !important; border: 1px solid #bbb; transform: none !important; }
+  .row::after, .card::after { display: none; }
+  .card { break-inside: avoid; }
+  .card::before { background: #fff !important; box-shadow: none !important; border: 1px solid #bbb; transform: none !important; }
 }
 </style>
 <!--BODY-->
-<header class="site">
+<a class="skip" href="#main" id="skiplink">Skip to listings</a>
+<header class="site" id="siteheader">
   <div class="wrap bar">
-    <a class="brand" href="#week" aria-label="Same Time Next Week home">
+    <a class="brand" href="#week" id="brandlink" aria-label="Same Time Next Week home">
+      <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+        <g transform="rotate(-4 18 19)">
+          <rect x="4" y="9" width="28" height="22" rx="3" fill="#FFFDF7" stroke="#A6885E" stroke-width="1"/>
+          <path d="M24.5 9h4.5a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3h-4.5Z" fill="#F2E6D1"/>
+          <line x1="24.5" y1="12" x2="24.5" y2="28" stroke="#C5B191" stroke-width="1.4" stroke-dasharray="2 2"/>
+          <rect x="8.5" y="15.5" width="12.5" height="2.6" rx="1.3" fill="#1D3B8B"/>
+          <rect x="8.5" y="20.5" width="9" height="2.2" rx="1.1" fill="#C4B59C"/>
+          <rect x="8.5" y="24.8" width="6" height="1.8" rx=".9" fill="#D5C7B0"/>
+        </g>
+        <circle cx="18.2" cy="8.6" r="4.4" fill="#93231A" opacity=".28" transform="translate(0.7 1.3)"/>
+        <circle cx="18.2" cy="8.6" r="4.2" fill="#D23A2C"/>
+        <circle cx="16.9" cy="7.3" r="1.4" fill="#F6A396"/>
+      </svg>
       <span class="bt"><b><span>Same Time</span> <span>Next Week</span></b></span>
     </a>
-    <p class="motto">Community and events in Durham, Raleigh &amp; Chapel Hill</p>
+    <p class="motto">Community &amp; events in Durham, Raleigh &amp; Chapel Hill</p>
+    <button type="button" class="stamp" data-rules="1"><span class="stamp-dot" aria-hidden="true"></span>Checked weekly</button>
   </div>
 </header>
-<div class="tabsbar" role="region" aria-label="Sections and area">
+<div class="tabsbar" id="tabsbar" role="region" aria-label="Sections and area">
   <div class="wrap navrow">
     <nav class="tabs" aria-label="Sections">
       <a href="#week" data-view="week">This week</a>
@@ -544,11 +475,10 @@ a { color: var(--ink-fg); }
     </div>
   </div>
 </div>
-<main class="wrap" id="main">
-  <noscript><p class="noscript">This site needs JavaScript to show listings.</p></noscript>
+<main class="wrap" id="main" tabindex="-1">
+  <noscript><p class="noscript">This site needs JavaScript to browse listings. You can still subscribe directly to the calendar feeds: <a href="cal/durham.ics">Durham</a> · <a href="cal/raleigh.ics">Raleigh</a> · <a href="cal/chapelhill.ics">Chapel Hill &amp; Carrboro</a> · <a href="cal/all.ics">Whole Triangle</a>.</p></noscript>
   <section class="intro" id="intro"></section>
-  <div class="weektop" id="weektop" hidden></div>
-  <div class="filters" id="filters" role="group" aria-label="Filters"></div>
+  <div class="filters" id="filters" role="group" aria-label="Topic filters"></div>
   <div id="view"></div>
 </main>
 <footer class="wrap foot" id="foot"></footer>
@@ -570,34 +500,26 @@ a { color: var(--ink-fg); }
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var CITY = { durham: 'Durham', raleigh: 'Raleigh', chapelhill: 'Chapel Hill & Carrboro', all: 'the Triangle' };
-  var AREAS = ['durham', 'raleigh', 'chapelhill'];
-  // In the All view each listing names its area; Chapel Hill & Carrboro listings name their own town.
-  function cityTag(e) { return e.city === 'chapelhill' && e.area ? e.area : CITY[e.city]; }
-  // Topic order: a long label sits in the middle row so the stickers pack into three even rows on phones.
+  // Topic order keeps longer labels balanced so stickers pack into three neat rows on phones.
   var GROUPS = [
     ['music', 'Music'], ['dance', 'Dance'], ['art', 'Art & making'], ['classes', 'Classes'], ['fitness', 'Active'],
     ['comedy', 'Comedy & improv'], ['trivia', 'Trivia'], ['games', 'Games'], ['books', 'Books & talks'], ['volunteer', 'Volunteer']
   ];
   var GL = {};
   GROUPS.forEach(function (g) { GL[g[0]] = g[1]; });
-  var PGROUPS = [
-    ['volunteer', 'Volunteer programs', 'Apply or attend an orientation once, then pick shifts. Regular shifts put you with the same crew.'],
-    ['classes', 'Classes', 'Multi-week classes where the same small group meets every week.'],
-    ['groups', 'Clubs and groups', 'Groups you join once, then meet with every week or two.'],
-    ['sports', 'Leagues and sports', 'Sign up on your own and get placed on a team.']
+  var VTYPES = [
+    ['animals', 'Animals'], ['food', 'Food & meals'], ['outdoors', 'Outdoors'],
+    ['building', 'Building & fixing'], ['kids', 'Books & kids'], ['other', 'Community']
   ];
+  var VL = {}, VORDER = {};
+  VTYPES.forEach(function (v, idx) { VL[v[0]] = v[1]; VORDER[v[0]] = idx; });
   var HOL = D.holidays || {};
   var I = {
     star: '<svg class="ic star" viewBox="0 0 16 16" aria-hidden="true"><path d="m8 1.4 1.95 4.1 4.45.55-3.3 3.05.88 4.4L8 11.3l-3.98 2.2.88-4.4L1.6 6.05l4.45-.55z" fill="currentColor"/></svg>',
     heart: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14s-5.5-3.4-5.5-7.3A3 3 0 0 1 8 4.6a3 3 0 0 1 5.5 2.1C13.5 10.6 8 14 8 14z" fill="currentColor"/></svg>',
-    chevL: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    chevR: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    check: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    plus: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     close: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
     calplus: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3M8 8.6v3.8M6.1 10.5h3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
     cal: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
-    spark: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 9.4 6.6 14.5 8 9.4 9.4 8 14.5 6.6 9.4 1.5 8l5.1-1.4z" fill="currentColor"/></svg>',
     ext: '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 3.5h-3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-3M9.5 2.5h4v4M13.5 2.5 7.5 8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
 
@@ -613,8 +535,15 @@ a { color: var(--ink-fg); }
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  // Titles read "Name · Venue". A no-break space before the dot means a wrapped line never starts with it.
-  function titleHtml(s) { return esc(s).replace(/ · /g, ' · '); }
+  function splitTitle(s) {
+    var i = String(s || '').indexOf(' · ');
+    return i < 0 ? { name: String(s || ''), place: '' } : { name: s.slice(0, i), place: s.slice(i + 3) };
+  }
+  function titleHtml(s) {
+    var p = splitTitle(s);
+    if (!p.place) return esc(p.name);
+    return '<span class="tname">' + esc(p.name) + '</span><span class="tsep">\u00a0· </span><span class="tplace">' + esc(p.place) + '</span>';
+  }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : null; }
   function hm(t) { var p = t.split(':').map(Number); return { h: p[0], m: p[1] || 0 }; }
   function ap(t) { return hm(t).h < 12 ? 'am' : 'pm'; }
@@ -626,169 +555,131 @@ a { color: var(--ink-fg); }
     if (ap(e.start) === ap(e.end)) return clock(e.start) + '–' + clock(e.end) + ' ' + ap(e.end);
     return clock(e.start) + ' ' + ap(e.start) + ' – ' + clock(e.end) + ' ' + ap(e.end);
   }
-  function chipTime(e) { if (!e.start) return ''; var x = hm(e.start); return (x.h % 12 || 12) + (x.m ? ':' + pad(x.m) : '') + (x.h < 12 ? 'a' : 'p'); }
-  function dayName(k) { return DOW_LONG[parse(k).getDay()]; }
   function shortDate(k) { var x = parse(k); return DOW[x.getDay()] + ', ' + MON[x.getMonth()] + ' ' + x.getDate(); }
   function longDate(k) { var x = parse(k); return DOW_LONG[x.getDay()] + ', ' + MONTHS[x.getMonth()] + ' ' + x.getDate(); }
   function fullDate(k) { var x = parse(k); return MONTHS[x.getMonth()] + ' ' + x.getDate() + ', ' + x.getFullYear(); }
+  function cityTag(e) { return e.city === 'chapelhill' && e.area ? e.area : CITY[e.city]; }
   function group(e) { return e.philanthropy ? 'volunteer' : (GL[e.category] && e.category !== 'classes' ? e.category : 'books'); }
-  function inCats(e) { var c = state.f.cats; return !!(c[group(e)] || (c.classes && e.isClass)); }
+  function matchesCat(e, cats) { return !!(cats[group(e)] || (cats.classes && e.isClass)); }
   function byTime(a, b) {
     var x = a.start || '99', y = b.start || '99';
     if (x !== y) return x < y ? -1 : 1;
     return a.title < b.title ? -1 : 1;
   }
-  function monthOf(k) { var x = parse(k); return new Date(x.getFullYear(), x.getMonth(), 1); }
+  function nyNow() {
+    var d = new Date();
+    try {
+      var parts = {};
+      new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).formatToParts(d).forEach(function (x) { parts[x.type] = x.value; });
+      return { day: parts.year + '-' + parts.month + '-' + parts.day, hm: parts.hour + ':' + parts.minute };
+    } catch (err) {
+      return { day: ymd(d), hm: pad(d.getHours()) + ':' + pad(d.getMinutes()) };
+    }
+  }
+  function isEndedToday(e, k) {
+    if (k !== TODAY || !e.start) return false;
+    var en = endOf(e);
+    if (en <= e.start) return false; // runs past midnight into tomorrow
+    return en <= NOW_HM;
+  }
+
   var isApple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
   var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
   /* ---------- data ---------- */
-  var TODAY = ymd(new Date());
+  var NOW = nyNow();
+  var TODAY = NOW.day;
+  var NOW_HM = NOW.hm;
   var BYDATE = {};
   EVENTS.forEach(function (e) { (e.occ || []).forEach(function (k) { (BYDATE[k] = BYDATE[k] || []).push(e); }); });
   Object.keys(BYDATE).forEach(function (k) { BYDATE[k].sort(byTime); });
-  var DATES = Object.keys(BYDATE).sort();
-  var LAST = DATES.length && DATES[DATES.length - 1] > TODAY ? DATES[DATES.length - 1] : TODAY;
-  var MIN_MONTH = monthOf(TODAY), MAX_MONTH = monthOf(LAST);
 
   function sget(k, dflt) { try { var v = localStorage.getItem('tsc.' + k); return v == null ? dflt : JSON.parse(v); } catch (err) { return dflt; } }
   function sset(k, v) { try { localStorage.setItem('tsc.' + k, JSON.stringify(v)); } catch (err) { /* storage unavailable */ } }
-  var marks = sget('marks', {}) || {};
 
   var VIEWS = ['week', 'volunteer'];
-  function blankFilters() { return { cats: {}, free: false, show: false, weeknight: false, weekend: false }; }
-  var state = { city: sget('city', 'durham'), view: 'week', span: 7, wday: null, f: blankFilters(), calSel: TODAY, calMonth: null };
-  if (state.city === 'both') state.city = 'all'; // saved before Chapel Hill & Carrboro was added
+  var state = { city: sget('city', 'durham'), view: 'week', span: 7, showLater: false, cats: {} };
+  if (state.city === 'both') state.city = 'all';
   if (!CITY[state.city]) state.city = 'durham';
 
   function inCity(e) { return state.city === 'all' || e.city === state.city; }
-  function catCount() { return Object.keys(state.f.cats).length; }
-  function anyFilter() { var f = state.f; return catCount() || f.free || f.show || f.weeknight || f.weekend || !!state.q; }
-  function matchesQuery(e) {
-    if (!state.q) return true;
-    var hay = [e.title, e.short, e.venue, e.area, e.address, e.description, GL[group(e)], e.isClass ? 'class classes workshop' : ''].join(' ').toLowerCase();
-    return state.q.toLowerCase().split(/\s+/).every(function (w) { return wordMatch(hay, w); });
-  }
-  var SYN = {
-    pottery: ['potter', 'clay', 'ceramic', 'wheel'], ceramics: ['ceramic', 'clay', 'potter'], clay: ['clay', 'potter', 'ceramic'],
-    run: ['run'], running: ['run'], runs: ['run'], dance: ['danc', 'contra', 'swing', 'salsa'], dancing: ['danc', 'contra', 'swing', 'salsa'],
-    quiz: ['trivia'], volunteering: ['volunteer'], volunteer: ['volunteer'], hike: ['hike', 'walk', 'trail'], hiking: ['hike', 'walk', 'trail'],
-    knitting: ['knit', 'crochet', 'fiber'], painting: ['paint', 'watercolor', 'acrylic'], drawing: ['draw', 'figure', 'sketch'],
-    music: ['music', 'jam', 'open mic', 'band', 'choir'], jam: ['jam'], games: ['game', 'trivia', 'd&d', 'magic', 'chess'],
-    animals: ['animal', 'spca', 'dog walk'], animal: ['animal', 'spca', 'dog walk'], dogs: ['animal', 'spca', 'dog walk'],
-    dog: ['animal', 'spca', 'dog walk'], cats: ['animal', 'spca'], comedy: ['comedy', 'improv', 'taskmaster']
-  };
-  function wordMatch(hay, w) {
-    var alts = (SYN[w] || []).concat([w]);
-    return alts.some(function (a) { return hay.indexOf(a) > -1; }) || (w.length > 5 && hay.indexOf(w.slice(0, -1)) > -1);
-  }
-  function passes(e, k) { return inCity(e) && passesFilters(e, k); }
-  function passesFilters(e, k) {
-    var f = state.f;
-    if (catCount() && !inCats(e)) return false;
-    if (!matchesQuery(e)) return false;
-    if (f.free && !e.free) return false;
-    if (f.show && e.entry !== 'show') return false;
-    if (f.weeknight || f.weekend) {
-      var dow = parse(k).getDay();
-      var wn = dow >= 1 && dow <= 5 && !!e.start && e.start >= '17:00';
-      var we = dow === 0 || dow === 6;
-      if (!((f.weeknight && wn) || (f.weekend && we))) return false;
-    }
-    return true;
-  }
-  function on(k) { return (BYDATE[k] || []).filter(function (e) { return passes(e, k); }); }
+  function catCount() { return Object.keys(state.cats).length; }
+  function passes(e) { return inCity(e) && (!catCount() || matchesCat(e, state.cats)); }
+  function on(k) { return (BYDATE[k] || []).filter(passes); }
   function nextDate(e) {
     var occ = e.occ || [];
     for (var i = 0; i < occ.length; i++) if (occ[i] >= TODAY) return occ[i];
     return occ.length ? occ[occ.length - 1] : null;
   }
-
-  /* ---------- plan ---------- */
-  function mk(id, k) { return id + '@' + k; }
-  function isMarked(id, k) { return !!marks[mk(id, k)]; }
-  function toggleMark(id, k) {
-    var key = mk(id, k);
-    if (marks[key]) delete marks[key]; else marks[key] = 1;
-    sset('marks', marks);
-    updatePlanCount();
-  }
-  function planEntries() {
-    return Object.keys(marks).map(function (key) {
-      var i = key.lastIndexOf('@');
-      return { id: key.slice(0, i), d: key.slice(i + 1) };
-    }).filter(function (x) { return EV[x.id]; });
-  }
-  function visitCount(id) { return planEntries().filter(function (x) { return x.id === id && x.d < TODAY; }).length; }
-  function updatePlanCount() {
-    var n = planEntries().filter(function (x) { return x.d >= TODAY; }).length;
-    var pill = $('planCount');
-    if (!pill) return;
-    pill.textContent = n ? String(n) : '';
-    pill.hidden = !n;
-  }
-  function markLabel(k, marked, big) {
-    var past = k < TODAY;
-    if (big) return past ? (marked ? 'You went' : 'I went') : (marked ? "You're going" : "I'm going");
-    return past ? (marked ? 'Went' : 'I went') : (marked ? 'Going' : "I'm going");
-  }
-  function refreshMarks(id, k) {
-    var marked = isMarked(id, k);
-    document.querySelectorAll('[data-mark="' + id + '"][data-date="' + k + '"]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(marked));
-      if (b.classList.contains('bigbtn')) {
-        b.innerHTML = (marked ? I.check : I.plus) + '<span>' + markLabel(k, marked, true) + '</span>';
-      } else {
-        b.innerHTML = marked ? I.check : I.plus;
-        b.title = goTitle(k, marked);
-        b.setAttribute('aria-label', goTitle(k, marked) + ': ' + EV[id].title + ', ' + shortDate(k));
-      }
+  function laterEvents(afterDay, cityOverride) {
+    var out = [];
+    EVENTS.forEach(function (e) {
+      if (e.kind === 'program') return;
+      if (cityOverride ? (cityOverride !== 'all' && e.city !== cityOverride) : !inCity(e)) return;
+      if (catCount() && !matchesCat(e, state.cats)) return;
+      var occ = (e.occ || []).filter(function (k) { return k >= TODAY; });
+      if (!occ.length) return;
+      // Show events whose first upcoming date falls after the current day-column window.
+      if (occ[0] >= afterDay) out.push({ e: e, k: occ[0] });
     });
-    if (marked && !document.querySelector('.bigbtn[data-mark="' + id + '"]')) toast(k < TODAY ? 'Counted as a visit' : 'Saved to My plan');
-    document.querySelectorAll('.chip[data-open="' + id + '"][data-date="' + k + '"]').forEach(function (c) { c.classList.toggle('going', marked); });
-    document.querySelectorAll('.datechip[data-open="' + id + '"][data-date="' + k + '"]').forEach(function (c) { c.classList.toggle('marked', marked); });
-    var v = document.querySelector('.visits[data-for="' + id + '"]');
-    if (v) v.textContent = visitsText(id);
-    if (state.view === 'plan') renderView();
+    out.sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : byTime(a.e, b.e); });
+    return out;
   }
-  function visitsText(id) {
-    var n = visitCount(id);
-    return n ? 'You\u2019ve been ' + n + (n === 1 ? ' time' : ' times') + '.' : '';
+  function topicHasAny(catKey) {
+    var single = {};
+    single[catKey] = true;
+    for (var i = 0; i < EVENTS.length; i++) {
+      var e = EVENTS[i];
+      if (e.kind === 'program' || !inCity(e) || !matchesCat(e, single)) continue;
+      if (nextDate(e) && nextDate(e) >= TODAY) return true;
+    }
+    return false;
+  }
+  function triangleMatchCount() {
+    var n = 0;
+    EVENTS.forEach(function (e) {
+      if (e.kind === 'program') return;
+      if (catCount() && !matchesCat(e, state.cats)) return;
+      var nd = nextDate(e);
+      if (nd && nd >= TODAY) n++;
+    });
+    return n;
   }
 
   /* ---------- pieces ---------- */
-  function costShort(e) { return e.costShort || ''; }
-  // Just the price: "Free", "$10", "$7–10".
   function priceTag(e) {
-    var c = costShort(e);
+    var c = e.costShort || '';
     if (/^free\b/i.test(c)) return 'Free';
     var m = c.match(/\$\s?\d+(?:\.\d\d)?(?:\s?(?:\u2013|-|to)\s?\$?\d+)?/);
     return m ? m[0].replace(/\s?to\s?/, '\u2013').replace(/\s/g, '') : '';
   }
   function metaLine(e) {
-    // Titles already name the place ("What · Where"), so the line under them skips the venue unless the title doesn't have one.
     var bits = [], named = e.title.indexOf(' · ') >= 0;
-    if (state.city === 'all') bits.push(e.area && (named ? e.title : (e.venue || '')).indexOf(e.area) < 0 ? e.area : CITY[e.city]);
+    if (state.city === 'all') {
+      var place = e.area || CITY[e.city];
+      var hay = (named ? e.title : (e.venue || '')).toLowerCase();
+      if (place && hay.indexOf(place.toLowerCase()) < 0) bits.push(place);
+    }
     if (e.venue && !named) bits.push(e.venue);
     if (priceTag(e)) bits.push(priceTag(e));
     return bits.join(' · ');
   }
   function metaHtml(e) {
-    // No leading dot when a listing has no price to show.
     var m = esc(metaLine(e));
     if (e.entry !== 'signup') return m;
     return m + (m ? ' · ' : '') + '<span class="flag">Sign up first</span>';
   }
-  function tagHtml(e, inCards) {
+  function tagHtml(e) {
     var h = e.philanthropy
       ? '<span class="tag give">' + I.heart + 'Volunteer</span>'
       : '<span class="tag">' + esc(GL[group(e)]) + '</span>';
     if (e.entry === 'signup') h += '<span class="tag signup">Sign up first</span>';
-    if (e.entry === 'join' && !inCards) h += '<span class="tag signup">Join first</span>';
     if (e.pick) h += '<span class="tag pick">' + I.star + 'Top pick</span>';
     return h;
   }
-  function goTitle(k, marked) { return k < TODAY ? (marked ? 'You went (tap to undo)' : 'I went') : (marked ? 'Saved to My plan (tap to remove)' : 'Save to My plan'); }
   function goBtn(e, k) {
     if (k < TODAY) return '<span class="gobtn none" aria-hidden="true"></span>';
     return '<button type="button" class="gobtn" data-addcal="' + e.id + '" data-date="' + k + '" title="Add to your calendar" aria-label="' +
@@ -804,13 +695,15 @@ a { color: var(--ink-fg); }
   function openAddCal(id, k) {
     var e = EV[id];
     if (!e) return;
-    openModal('<h2 tabindex="-1">Add to your calendar</h2><p class="lede"><b>' + titleHtml(e.title) + '</b><br>' + esc(longDate(k) + (e.start ? ' \u00b7 ' + rangeText(e) : '')) + '</p>' +
+    openModal('<h2 tabindex="-1">Add to your calendar</h2><p class="lede"><b>' + esc(e.title) + '</b><br>' + esc(longDate(k) + (e.start ? ' \u00b7 ' + rangeText(e) : '')) + '</p>' +
       '<div class="calpick">' + calButtons(e, k, true) + '</div><p class="fine">' + esc(CALNOTE) + '</p>' +
       '<p class="fine"><button type="button" class="linkish" data-open="' + e.id + '" data-date="' + k + '">See the details</button></p>', 'Add to your calendar');
   }
   function rowHtml(e, k, withDate) {
-    return '<div class="row' + (e.philanthropy ? ' give' : '') + (withDate ? ' dated' : '') + '" data-open="' + e.id + '" data-date="' + k + '">' +
-      '<span class="time">' + (withDate ? '<span class="d">' + esc(shortDate(k)) + '</span>' : '') + esc(startText(e)) + '</span>' +
+    var ended = !withDate && isEndedToday(e, k);
+    return '<div class="row' + (e.philanthropy ? ' give' : '') + (ended ? ' ended' : '') + '" data-open="' + e.id + '" data-date="' + k + '">' +
+      '<span class="time">' + (withDate ? '<span class="d">' + esc(shortDate(k)) + '</span>' : '') + esc(startText(e)) +
+      (ended ? '<span class="ended-lbl">Earlier today</span>' : '') + '</span>' +
       '<button type="button" class="main" data-open="' + e.id + '" data-date="' + k + '">' +
       '<span class="title">' + (e.philanthropy ? '<span class="gheart" title="Volunteering">' + I.heart + '</span>' : '') + titleHtml(e.title) + '</span>' +
       '<span class="meta">' + metaHtml(e) + '</span></button>' +
@@ -826,263 +719,141 @@ a { color: var(--ink-fg); }
   }
 
   function renderIntro() {
-    var city = CITY[state.city], t;
-    if (state.view === 'volunteer') t = ['Volunteer', ''];
-    else if (state.view === 'plan') t = ['My plan', 'What you\u2019ve saved, kept on this device.'];
-    else t = ['Things to do in ' + city, 'Mostly weekly and monthly things to do with people, checked every week.'];
-    var cta = '';
-    var compact = state.view === 'week' || state.view === 'calendar';
-    $('intro').hidden = false;
-    $('intro').classList.toggle('compact', compact);
-    $('intro').innerHTML = '<div><h1>' + esc(t[0]) + '</h1>' + (compact || !t[1] ? '' : '<p>' + esc(t[1]) + '</p>') + '</div>' + cta;
+    var city = CITY[state.city], isVol = state.view === 'volunteer';
+    var title = isVol ? 'Volunteer' : 'Things to do in ' + city;
+    $('intro').classList.toggle('compact', !isVol);
+    $('intro').innerHTML = '<div><h1>' + esc(title) + '</h1></div>';
   }
 
   function renderFilters() {
-    var f = state.f, show = state.view === 'week' || state.view === 'calendar';
+    var show = state.view === 'week';
     var el = $('filters');
     el.hidden = !show;
     if (!show) { el.innerHTML = ''; return; }
     var h = '<button type="button" class="fchip" data-cat="" aria-pressed="' + !catCount() + '">Everything</button>';
     GROUPS.forEach(function (g) {
-      h += '<button type="button" class="fchip' + (g[0] === 'volunteer' ? ' give' : '') + '" data-cat="' + g[0] + '" aria-pressed="' + !!f.cats[g[0]] + '">' +
+      var active = !!state.cats[g[0]];
+      var empty = !active && !topicHasAny(g[0]);
+      h += '<button type="button" class="fchip' + (g[0] === 'volunteer' ? ' give' : '') + (empty ? ' empty' : '') +
+        '" data-cat="' + g[0] + '" aria-pressed="' + active + '">' +
         (g[0] === 'volunteer' ? I.heart : '') + esc(g[1]) + '</button>';
     });
     el.innerHTML = h;
   }
 
-  function renderSearch() {
-    var out = [];
-    EVENTS.forEach(function (e) {
-      if (e.kind === 'program' || !inCity(e)) return;
-      var occ = e.occ || [];
-      for (var i = 0; i < occ.length; i++) { if (occ[i] >= TODAY && passesFilters(e, occ[i])) { out.push({ e: e, k: occ[i] }); break; } }
+  function renderLaterSection(items, heading) {
+    if (!items.length) return '';
+    var h = '<section class="latersec" aria-label="' + esc(heading) + '"><div class="secthead"><h2>' + esc(heading) + '</h2>' +
+      '<p class="sub">' + items.length + (items.length === 1 ? ' listing' : ' listings') + ', showing each one\u2019s next date</p></div>';
+    var curMonth = '';
+    var todayYm = TODAY.slice(0, 7);
+    items.forEach(function (x) {
+      var ym = x.k.slice(0, 7);
+      if (ym !== curMonth) {
+        if (curMonth) h += '</div>';
+        var dt = parse(x.k);
+        var mlbl = ym === todayYm ? 'Later in ' + MONTHS[dt.getMonth()] : MONTHS[dt.getMonth()] + (dt.getFullYear() !== parse(TODAY).getFullYear() ? ' ' + dt.getFullYear() : '');
+        h += '<h3 class="monthlbl">' + esc(mlbl) + '</h3><div class="items">';
+        curMonth = ym;
+      }
+      h += rowHtml(x.e, x.k, true);
     });
-    out.sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : byTime(a.e, b.e); });
-    var roles = EVENTS.filter(function (e) { return e.kind === 'program' && inCity(e) && matchesQuery(e); }), total = out.length + roles.length;
-    var h = '<div class="dayhead searchhead"><h2>' + total + (total === 1 ? ' match' : ' matches') + '</h2>' +
-      (total ? '<span class="sub">for \u201c' + esc(state.q) + '\u201d, showing each one\u2019s next date</span>' : '') +
-      '<button type="button" class="fclear" data-clearq="1">Clear search</button></div>';
-    if (!total) {
-      // Nothing found: say so kindly and offer the next steps that might help.
-      var tries = ['another word'], acts = [];
-      if (catCount()) { tries.push('fewer filters'); acts.push('<button type="button" class="btn" data-clear="1">Clear filters</button>'); }
-      if (state.city !== 'all') { tries.push('the whole Triangle'); acts.unshift('<button type="button" class="btn" data-city="all">Show the whole Triangle</button>'); }
-      if (safeUrl(D.suggestUrl)) acts.push('<a class="btn" href="' + esc(D.suggestUrl) + '" target="_blank" rel="noopener noreferrer" data-track="suggest-listing">Suggest it</a>');
-      if (acts.length) acts[0] = acts[0].replace('class="btn"', 'class="btn primary"');
-      var tryText = tries.length > 2 ? tries.slice(0, -1).join(', ') + ' or ' + tries[tries.length - 1] : tries.join(' or ');
-      return h + '<div class="empty-state"><h2>Nothing for \u201c' + esc(state.q) + '\u201d yet</h2><p>Try ' + tryText + '.' +
-        (safeUrl(D.suggestUrl) ? ' Know a regular, newcomer-friendly thing that belongs here? Suggest it and we\u2019ll check it out.' : '') + '</p>' +
-        (acts.length ? '<div class="cta">' + acts.join('') + '</div>' : '') + '</div>';
-    }
-    if (out.length) h += '<div class="items">' + out.map(function (x) { return rowHtml(x.e, x.k, true); }).join('') + '</div>';
-    if (roles.length) h += '<h3 class="vhead">Ongoing volunteer roles</h3><div class="cards">' + roles.map(cardHtml).join('') + '</div>';
-    return h;
-  }
-  function thinHint(k, shown) {
-    if (state.city === 'all' || shown > 2) return '';
-    var n = 0, where = [];
-    AREAS.forEach(function (c) {
-      if (c === state.city) return;
-      var m = (BYDATE[k] || []).filter(function (e) { return e.city === c && passesFilters(e, k); }).length;
-      if (m) { n += m; where.push(CITY[c]); }
-    });
-    if (!n) return '';
-    return '<button type="button" class="thinhint" data-city="all">+ ' + n + ' more in ' + esc(where.join(' and ')) + (k === TODAY ? ' today' : ' that day') + ' \u00b7 show the whole Triangle</button>';
-  }
-  /* ---------- this week: day pages ---------- */
-  function stripHtml() {
-    var h = '<div class="strip" role="group" aria-label="Jump to a day">';
-    for (var i = 0; i < 7; i++) {
-      var k = addDays(TODAY, i), x = parse(k), n = on(k).length;
-      h += '<button type="button" class="sday' + (i === 0 ? ' istoday' : '') + (n ? '' : ' empty') + '" data-jumpday="' + k + '" aria-label="' +
-        esc('Jump to ' + (i === 0 ? 'today, ' : '') + longDate(k) + ': ' + (n ? n + (n > 1 ? ' things' : ' thing') : 'nothing listed')) + '">' +
-        '<span class="sd-w">' + (i === 0 ? 'Today' : DOW[x.getDay()]) + '</span><span class="sd-b"><span class="sd-n">' + x.getDate() + '</span><span class="sd-c">' + n + '</span></span></button>';
-    }
-    return h + '</div>';
-  }
-  function renderWeekTop() {
-    // Hidden while search results show: the pages count only this week, but results run for months.
-    var el = $('weektop');  // the row of day pages was dropped to keep the page simple
-    el.hidden = true;
-    el.innerHTML = '';
+    if (curMonth) h += '</div>';
+    return h + '</section>';
   }
 
   function renderWeek() {
-    if (state.q && !state.wday) return renderSearch();
-    var h = '', total = 0, days = [];
-    if (state.wday) days.push(state.wday);
-    else for (var d = 0; d < state.span; d++) days.push(addDays(TODAY, d));
-    days.forEach(function (k) {
-      var list = on(k), x = parse(k), i = Math.round((x - parse(TODAY)) / 864e5);
+    var h = '', total = 0, filtered = catCount() > 0;
+    for (var d = 0; d < state.span; d++) {
+      var k = addDays(TODAY, d), list = on(k), x = parse(k);
       total += list.length;
-      if (!list.length && anyFilter() && !state.wday) return; // with filters on, days with nothing are left out
-      var label = i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : DOW_LONG[x.getDay()];
-      h += '<section class="day" id="day-' + k + '" aria-label="' + esc(longDate(k)) + '"><div class="dayhead"><h2>' + label + '</h2><span class="sub">' +
-        (i <= 1 ? DOW[x.getDay()] + ', ' : '') + MON[x.getMonth()] + ' ' + x.getDate() + '</span>' +
-        (HOL[k] ? '<span class="hol">' + esc(HOL[k]) + '</span>' : '') +
-        (state.wday ? '<button type="button" class="fclear" data-wkday="">See the whole week</button>' : '') + '</div>';
+      if (!list.length && filtered) continue;
+      var label = d === 0 ? 'Today' : d === 1 ? 'Tomorrow' : DOW_LONG[x.getDay()];
+      h += '<section class="day' + (d === 0 ? ' istoday' : '') + '" id="day-' + k + '" aria-label="' + esc(longDate(k)) + '"><div class="dayhead"><h2>' + label + '</h2><span class="sub">' +
+        (d <= 1 ? DOW[x.getDay()] + ', ' : '') + MON[x.getMonth()] + ' ' + x.getDate() + '</span>' +
+        (HOL[k] ? '<span class="hol">' + esc(HOL[k]) + '</span>' : '') + '</div>';
       h += list.length ? '<div class="items">' + list.map(function (e) { return rowHtml(e, k); }).join('') + '</div>'
-        : '<p class="none">' + (anyFilter() ? 'Nothing matches your filters.' : 'Nothing listed.') + '</p>';
+        : '<p class="none">Nothing listed.</p>';
       h += '</section>';
-    });
-    if (!total && anyFilter() && !state.wday) h = '<div class="empty-state"><h2>Nothing matches</h2><p>Try fewer filters.</p><button type="button" class="btn" data-clear="1">Clear filters</button></div>' + h;
-    if (!state.wday && state.span === 7) h += '<div class="more-wrap"><button type="button" class="btn" data-span="14">Show next week</button></div>';
-    return h;
-  }
-
-  function renderCalendar() {
-    if (!state.calMonth) state.calMonth = monthOf(state.calSel);
-    var y = state.calMonth.getFullYear(), m = state.calMonth.getMonth();
-    var lead = new Date(y, m, 1).getDay(), dim = new Date(y, m + 1, 0).getDate();
-    var total = Math.ceil((lead + dim) / 7) * 7, rows = total / 7, cells = '';
-    for (var i = 0; i < total; i++) {
-      var x = new Date(y, m, 1 - lead + i), k = ymd(x), cls = ['cell'];
-      if (Math.floor(i / 7) === rows - 1) cls.push('lastrow');
-      if (x.getMonth() !== m) {
-        cls.push('out');
-        cells += '<div class="' + cls.join(' ') + '" aria-hidden="true"><div class="cellhead"><span class="num">' + x.getDate() + '</span></div></div>';
-        continue;
-      }
-      var list = on(k), hol = HOL[k];
-      if (k < TODAY) cls.push('past');
-      if (k === TODAY) cls.push('today');
-      if (k === state.calSel) cls.push('sel');
-      if (hol) cls.push('hasHol');
-      var label = longDate(k) + ': ' + (list.length ? list.length + (list.length > 1 ? ' things' : ' thing') : 'nothing listed') + (hol ? ', ' + hol : '');
-      var inner = '<div class="cellhead"><button type="button" class="num" data-day="' + k + '" aria-label="' + esc(label) + '"' +
-        (k === TODAY ? ' aria-current="date"' : '') + '>' + x.getDate() + '</button>' + (hol ? '<span class="hol">' + esc(hol) + '</span>' : '') + '</div>';
-      list.slice(0, 3).forEach(function (e) {
-        inner += '<button type="button" class="chip' + (e.philanthropy ? ' give' : '') + (isMarked(e.id, k) ? ' going' : '') + '" data-open="' + e.id + '" data-date="' + k +
-          '" title="' + esc(e.title + ' · ' + rangeText(e)) + '">' + (e.pick ? I.star : '') + '<span class="t">' + chipTime(e) + '</span><span class="n">' + esc(e.short || e.title) + '</span></button>';
-      });
-      if (list.length > 3) inner += '<button type="button" class="more" data-day="' + k + '">+' + (list.length - 3) + ' more</button>';
-      if (list.length) inner += '<span class="dots" aria-hidden="true">' + list.slice(0, 8).map(function (e) { return '<i class="dot' + (e.philanthropy ? ' give' : '') + '"></i>'; }).join('') + '</span>';
-      cells += '<div class="' + cls.join(' ') + '" data-day="' + k + '">' + inner + '</div>';
     }
-    var prevOk = state.calMonth > MIN_MONTH, nextOk = state.calMonth < MAX_MONTH;
-    return '<div class="monthnav"><button type="button" class="iconbtn" data-month="-1" aria-label="Previous month"' + (prevOk ? '' : ' disabled') + '>' + I.chevL + '</button>' +
-      '<h2>' + MONTHS[m] + ' ' + y + '</h2><button type="button" class="iconbtn" data-month="1" aria-label="Next month"' + (nextOk ? '' : ' disabled') + '>' + I.chevR + '</button>' +
-      '<button type="button" class="textbtn" data-today="1">Today</button></div>' +
-      '<div class="callayout"><section class="cal" aria-label="' + MONTHS[m] + ' ' + y + '"><div class="dow" aria-hidden="true"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>' +
-      '<div class="grid">' + cells + '</div>' +
-      '<div class="calkey" aria-hidden="true"><span><i></i>Event</span><span><i class="give"></i>Volunteer</span><span><i class="hol"></i>Holiday</span></div>' +
-      '</section><aside class="daypanel" id="daypanel" aria-live="polite">' + dayPanelHtml(state.calSel) + '</aside></div>' +
-      '<p class="horizon">Weekly and monthly events are listed about six weeks ahead. Later dates appear as organizers confirm them.</p>';
-  }
-  function dayPanelHtml(k) {
-    var list = on(k), x = parse(k);
-    var h = '<div class="dp-head"><p class="eyebrow">' + DOW_LONG[x.getDay()] + (k === TODAY ? ' · Today' : '') + '</p><h3>' + MONTHS[x.getMonth()] + ' ' + x.getDate() + '</h3>' +
-      (HOL[k] ? '<p class="holnote"><b>' + esc(HOL[k]) + '.</b> Groups sometimes change plans on holidays, so check first.</p>' : '') + '</div>';
-    h += list.length ? '<div class="items">' + list.map(function (e) { return rowHtml(e, k); }).join('') + '</div>'
-      : '<p class="none">' + (anyFilter() ? 'Nothing matches your filters on this day.' : 'Nothing listed on this day.') + '</p>';
+    var afterDay = addDays(TODAY, state.span);
+    var later = laterEvents(afterDay);
+    // When filtering by topic, automatically surface later matches (like Jan/Feb classes and monthly events).
+    if (filtered && later.length) {
+      h += renderLaterSection(later, total ? 'Coming up later' : 'Coming up');
+    } else if (!total && filtered) {
+      var tri = state.city !== 'all' ? triangleMatchCount() : 0;
+      h = '<div class="empty-state"><h2>Nothing listed here right now</h2><p>' +
+        (tri ? 'There ' + (tri === 1 ? 'is 1 match' : 'are ' + tri + ' matches') + ' elsewhere in the Triangle, or you can clear your filters.'
+          : 'Try picking another topic or clearing your filters.') + '</p><div class="cta">' +
+        (tri ? '<button type="button" class="btn primary" data-city="all">Show the whole Triangle (' + tri + ')</button>' : '') +
+        '<button type="button" class="btn' + (tri ? '' : ' primary') + '" data-clear="1">Clear filters</button></div></div>';
+    } else if (!filtered) {
+      if (state.span === 7) {
+        h += '<div class="more-wrap"><button type="button" class="btn" data-span="14">Show next week</button></div>';
+      } else if (!state.showLater && later.length) {
+        h += '<div class="more-wrap"><button type="button" class="btn" data-later="1">Show later dates (' + later.length + ' more)</button></div>';
+      } else if (state.showLater && later.length) {
+        h += renderLaterSection(later, 'Coming up later');
+      }
+    }
     return h;
   }
 
   function cardHtml(e) {
     var url = safeUrl(e.url);
-    return '<article class="card">' + (state.city === 'all' ? '<div class="tags"><span class="tag city">' + esc(cityTag(e)) + '</span></div>' : '') +
+    var vlabel = VL[e.vtype || 'other'] || 'Community';
+    return '<article class="card" data-open="' + e.id + '"><div class="tags"><span class="tag vcat">' + esc(vlabel) + '</span>' +
+      (state.city === 'all' ? '<span class="tag city">' + esc(cityTag(e)) + '</span>' : '') + '</div>' +
       '<h3>' + titleHtml(e.title) + '</h3><p class="sched">' + esc(e.rtext || '') + '</p>' +
       '<div class="cactions"><button type="button" class="btn sm primary" data-open="' + e.id + '">How to join</button>' +
-      (url ? '<a class="btn sm" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Website</a>' : '') + '</div></article>';
-  }
-  function renderJoin() {
-    var list = EVENTS.filter(function (e) { return e.kind === 'program' && inCity(e); });
-    var h = '';
-    PGROUPS.forEach(function (g) {
-      var items = list.filter(function (e) { return e.pgroup === g[0]; });
-      if (!items.length) return;
-      h += '<section class="jgroup"><h2>' + esc(g[1]) + '</h2><p class="jsub">' + esc(g[2]) + '</p><div class="cards">' + items.map(cardHtml).join('') + '</div></section>';
-    });
-    return h || '<p class="none">Nothing listed here yet.</p>';
+      (url ? '<a class="btn sm" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="organizer-website" data-track-title="' + esc(e.short || e.title) + '">Website</a>' : '') +
+      '</div></article>';
   }
 
-  function renderPlan() {
-    var all = planEntries();
-    if (!all.length) {
-      return '<div class="empty-state"><h2>Nothing saved yet</h2><p>Tap the + on any listing, or \u201cI\u2019m going\u201d inside it, and it shows up here, ready to add to your calendar.</p>' +
-        '<div class="cta"><button type="button" class="btn primary" data-wiz="1">' + I.spark + 'Help me choose</button><a class="btn" href="#week">Browse this week</a></div></div>';
-    }
-    function sortFn(a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : byTime(EV[a.id], EV[b.id]); }
-    var up = all.filter(function (x) { return x.d >= TODAY; }).sort(sortFn);
-    var recent = all.filter(function (x) { return x.d < TODAY && x.d >= addDays(TODAY, -30); }).sort(sortFn).reverse();
-    var h = '<section class="plansec"><div class="secthead"><h2>Coming up</h2>' +
-      (up.length ? '<button type="button" class="btn sm" data-ics-plan="1">' + I.cal + 'Add all to my calendar</button>' : '') + '</div>';
-    if (!up.length) h += '<p class="none">Nothing coming up. Pick something from This week.</p>';
-    var lastDay = null;
-    up.forEach(function (x) {
-      if (x.d !== lastDay) {
-        if (lastDay) h += '</div>';
-        h += '<div class="dayhead" style="margin-top:18px"><h2>' + (x.d === TODAY ? 'Today' : esc(dayName(x.d))) + '</h2><span class="sub">' + esc(fullDate(x.d)) + '</span></div><div class="items">';
-        lastDay = x.d;
-      }
-      h += rowHtml(EV[x.id], x.d);
-    });
-    if (lastDay) h += '</div>';
-    h += '</section>';
-    if (recent.length) {
-      h += '<section class="plansec"><div class="secthead"><h2>Recently</h2></div><p class="jsub">Saved dates that have passed count as visits. Didn\u2019t make it? Tap the \u2713 on it to take it off.</p><div class="items">' +
-        recent.map(function (x) { return rowHtml(EV[x.id], x.d); }).join('') + '</div></section>';
-    }
-    var series = {};
-    all.forEach(function (x) {
-      var s = series[x.id] || (series[x.id] = { e: EV[x.id], went: 0, last: null, next: null });
-      if (x.d < TODAY) { s.went++; if (!s.last || x.d > s.last) s.last = x.d; }
-      else if (!s.next || x.d < s.next) s.next = x.d;
-    });
-    var ss = Object.keys(series).map(function (k) { return series[k]; }).sort(function (a, b) { return b.went - a.went || String(a.next || 'z').localeCompare(String(b.next || 'z')); });
-    h += '<section class="plansec"><div class="secthead"><h2>Becoming a regular</h2></div><p class="jsub">Show up to the same thing about six times and people start to know your name.</p><div class="cards">' +
-      ss.map(function (s) {
-        var n = Math.min(s.went, 6), dots = '';
-        for (var i = 0; i < 6; i++) dots += '<i class="' + (i < n ? 'on' : '') + '"></i>';
-        var status = s.went >= 6 ? 'You\u2019re a regular here' : s.went + ' of 6 visits';
-        return '<article class="card clickable" data-open="' + s.e.id + '"' + (s.next ? ' data-date="' + s.next + '"' : '') + '><h3><button type="button" class="linkish" data-open="' + s.e.id + '"' + (s.next ? ' data-date="' + s.next + '"' : '') + '>' + titleHtml(s.e.title) + '</button></h3>' +
-          '<div class="dots6" role="img" aria-label="' + esc(status) + '">' + dots + '</div><p class="sched">' + esc(status) + '</p>' +
-          '<p class="cdesc">' + (s.last ? 'Last went ' + esc(shortDate(s.last)) : 'Not yet') + (s.next ? ' · Next: ' + esc(shortDate(s.next)) : '') + '</p></article>';
-      }).join('') + '</div></section>';
-    return h;
-  }
-
-  var VTYPES = [['animals', 'Animals'], ['food', 'Food and meals'], ['outdoors', 'Outdoors'], ['building', 'Building and fixing'], ['kids', 'Books and kids'], ['other', 'Other ways to help']];
   function renderVolunteer() {
-    var end = addDays(TODAY, 28), shifts = [];
+    var shifts = [];
     EVENTS.forEach(function (e) {
       if (e.kind === 'program' || !e.philanthropy || !inCity(e)) return;
-      // A recurring shift is listed once, at its next date; its sheet lists the other dates.
-      var next = (e.occ || []).filter(function (k) { return k >= TODAY && k <= end; }).sort()[0];
+      // Show each recurring shift once at its next upcoming date; its sheet lists all other dates.
+      var next = (e.occ || []).filter(function (k) { return k >= TODAY; }).sort()[0];
       if (next) shifts.push({ e: e, k: next });
     });
     shifts.sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : byTime(a.e, b.e); });
     var roles = EVENTS.filter(function (e) { return e.kind === 'program' && e.pgroup === 'volunteer' && inCity(e); });
-    var h = '<section class="plansec"><div class="secthead"><h2>Upcoming shifts</h2>' +
-      (roles.length ? '<button type="button" class="jumplink" data-jump="ongoing-roles">Jump to ongoing roles ↓</button>' : '') + '</div>' +
-      '';
-    h += shifts.length ? '<div class="items">' + shifts.slice(0, 40).map(function (x) { return rowHtml(x.e, x.k, true); }).join('') + '</div>'
-      : '<p class="none">No dated shifts in the next four weeks' + (state.city === 'all' ? '' : ' here. Try the whole Triangle') + '.</p>';
-    h += '</section>';
-    h += '<section class="plansec" id="ongoing-roles"><div class="secthead"><h2>Ongoing roles</h2></div>';
-    VTYPES.forEach(function (t) {
-      var items = roles.filter(function (e) { return (e.vtype || 'other') === t[0]; });
-      if (items.length) h += '<h3 class="vhead">' + esc(t[1]) + '</h3><div class="cards">' + items.map(cardHtml).join('') + '</div>';
+    roles.sort(function (a, b) {
+      var va = VORDER[a.vtype || 'other'], vb = VORDER[b.vtype || 'other'];
+      if (va !== vb) return (va == null ? 99 : va) - (vb == null ? 99 : vb);
+      return a.title < b.title ? -1 : 1;
     });
+    var h = '<section class="plansec"><div class="secthead"><h2>Upcoming shifts</h2>' +
+      (roles.length ? '<button type="button" class="jumplink" data-jump="ongoing-roles">Jump to ongoing roles \u2193</button>' : '') + '</div>';
+    if (shifts.length) {
+      h += '<div class="items">' + shifts.slice(0, 40).map(function (x) { return rowHtml(x.e, x.k, true); }).join('') + '</div>';
+    } else {
+      h += '<p class="none">No dated shifts listed' + (state.city === 'all' ? ' right now.' : ' here right now. ') +
+        (state.city === 'all' ? '' : '<button type="button" class="linkish footlink" data-city="all">Show the whole Triangle</button>.') + '</p>';
+    }
     h += '</section>';
+    if (roles.length) {
+      h += '<section class="plansec" id="ongoing-roles"><div class="secthead"><h2>Ongoing roles</h2>' +
+        '<p class="sub">Apply or attend orientation once, then pick shifts</p></div>' +
+        '<div class="cards">' + roles.map(cardHtml).join('') + '</div></section>';
+    }
     if (safeUrl(D.volunteerUrl)) {
-      h += '<div class="suggest"><div><h2>Run a volunteer program?</h2></div>' +
+      h += '<div class="suggest"><div><h2>Run a volunteer program?</h2><p>Send us a group shift or ongoing role that welcomes newcomers.</p></div>' +
         '<a class="btn primary" href="' + esc(D.volunteerUrl) + '" target="_blank" rel="noopener noreferrer" data-track="post-volunteer-opportunity">Post a volunteer opportunity</a></div>';
     }
     return h;
   }
+
   function renderView() {
-    renderWeekTop();
-    var v = $('view');
-    v.classList.toggle('oneday', state.view === 'week' && !!state.wday);
-    if (state.view === 'calendar') v.innerHTML = renderCalendar();
-    else if (state.view === 'plan') v.innerHTML = renderPlan();
-    else if (state.view === 'volunteer') v.innerHTML = renderVolunteer();
-    else v.innerHTML = renderWeek();
+    $('view').innerHTML = state.view === 'volunteer' ? renderVolunteer() : renderWeek();
   }
   function renderFoot() {
     $('foot').innerHTML = '<p>Updated ' + esc(fullDate(D.generated)) + '. Every listing is checked each week. ' +
       '<button type="button" class="linkish footlink" data-rules="1">How we pick listings</button>' +
+      ' \u00b7 <button type="button" class="linkish footlink" data-sub="1">Calendar feeds</button>' +
       (safeUrl(D.suggestUrl) ? ' \u00b7 <a href="' + esc(D.suggestUrl) + '" target="_blank" rel="noopener noreferrer" data-track="suggest-listing">Suggest something</a>' : '') +
       (D.counter ? ' \u00b7 Visits are counted anonymously.' : '') + '</p>';
   }
@@ -1096,22 +867,64 @@ a { color: var(--ink-fg); }
       '<li><b>Suggestions are welcome, but nothing goes up until it\u2019s verified.</b></li>' +
       '</ul><p class="fine">Spot something wrong? Open the listing and tap \u201cSomething wrong with this listing?\u201d</p>', 'How we pick listings');
   }
-  function render() { renderTabs(); renderIntro(); renderFilters(); renderView(); renderFoot(); updatePlanCount(); }
+  function updateDocTitle(detail) {
+    if (detail) { document.title = detail + ' · Same Time Next Week'; return; }
+    var city = state.city === 'all' ? 'the Triangle' : CITY[state.city];
+    document.title = (state.view === 'volunteer' ? 'Volunteer in ' + city : city) + ' · Same Time Next Week';
+  }
+  function render() { renderTabs(); renderIntro(); renderFilters(); renderView(); renderFoot(); if (!modalOpen) updateDocTitle(); }
 
   /* ---------- calendar files ---------- */
   var VTZ = ['BEGIN:VTIMEZONE', 'TZID:America/New_York', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:-0500', 'TZOFFSETTO:-0400', 'TZNAME:EDT',
     'DTSTART:19700308T020000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU', 'END:DAYLIGHT', 'BEGIN:STANDARD', 'TZOFFSETFROM:-0400',
     'TZOFFSETTO:-0500', 'TZNAME:EST', 'DTSTART:19701101T020000', 'RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU', 'END:STANDARD', 'END:VTIMEZONE'];
   function icsEsc(s) { return String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
-  function fold(line) { var out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = ' ' + line.slice(73); } out.push(line); return out.join('\r\n'); }
-  function endOf(e) { if (e.end) return e.end; var x = hm(e.start); return pad(Math.min(x.h + 2, 23)) + ':' + pad(x.m); }
+  function fold(line) {
+    if (typeof TextEncoder === 'undefined') {
+      var out = [];
+      while (line.length > 73) { out.push(line.slice(0, 73)); line = ' ' + line.slice(73); }
+      out.push(line);
+      return out.join('\r\n');
+    }
+    var enc = new TextEncoder(), out = [], cur = '', bytes = 0;
+    for (var i = 0; i < line.length; i++) {
+      var cp = line.codePointAt(i);
+      var ch = cp > 0xffff ? (i++, String.fromCodePoint(cp)) : line[i];
+      var bl = enc.encode(ch).length;
+      if (bytes + bl > 75 && cur) { out.push(cur); cur = ' ' + ch; bytes = 1 + bl; }
+      else { cur += ch; bytes += bl; }
+    }
+    if (cur) out.push(cur);
+    return out.join('\r\n');
+  }
+  function endOf(e) {
+    if (e.end) return e.end;
+    var x = hm(e.start);
+    return pad((x.h + 2) % 24) + ':' + pad(x.m);
+  }
+  function nyToUtcIso(k, t) {
+    try {
+      var p = k.split('-').map(Number), q = t.split(':').map(Number);
+      var guess = Date.UTC(p[0], p[1] - 1, p[2], q[0] + 5, q[1]);
+      var parts = {};
+      new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).formatToParts(new Date(guess)).forEach(function (x) { parts[x.type] = +x.value; });
+      var shown = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute);
+      var want = Date.UTC(p[0], p[1] - 1, p[2], q[0], q[1]);
+      return new Date(guess + (want - shown)).toISOString().slice(0, 19) + 'Z';
+    } catch (err) {
+      return k + 'T' + t + ':00';
+    }
+  }
   function descText(e) {
     return [e.description, e.timeNote, e.howToJoin ? 'How to join: ' + e.howToJoin : '', e.verifyNote ? 'Before you go: ' + e.verifyNote : '', safeUrl(e.url) || '']
       .filter(Boolean).join('\n\n');
   }
   function vevent(e, k) {
     var ds = compact(k), now = new Date();
-    var stamp = now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + 'T' + pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + '00Z';
+    var stamp = now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + 'T' + pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + pad(now.getUTCSeconds()) + 'Z';
     var L = ['BEGIN:VEVENT', 'UID:' + e.id + '-' + ds + '@same-time-next-week', 'DTSTAMP:' + stamp];
     if (e.start) {
       var en = endOf(e), endDay = en <= e.start ? compact(addDays(k, 1)) : ds;
@@ -1122,8 +935,6 @@ a { color: var(--ink-fg); }
     var loc = [e.venue, e.address].filter(Boolean).join(', ');
     L.push('SUMMARY:' + icsEsc(e.title), 'LOCATION:' + icsEsc(loc), 'DESCRIPTION:' + icsEsc(descText(e)));
     if (safeUrl(e.url)) L.push('URL:' + e.url);
-    // Map pin and leave-now alerts. Apple Calendar times the alerts from your travel time (30 minutes
-    // before you need to leave, then when it's time to leave); other calendars use 1 hour and 30 minutes before.
     var qv = function (s) { return '"' + String(s).replace(/"/g, "'") + '"'; };
     if (e.geo && e.address) {
       L.push('X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=' + qv(e.address) + ';X-APPLE-RADIUS=70;X-TITLE=' + qv(e.venue || e.address) + ':geo:' + e.geo[0] + ',' + e.geo[1]);
@@ -1169,7 +980,7 @@ a { color: var(--ink-fg); }
     var q = new URLSearchParams({ path: '/calendar/action/compose', rru: 'addevent', subject: e.title, body: descText(e), location: [e.venue, e.address].filter(Boolean).join(', ') });
     if (e.start) {
       var en = endOf(e), endDay = en <= e.start ? addDays(k, 1) : k;
-      q.set('startdt', k + 'T' + e.start + ':00'); q.set('enddt', endDay + 'T' + en + ':00');
+      q.set('startdt', nyToUtcIso(k, e.start)); q.set('enddt', nyToUtcIso(endDay, en));
     } else { q.set('startdt', k); q.set('enddt', addDays(k, 1)); q.set('allday', 'true'); }
     return 'https://outlook.live.com/calendar/0/deeplink/compose?' + q.toString();
   }
@@ -1180,12 +991,23 @@ a { color: var(--ink-fg); }
 
   /* ---------- sheet ---------- */
   var modal = $('modal'), sheet = $('sheet'), lastFocus = null, pushed = false, modalOpen = false;
+  var BG_ELS = ['siteheader', 'tabsbar', 'main', 'foot'];
+  function setBgInert(on) {
+    BG_ELS.forEach(function (id) {
+      var el = $(id);
+      if (!el) return;
+      if ('inert' in el) el.inert = on;
+      if (on) el.setAttribute('aria-hidden', 'true'); else el.removeAttribute('aria-hidden');
+    });
+  }
   function openModal(html, label) {
     if (!modalOpen) lastFocus = document.activeElement;
     sheet.innerHTML = '<button type="button" class="close" data-close="1" aria-label="Close">' + I.close + '</button>' + html;
     sheet.setAttribute('aria-label', label);
     modal.hidden = false;
     modalOpen = true;
+    setBgInert(true);
+    updateDocTitle(label);
     document.body.classList.add('noscroll');
     sheet.scrollTop = 0;
     var h = sheet.querySelector('h2');
@@ -1195,6 +1017,8 @@ a { color: var(--ink-fg); }
     if (!modalOpen) return;
     modal.hidden = true;
     modalOpen = false;
+    setBgInert(false);
+    updateDocTitle();
     document.body.classList.remove('noscroll');
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
   }
@@ -1208,30 +1032,39 @@ a { color: var(--ink-fg); }
     try { history.pushState({ sheet: 1 }, '', '#' + h); pushed = true; } catch (err) { pushed = false; }
   }
 
+  function showTimeNote(e, whenText) {
+    var tn = (e.timeNote || '').trim();
+    if (!tn) return '';
+    var low = tn.toLowerCase().replace(/[.]+$/, '');
+    if (low === (e.rtext || '').toLowerCase().replace(/[.]+$/, '')) return '';
+    if (low === whenText.toLowerCase().replace(/[.]+$/, '')) return '';
+    return tn;
+  }
   function detailHtml(e, k) {
-    var url = safeUrl(e.url), h = '<div class="tags">' + tagHtml(e) + (state.city === 'all' ? '<span class="tag city">' + esc(cityTag(e)) + '</span>' : '') + '</div>';
+    var url = safeUrl(e.url), tp = splitTitle(e.title);
+    var h = '<div class="tags">' + tagHtml(e) + (state.city === 'all' ? '<span class="tag city">' + esc(cityTag(e)) + '</span>' : '') + '</div>';
     var tt = ' data-track-title="' + esc(e.short || e.title) + '"';
     var whenText = k ? longDate(k) + ' · ' + rangeText(e) : (e.rtext || 'Join any time');
-    h += '<h2 tabindex="-1">' + titleHtml(e.title) + '</h2>';
+    h += '<h2 tabindex="-1">' + esc(tp.name) + '</h2>';
+    if (tp.place) h += '<p class="sheet-venue">' + esc(tp.place) + '</p>';
     h += '<p class="when">' + esc(whenText) + '</p>';
+    var tn = showTimeNote(e, whenText);
+    if (tn) h += '<p class="timenote">' + esc(tn) + '</p>';
     if (k && HOL[k]) h += '<p class="holnote"><b>' + esc(HOL[k]) + '.</b> Groups sometimes change plans on holidays, so check the website first.</p>';
-    // Sign-up listings and volunteer roles: the organizer's own page is the real next step, so it's the main button.
     if (url && (e.kind === 'program' || e.entry === 'signup')) {
       h += '<div class="joinrow"><a class="btn primary" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" data-track="sign-up"' + tt + '>' +
         (e.kind === 'program' ? 'How to join' : 'Sign up on their site') + I.ext + '</a></div>';
     }
     if (k && k >= TODAY) {
-      h += '<div class="addcal top"><span class="lbl">' + I.cal + ' Add to calendar</span>' + calButtons(e, k, false) + '<span class="calnote">' + esc(CALNOTE) + '</span></div>';
+      h += '<div class="addcal"><span class="lbl">' + I.cal + ' Add to calendar</span>' + calButtons(e, k, false) + '<span class="calnote">' + esc(CALNOTE) + '</span></div>';
     }
     if (e.description) h += '<p class="desc">' + esc(e.description) + '</p>';
     if (e.firstTime) h += '<div class="firsttime"><b>First time?</b> ' + esc(e.firstTime) + '</div>';
-    else if (e.timeNote) h += '<p class="goodtoknow"><b>Good to know:</b> ' + esc(e.timeNote) + '</p>';
     h += '<dl class="facts">';
     if (e.venue || e.address) h += '<dt>Where</dt><dd><b>' + esc(e.venue || '') + '</b>' + (e.address ? '<br><span class="addr">' + esc(e.address) + '</span>' : '') + '</dd>';
     var cost = e.cost;
     if (e.philanthropy && (!cost || /^\s*not listed\.?\s*$/i.test(cost))) cost = 'Free to volunteer';
     h += '<dt>Cost</dt><dd>' + esc(cost || 'Not listed') + '</dd>';
-    // One-off dates say "Date", not "Repeats" (a monthly event with one date in range still repeats).
     var rt = e.rtext || '', single = (e.occ || []).length === 1 && !e.multi && e.kind !== 'program' && !/\b(each|every)\b/i.test(rt);
     if (rt && rt !== whenText) {
       h += '<dt>' + (e.kind === 'program' || e.multi ? 'Schedule' : single ? 'Date' : 'Repeats') + '</dt><dd>' + esc(single ? rt.replace(/^one date:\s*/i, '') : rt) + '</dd>';
@@ -1246,7 +1079,7 @@ a { color: var(--ink-fg); }
       var next = (e.occ || []).filter(function (x) { return x >= TODAY; }).slice(0, 8);
       if (next.length > 1 || (next.length === 1 && next[0] !== k)) {
         h += '<div class="upcoming"><h3>Upcoming dates</h3><div class="datechips">' + next.map(function (x) {
-          return '<button type="button" class="datechip' + (isMarked(e.id, x) ? ' marked' : '') + '" data-open="' + e.id + '" data-date="' + x + '"' + (x === k ? ' aria-current="true"' : '') + '>' + esc(shortDate(x)) + '</button>';
+          return '<button type="button" class="datechip" data-open="' + e.id + '" data-date="' + x + '"' + (x === k ? ' aria-current="true"' : '') + '>' + esc(shortDate(x)) + '</button>';
         }).join('') + '</div></div>';
       }
     }
@@ -1258,23 +1091,31 @@ a { color: var(--ink-fg); }
     var e = EV[id];
     if (!e) return;
     if (!k && e.kind !== 'program') k = nextDate(e);
-    var already = modalOpen;
     openModal(detailHtml(e, k), e.title);
-    if (push && !already) pushHash('ev-' + id + (k ? '-' + compact(k) : ''));
-    else if (push && already) { try { history.replaceState(history.state, '', '#ev-' + id + (k ? '-' + compact(k) : '')); } catch (err) { /* ignore */ } }
+    if (push && !pushed) pushHash('ev-' + id + (k ? '-' + compact(k) : ''));
+    else if (push && pushed) { try { history.replaceState(history.state, '', '#ev-' + id + (k ? '-' + compact(k) : '')); } catch (err) { /* ignore */ } }
   }
 
   var subFeed = null;
-  var FEEDS = [['durham', 'Durham: everything'], ['raleigh', 'Raleigh: everything'], ['chapelhill', 'Chapel Hill & Carrboro: everything'], ['all', 'Whole Triangle: everything'],
-    ['durham-volunteer', 'Durham: volunteering only'], ['raleigh-volunteer', 'Raleigh: volunteering only'], ['chapelhill-volunteer', 'Chapel Hill & Carrboro: volunteering only']];
+  var FEEDS = [
+    ['durham', 'Durham: everything'],
+    ['raleigh', 'Raleigh: everything'],
+    ['chapelhill', 'Chapel Hill & Carrboro: everything'],
+    ['all', 'Whole Triangle: everything'],
+    ['durham-volunteer', 'Durham: volunteering only'],
+    ['raleigh-volunteer', 'Raleigh: volunteering only'],
+    ['chapelhill-volunteer', 'Chapel Hill & Carrboro: volunteering only'],
+    ['all-volunteer', 'Whole Triangle: volunteering only']
+  ];
   function feedUrl(name) {
     var base = D.siteUrl || (!D.preview && /^https?:$/.test(location.protocol) ? location.href.split('#')[0] : '');
     return base ? new URL('cal/' + name + '.ics', base).href : null;
   }
   function subscribeHtml() {
-    if (!subFeed) subFeed = state.city;
-    var label = FEEDS.filter(function (f) { return f[0] === subFeed; })[0][1];
-    var h = '<h2 tabindex="-1">Sync to your calendar</h2><p class="lede">This puts every listing into the calendar app on your phone or computer, and keeps it up to date. If an event changes or is cancelled, your calendar changes too. You can remove it any time.</p>' +
+    if (!subFeed) subFeed = state.view === 'volunteer' ? state.city + '-volunteer' : state.city;
+    var match = FEEDS.filter(function (f) { return f[0] === subFeed; })[0];
+    if (!match) { subFeed = 'all'; match = FEEDS[3]; }
+    var h = '<h2 tabindex="-1">Calendar feeds</h2><p class="lede">Subscribe once to put listings into your calendar app and keep them updated automatically. Remove the subscription any time.</p>' +
       '<div class="feedpick" role="radiogroup" aria-label="Which listings">' + FEEDS.map(function (f) {
         return '<button type="button" role="radio" aria-checked="' + (f[0] === subFeed) + '" data-feed="' + f[0] + '">' + esc(f[1]) + '</button>';
       }).join('') + '</div>';
@@ -1283,54 +1124,11 @@ a { color: var(--ink-fg); }
     var webcal = url.replace(/^https?:/, 'webcal:');
     return h + '<div class="subbtns"><a class="btn primary" href="' + esc(webcal) + '">Apple Calendar</a>' +
       '<a class="btn" href="' + esc('https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal)) + '" target="_blank" rel="noopener noreferrer">Google Calendar</a>' +
-      '<a class="btn" href="' + esc('https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent('Same Time Next Week: ' + label)) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' +
+      '<a class="btn" href="' + esc('https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent('Same Time Next Week: ' + match[1])) + '" target="_blank" rel="noopener noreferrer">Outlook</a>' +
       '<button type="button" class="btn" data-copy="' + esc(url) + '">Copy link</button></div>' +
-      '<p class="fine">On iPhone or Mac, tap Apple Calendar, then Subscribe. Google Calendar adds it to your Google account, so it shows up on Android too. Changes reach your calendar within about a day.</p>';
+      '<p class="fine">On iPhone or Mac, tap Apple Calendar, then Subscribe. Google Calendar syncs to Android too. Updates appear within about a day.</p>';
   }
-  function openSubscribe() { subFeed = null; openModal(subscribeHtml(), 'Sync to your calendar'); }
-
-  var wiz = { days: {}, cats: {} }, lastSugg = {};
-  function suggestions() {
-    var end = addDays(TODAY, 42), out = [], used = {}, scored = [];
-    var dayKeys = Object.keys(wiz.days), catKeys = Object.keys(wiz.cats);
-    EVENTS.forEach(function (e) {
-      if (e.kind === 'program' || !inCity(e)) return;
-      if (catKeys.length && !wiz.cats[group(e)]) return;
-      var occ = (e.occ || []).filter(function (k) { return k >= TODAY && k <= end && (!dayKeys.length || wiz.days[parse(k).getDay()]); });
-      if (occ.length < 2) return;
-      scored.push({ e: e, occ: occ, score: Math.min(occ.length, 6) + (e.pick ? 3 : 0) + (e.entry === 'show' ? 2 : 0) + (e.free ? 1 : 0) });
-    });
-    scored.sort(function (a, b) { return b.score - a.score || (a.e.title < b.e.title ? -1 : 1); });
-    scored.forEach(function (s) { if (out.length < 3 && !used[group(s.e)]) { out.push(s); used[group(s.e)] = 1; } });
-    scored.forEach(function (s) { if (out.length < 3 && out.indexOf(s) < 0) out.push(s); });
-    return out;
-  }
-  function wizOutHtml() {
-    var s = suggestions();
-    lastSugg = {};
-    if (!s.length) return '<p class="none">Nothing matches yet. Try more days or interests.</p>';
-    return '<h3 class="wh">Try these</h3>' + s.map(function (x) {
-      var next = x.occ.slice(0, 4);
-      lastSugg[x.e.id] = next;
-      var done = next.every(function (k) { return isMarked(x.e.id, k); });
-      return '<article class="sugg"><div class="tags">' + tagHtml(x.e) + '</div><h4>' + titleHtml(x.e.title) + '</h4><p>' + esc(x.e.rtext || '') + (x.e.start ? ' · ' + esc(rangeText(x.e)) : '') +
-        '</p><p>' + esc(metaLine(x.e)) + '</p><p>Next: ' + next.map(shortDate).join(', ') + '</p>' +
-        '<button type="button" class="btn sm' + (done ? '' : ' primary') + '" data-addseries="' + x.e.id + '"' + (done ? ' disabled' : '') + '>' +
-        (done ? I.check + 'Added to My plan' : I.plus + 'Add the next ' + next.length + ' dates to My plan') + '</button></article>';
-    }).join('');
-  }
-  function openWizard() {
-    wiz = { days: {}, cats: {} };
-    var h = '<h2 tabindex="-1">Help me choose</h2><p class="lede">Pick what works for you and get three regular things to try in ' + esc(CITY[state.city]) + '. Going back to the same thing is how strangers turn into friends.</p>' +
-      '<fieldset class="wf"><legend>Which days usually work?</legend><div class="chips">' + [1, 2, 3, 4, 5, 6, 0].map(function (i) {
-        return '<button type="button" class="fchip" data-wday="' + i + '" aria-pressed="false">' + DOW[i] + '</button>';
-      }).join('') + '</div></fieldset>' +
-      '<fieldset class="wf"><legend>What sounds good?</legend><div class="chips">' + GROUPS.map(function (g) {
-        return '<button type="button" class="fchip' + (g[0] === 'volunteer' ? ' give' : '') + '" data-wcat="' + g[0] + '" aria-pressed="false">' + esc(g[1]) + '</button>';
-      }).join('') + '</div></fieldset>' +
-      '<div id="wizOut" aria-live="polite">' + wizOutHtml() + '</div>';
-    openModal(h, 'Help me choose');
-  }
+  function openSubscribe() { subFeed = null; openModal(subscribeHtml(), 'Calendar feeds'); }
 
   /* ---------- small helpers ---------- */
   var toastTimer = null;
@@ -1363,21 +1161,6 @@ a { color: var(--ink-fg); }
     sset('city', c);
     render();
   }
-  function shiftMonth(n) {
-    var m = new Date(state.calMonth.getFullYear(), state.calMonth.getMonth() + n, 1);
-    if (m < MIN_MONTH || m > MAX_MONTH) return;
-    state.calMonth = m;
-    var t = parse(TODAY);
-    state.calSel = (t.getFullYear() === m.getFullYear() && t.getMonth() === m.getMonth()) ? TODAY : ymd(m);
-    renderView();
-  }
-  function revealDayPanel() {
-    if (!window.matchMedia('(max-width: 980px)').matches) return;
-    var p = $('daypanel');
-    if (!p) return;
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    p.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-  }
 
   /* ---------- visit counts (GoatCounter: anonymous, no cookies; off unless config.json has a code) ---------- */
   function track(name, title) {
@@ -1391,23 +1174,26 @@ a { color: var(--ink-fg); }
   document.addEventListener('click', function (ev) {
     var t = ev.target, b;
     if (t === modal) { closeModal(); return; }
+    if ((b = t.closest('#skiplink'))) {
+      ev.preventDefault();
+      var m = $('main');
+      if (m) { m.focus({ preventScroll: false }); m.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
+      return;
+    }
+    if ((b = t.closest('#brandlink'))) {
+      if (state.view === 'week') {
+        ev.preventDefault();
+        state.cats = {}; state.span = 7; state.showLater = false;
+        render();
+        window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      }
+      return;
+    }
     if ((b = t.closest('a[data-track]'))) { track(b.dataset.track, b.dataset.trackTitle); return; }
+    if ((b = t.closest('a[href]'))) { return; }
     if ((b = t.closest('[data-close]'))) { closeModal(); return; }
     if ((b = t.closest('[data-addcal]'))) { openAddCal(b.dataset.addcal, b.dataset.date); track('add-to-calendar/open', evName(b.dataset.addcal)); return; }
-    if ((b = t.closest('[data-mark]'))) {
-      toggleMark(b.dataset.mark, b.dataset.date); refreshMarks(b.dataset.mark, b.dataset.date);
-      if (isMarked(b.dataset.mark, b.dataset.date)) track('im-going', evName(b.dataset.mark));
-      return;
-    }
-    if ((b = t.closest('[data-addseries]'))) {
-      (lastSugg[b.dataset.addseries] || []).forEach(function (k) { if (!isMarked(b.dataset.addseries, k)) toggleMark(b.dataset.addseries, k); });
-      b.disabled = true; b.classList.remove('primary'); b.innerHTML = I.check + 'Added to My plan';
-      toast('Added to My plan');
-      track('im-going/all-dates', evName(b.dataset.addseries));
-      return;
-    }
     if ((b = t.closest('[data-jump]'))) {
-      // In-page jump (a #hash link would switch views through the router).
       var jt = $(b.dataset.jump);
       if (jt) {
         jt.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
@@ -1419,61 +1205,35 @@ a { color: var(--ink-fg); }
     if ((b = t.closest('[data-open]'))) { openEvent(b.dataset.open, b.dataset.date || null, true); return; }
     if ((b = t.closest('[data-city]'))) { setCity(b.dataset.city); return; }
     if ((b = t.closest('[data-rules]'))) { openRules(); return; }
-    if ((b = t.closest('[data-clearq]'))) { state.q = ''; renderView(); return; }
-    if ((b = t.closest('[data-more]'))) { state.more = !state.more; renderFilters(); return; }
-    if ((b = t.closest('[data-q]'))) { state.f[b.dataset.q] = !state.f[b.dataset.q]; renderFilters(); renderView(); return; }
     if ((b = t.closest('[data-cat]'))) {
       var c = b.dataset.cat, hadC = document.activeElement === b;
-      if (!c) state.f.cats = {};
-      else if (state.f.cats[c]) delete state.f.cats[c];
-      else state.f.cats[c] = true;
+      if (!c) state.cats = {};
+      else if (state.cats[c]) delete state.cats[c];
+      else state.cats[c] = true;
       renderFilters(); renderView();
       var nc = $('filters').querySelector('[data-cat="' + c + '"]');
-      if (hadC && nc) nc.focus({ preventScroll: true }); // keyboard focus stays on the sticker
+      if (hadC && nc) nc.focus({ preventScroll: true });
       return;
     }
-    if ((b = t.closest('[data-clear]'))) { state.f = blankFilters(); renderFilters(); renderView(); return; }
+    if ((b = t.closest('[data-clear]'))) { state.cats = {}; renderFilters(); renderView(); return; }
     if ((b = t.closest('[data-span]'))) { state.span = +b.dataset.span; renderView(); return; }
-    if ((b = t.closest('[data-month]'))) { shiftMonth(+b.dataset.month); return; }
-    if ((b = t.closest('[data-today]'))) { state.calSel = TODAY; state.calMonth = monthOf(TODAY); renderView(); return; }
-    if ((b = t.closest('[data-day]'))) { state.calSel = b.dataset.day; renderView(); revealDayPanel(); return; }
+    if ((b = t.closest('[data-later]'))) { state.showLater = true; renderView(); return; }
     if ((b = t.closest('[data-share]'))) { shareEvent(b.dataset.share, b.dataset.date || null); track('share', evName(b.dataset.share)); return; }
     if ((b = t.closest('[data-ics]'))) {
       var e = EV[b.dataset.ics]; downloadIcs(icsDoc([{ e: e, d: b.dataset.date }]), e.short || e.title);
       track('add-to-calendar/apple', evName(b.dataset.ics)); return;
     }
-    if ((b = t.closest('[data-ics-plan]'))) {
-      var items = planEntries().filter(function (x) { return x.d >= TODAY; }).map(function (x) { return { e: EV[x.id], d: x.d }; });
-      if (items.length) { downloadIcs(icsDoc(items), 'my-plan'); track('add-to-calendar/my-plan', 'My plan'); }
+    if ((b = t.closest('[data-sub]'))) { openSubscribe(); track('calendar-feeds/open', 'Calendar feeds'); return; }
+    if ((b = t.closest('[data-feed]'))) {
+      subFeed = b.dataset.feed;
+      sheet.innerHTML = '<button type="button" class="close" data-close="1" aria-label="Close">' + I.close + '</button>' + subscribeHtml();
+      var fb = sheet.querySelector('[data-feed="' + subFeed + '"]');
+      if (fb) fb.focus();
       return;
     }
-    if ((b = t.closest('[data-sub]'))) { openSubscribe(); return; }
-    if ((b = t.closest('[data-feed]'))) { subFeed = b.dataset.feed; sheet.innerHTML = '<button type="button" class="close" data-close="1" aria-label="Close">' + I.close + '</button>' + subscribeHtml(); var fb = sheet.querySelector('[data-feed="' + subFeed + '"]'); if (fb) fb.focus(); return; }
     if ((b = t.closest('[data-copy]'))) { copyText(b.dataset.copy, 'Calendar link copied'); return; }
-    if ((b = t.closest('[data-wiz]'))) { openWizard(); return; }
-    if ((b = t.closest('[data-wday]'))) {
-      var d = b.dataset.wday;
-      if (wiz.days[d]) delete wiz.days[d]; else wiz.days[d] = true;
-      b.setAttribute('aria-pressed', String(!!wiz.days[d])); $('wizOut').innerHTML = wizOutHtml(); return;
-    }
-    if ((b = t.closest('[data-wcat]'))) {
-      var w = b.dataset.wcat;
-      if (wiz.cats[w]) delete wiz.cats[w]; else wiz.cats[w] = true;
-      b.setAttribute('aria-pressed', String(!!wiz.cats[w])); $('wizOut').innerHTML = wizOutHtml(); return;
-    }
-    if ((b = t.closest('[data-jumpday]'))) {
-      // Tap a day page to jump down to that day in the week's list (no separate one-day view).
-      var target = document.getElementById('day-' + b.dataset.jumpday);
-      if (target) target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-      return;
-    }
-    if ((b = t.closest('[data-wkday]'))) { state.wday = null; renderView(); return; }
   });
-  document.addEventListener('input', function (ev) {
-    if (ev.target && ev.target.id === 'q') { state.q = ev.target.value.trim(); renderView(); }
-  });
-  document.addEventListener('change', function (ev) {
-  });
+
   document.addEventListener('keydown', function (ev) {
     if (!modalOpen) return;
     if (ev.key === 'Escape') { ev.preventDefault(); closeModal(); return; }
@@ -1489,16 +1249,21 @@ a { color: var(--ink-fg); }
   function route() {
     var h = (location.hash || '').replace(/^#/, '');
     var m = /^ev-(.+?)(?:-(\d{8}))?$/.exec(h);
-    if (m && EV[m[1]]) {
-      if (!document.getElementById('view').innerHTML) render();
-      var k = m[2] ? m[2].slice(0, 4) + '-' + m[2].slice(4, 6) + '-' + m[2].slice(6) : null;
-      openEvent(m[1], k, false);
+    if (m) {
+      if (!$('view').innerHTML) render();
+      if (EV[m[1]]) {
+        var k = m[2] ? m[2].slice(0, 4) + '-' + m[2].slice(4, 6) + '-' + m[2].slice(6) : null;
+        openEvent(m[1], k, false);
+        return;
+      }
+      toast('That listing isn\u2019t on the calendar right now.');
+      try { history.replaceState(null, '', '#' + state.view); } catch (err) { /* ignore */ }
       return;
     }
     pushed = false;
     hideModal();
     var view = VIEWS.indexOf(h) > -1 ? h : 'week';
-    if (view !== state.view || !document.getElementById('view').innerHTML) {
+    if (view !== state.view || !$('view').innerHTML) {
       state.view = view;
       render();
       if (h) window.scrollTo(0, 0);

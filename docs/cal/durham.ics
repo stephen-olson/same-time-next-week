@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Same Time Next Week: Durham
 X-WR-TIMEZONE:America/New_York
-X-WR-CALDESC:Social events in Durham\, Raleigh\, Chapel Hill and Carrboro\,
-  NC. Every listing is re-checked weekly.
+X-WR-CALDESC:Community events in Durham\, Raleigh\, Chapel Hill and Carrbor
+ o\, NC. Mostly weekly and monthly\, checked weekly.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d-contra-dance-20261127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261127T193000
 DTEND;TZID=America/New_York:20261127T230000
 SUMMARY:Contra dance · Reality Ministries
@@ -36,13 +36,12 @@ LOCATION:Reality Ministries\, 916 Lamond Ave\, Durham\, NC 27701
 DESCRIPTION:Live-band contra with a beginner lesson\; no partner or experie
  nce needed and you dance with everyone in the room\, which makes it one of
   the fastest ways to meet people. Same community month to month.\n\nBeginn
- er lesson at 7:30. Nov 27 is the Fourth Friday dance (Big Celtic Fun\, cal
- ler Katie Zanders). Dec 18 is the Triangle Movement Collective Open Contra
- \, with dancing 8–11pm ($10–25).\n\nHow to join: Just show up for the 
- 7:30 lesson\; pay at the door\n\nBefore you go: January and February dates
-  aren't posted yet. They'll show up here once Triangle Country Dancers pos
- ts them.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Time Ne
- xt Week.
+ er lesson at 7:30. Dec 18 is the Triangle Movement Collective Open Contra\
+ , with dancing 8–11pm ($10–25).\n\nHow to join: Just show up for the 7
+ :30 lesson\; pay at the door\n\nBefore you go: January and February dates 
+ aren't posted yet. They'll show up here once Triangle Country Dancers post
+ s them.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Time Nex
+ t Week.
 URL:https://www.tcdancers.org/new-events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
   27701";X-APPLE-RADIUS=70;X-TITLE="Reality Ministries":geo:36.002334,-78.9
@@ -50,7 +49,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-contra-dance-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T193000
 DTEND;TZID=America/New_York:20261218T230000
 SUMMARY:Contra dance · Reality Ministries
@@ -58,13 +57,12 @@ LOCATION:Reality Ministries\, 916 Lamond Ave\, Durham\, NC 27701
 DESCRIPTION:Live-band contra with a beginner lesson\; no partner or experie
  nce needed and you dance with everyone in the room\, which makes it one of
   the fastest ways to meet people. Same community month to month.\n\nBeginn
- er lesson at 7:30. Nov 27 is the Fourth Friday dance (Big Celtic Fun\, cal
- ler Katie Zanders). Dec 18 is the Triangle Movement Collective Open Contra
- \, with dancing 8–11pm ($10–25).\n\nHow to join: Just show up for the 
- 7:30 lesson\; pay at the door\n\nBefore you go: January and February dates
-  aren't posted yet. They'll show up here once Triangle Country Dancers pos
- ts them.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Time Ne
- xt Week.
+ er lesson at 7:30. Dec 18 is the Triangle Movement Collective Open Contra\
+ , with dancing 8–11pm ($10–25).\n\nHow to join: Just show up for the 7
+ :30 lesson\; pay at the door\n\nBefore you go: January and February dates 
+ aren't posted yet. They'll show up here once Triangle Country Dancers post
+ s them.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Time Nex
+ t Week.
 URL:https://www.tcdancers.org/new-events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
   27701";X-APPLE-RADIUS=70;X-TITLE="Reality Ministries":geo:36.002334,-78.9
@@ -72,7 +70,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-modern-dance-class-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T180000
 DTEND;TZID=America/New_York:20261202T193000
 SUMMARY:Modern dance\, back to basics · ADF Studios
@@ -80,11 +78,10 @@ LOCATION:American Dance Festival - Samuel H. Scripps Studios (2nd floor)\,
  721 Broad St\, Durham\, NC 27705
 DESCRIPTION:Open-level drop-in modern dance class (ages 16+) at ADF's studi
  os\; same weekly group of adult movers.\n\nOpen level. Fall term ends Dec 
- 13 (no classes Nov 23-29)\; Winter/Spring 2027 schedule not yet posted\n\n
- How to join: Drop in\; see ADF's adult class page\n\nBefore you go: Check 
- for the Winter/Spring 2027 term (typically starts early January).\n\nhttps
- ://americandancefestival.org/adult-classes/\n\nListed on Same Time Next We
- ek.
+ 13\; Winter/Spring 2027 schedule not yet posted.\n\nHow to join: Drop in\;
+  see ADF's adult class page\n\nBefore you go: Check for the Winter/Spring 
+ 2027 term (typically starts early January).\n\nhttps://americandancefestiv
+ al.org/adult-classes/\n\nListed on Same Time Next Week.
 URL:https://americandancefestival.org/adult-classes/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="721 Broad St, Durham, NC 2
  7705";X-APPLE-RADIUS=70;X-TITLE="American Dance Festival - Samuel H. Scrip
@@ -92,7 +89,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="721 Broad St, Durham, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:d-modern-dance-class-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T193000
 SUMMARY:Modern dance\, back to basics · ADF Studios
@@ -100,11 +97,10 @@ LOCATION:American Dance Festival - Samuel H. Scripps Studios (2nd floor)\,
  721 Broad St\, Durham\, NC 27705
 DESCRIPTION:Open-level drop-in modern dance class (ages 16+) at ADF's studi
  os\; same weekly group of adult movers.\n\nOpen level. Fall term ends Dec 
- 13 (no classes Nov 23-29)\; Winter/Spring 2027 schedule not yet posted\n\n
- How to join: Drop in\; see ADF's adult class page\n\nBefore you go: Check 
- for the Winter/Spring 2027 term (typically starts early January).\n\nhttps
- ://americandancefestival.org/adult-classes/\n\nListed on Same Time Next We
- ek.
+ 13\; Winter/Spring 2027 schedule not yet posted.\n\nHow to join: Drop in\;
+  see ADF's adult class page\n\nBefore you go: Check for the Winter/Spring 
+ 2027 term (typically starts early January).\n\nhttps://americandancefestiv
+ al.org/adult-classes/\n\nListed on Same Time Next Week.
 URL:https://americandancefestival.org/adult-classes/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="721 Broad St, Durham, NC 2
  7705";X-APPLE-RADIUS=70;X-TITLE="American Dance Festival - Samuel H. Scrip
@@ -112,7 +108,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="721 Broad St, Durham, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:d-third-friday-art-walk-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T180000
 DTEND;TZID=America/New_York:20261218T210000
 SUMMARY:Third Friday art walk · Downtown Durham
@@ -120,11 +116,10 @@ LOCATION:Durham Arts Council and about 20 downtown galleries and studios\,
  120 Morris St\, Durham\, NC 27701
 DESCRIPTION:Monthly gallery crawl with openings\, receptions and open studi
  os\; the same art crowd turns up each month and receptions are easy places
-  to chat.\n\nNov 20 includes the Weird Windows holiday event\; DAC gallery
-  openings Dec 18\, Jan 15 & Feb 19 (6-8pm)\n\nHow to join: Just show up\; 
- there's a venue map on the Third Friday website\n\nBefore you go: Individu
- al venue hours vary.\n\nhttps://downtowndurham.com/thirdfriday/\n\nListed 
- on Same Time Next Week.
+  to chat.\n\nDAC gallery openings Dec 18\, Jan 15 & Feb 19 (6–8pm).\n\nH
+ ow to join: Just show up\; there's a venue map on the Third Friday website
+ \n\nBefore you go: Individual venue hours vary.\n\nhttps://downtowndurham.
+ com/thirdfriday/\n\nListed on Same Time Next Week.
 URL:https://downtowndurham.com/thirdfriday/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC 
  27701";X-APPLE-RADIUS=70;X-TITLE="Durham Arts Council and about 20 downtow
@@ -132,7 +127,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-third-friday-art-walk-20270115@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T210000
 SUMMARY:Third Friday art walk · Downtown Durham
@@ -140,11 +135,10 @@ LOCATION:Durham Arts Council and about 20 downtown galleries and studios\,
  120 Morris St\, Durham\, NC 27701
 DESCRIPTION:Monthly gallery crawl with openings\, receptions and open studi
  os\; the same art crowd turns up each month and receptions are easy places
-  to chat.\n\nNov 20 includes the Weird Windows holiday event\; DAC gallery
-  openings Dec 18\, Jan 15 & Feb 19 (6-8pm)\n\nHow to join: Just show up\; 
- there's a venue map on the Third Friday website\n\nBefore you go: Individu
- al venue hours vary.\n\nhttps://downtowndurham.com/thirdfriday/\n\nListed 
- on Same Time Next Week.
+  to chat.\n\nDAC gallery openings Dec 18\, Jan 15 & Feb 19 (6–8pm).\n\nH
+ ow to join: Just show up\; there's a venue map on the Third Friday website
+ \n\nBefore you go: Individual venue hours vary.\n\nhttps://downtowndurham.
+ com/thirdfriday/\n\nListed on Same Time Next Week.
 URL:https://downtowndurham.com/thirdfriday/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC 
  27701";X-APPLE-RADIUS=70;X-TITLE="Durham Arts Council and about 20 downtow
@@ -152,7 +146,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-third-friday-art-walk-20270219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270219T180000
 DTEND;TZID=America/New_York:20270219T210000
 SUMMARY:Third Friday art walk · Downtown Durham
@@ -160,11 +154,10 @@ LOCATION:Durham Arts Council and about 20 downtown galleries and studios\,
  120 Morris St\, Durham\, NC 27701
 DESCRIPTION:Monthly gallery crawl with openings\, receptions and open studi
  os\; the same art crowd turns up each month and receptions are easy places
-  to chat.\n\nNov 20 includes the Weird Windows holiday event\; DAC gallery
-  openings Dec 18\, Jan 15 & Feb 19 (6-8pm)\n\nHow to join: Just show up\; 
- there's a venue map on the Third Friday website\n\nBefore you go: Individu
- al venue hours vary.\n\nhttps://downtowndurham.com/thirdfriday/\n\nListed 
- on Same Time Next Week.
+  to chat.\n\nDAC gallery openings Dec 18\, Jan 15 & Feb 19 (6–8pm).\n\nH
+ ow to join: Just show up\; there's a venue map on the Third Friday website
+ \n\nBefore you go: Individual venue hours vary.\n\nhttps://downtowndurham.
+ com/thirdfriday/\n\nListed on Same Time Next Week.
 URL:https://downtowndurham.com/thirdfriday/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC 
  27701";X-APPLE-RADIUS=70;X-TITLE="Durham Arts Council and about 20 downtow
@@ -172,7 +165,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-draw-y-all-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T210000
 SUMMARY:Figure drawing (Draw Y'all) · The Fruit
@@ -190,7 +183,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="305 S Dillard St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-draw-y-all-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
 SUMMARY:Figure drawing (Draw Y'all) · The Fruit
@@ -208,7 +201,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="305 S Dillard St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T131500
 DTEND;TZID=America/New_York:20270110T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -227,7 +220,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270117@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270117T131500
 DTEND;TZID=America/New_York:20270117T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -246,7 +239,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270124@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270124T131500
 DTEND;TZID=America/New_York:20270124T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -265,7 +258,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270131@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270131T131500
 DTEND;TZID=America/New_York:20270131T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -284,7 +277,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270207T131500
 DTEND;TZID=America/New_York:20270207T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -303,7 +296,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270214T131500
 DTEND;TZID=America/New_York:20270214T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -322,7 +315,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270228T131500
 DTEND;TZID=America/New_York:20270228T151500
 SUMMARY:Open figure drawing · Durham Arts Council
@@ -341,7 +334,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-pottery-class-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T210000
 SUMMARY:Wheel\, Wednesday · Durham Arts Council (10 weeks)
@@ -362,7 +355,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-intro-to-pottery-wheel-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Intro to wheel\, one day · Claymakers
@@ -380,7 +373,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="470 Salem St, Durham, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:d-intro-to-pottery-wheel-20261206@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Intro to wheel\, one day · Claymakers
@@ -398,7 +391,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="470 Salem St, Durham, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-night-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T170000
 DTEND;TZID=America/New_York:20261210T190000
 SUMMARY:Community craft night · The Scrap Exchange
@@ -415,7 +408,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-night-20270114@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T190000
 SUMMARY:Community craft night · The Scrap Exchange
@@ -431,26 +424,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
  -78.927537
 END:VEVENT
 BEGIN:VEVENT
-UID:d-craft-and-draft-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T183000
-DTEND;TZID=America/New_York:20261124T203000
-SUMMARY:Craft & Draft · Crank Arm Brewing
-LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
- urham\, NC 27701
-DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
- stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
-URL:https://www.discoverdurham.com/events/craft-draft/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
- C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
- lding)":geo:35.999817,-78.904662
-END:VEVENT
-BEGIN:VEVENT
 UID:d-craft-and-draft-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T183000
 DTEND;TZID=America/New_York:20261201T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -458,9 +433,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -468,7 +443,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T183000
 DTEND;TZID=America/New_York:20261208T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -476,9 +451,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -486,7 +461,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -494,9 +469,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -504,7 +479,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T183000
 DTEND;TZID=America/New_York:20261222T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -512,9 +487,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -522,7 +497,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T183000
 DTEND;TZID=America/New_York:20261229T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -530,9 +505,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -540,7 +515,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -548,9 +523,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -558,7 +533,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-craft-and-draft-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T183000
 DTEND;TZID=America/New_York:20270112T203000
 SUMMARY:Craft & Draft · Crank Arm Brewing
@@ -566,9 +541,9 @@ LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
  urham\, NC 27701
 DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
  stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday (
- next Nov 17). Check holiday weeks.\n\nhttps://www.discoverdurham.com/event
- s/craft-draft/\n\nListed on Same Time Next Week.
+ gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
+ Check holiday weeks.\n\nhttps://www.discoverdurham.com/events/craft-draft/
+ \n\nListed on Same Time Next Week.
 URL:https://www.discoverdurham.com/events/craft-draft/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
@@ -576,7 +551,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T180000
 DTEND;TZID=America/New_York:20261125T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -596,7 +571,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T180000
 DTEND;TZID=America/New_York:20261202T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -616,7 +591,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -636,7 +611,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -656,7 +631,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -676,7 +651,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -696,7 +671,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bull-city-run-club-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
@@ -715,8 +690,28 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
+UID:d-bull-city-run-club-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T200000
+SUMMARY:Bull City Run Club · Bull City Running Co.
+LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
+ urham\, NC 27701
+DESCRIPTION:Durham's big weekly social run (Season 16) from the downtown ru
+ nning store\; all paces and lots of regulars.\n\nCheck-in 5:30-6:30pm\; ra
+ in or shine\; cup-free (bring a bottle)\n\nHow to join: Just show up and c
+ heck in\n\nBefore you go: The club's attendance-tracking season runs March
+  to November. Ask at check-in whether the winter runs keep the same time.\
+ n\nhttps://bullcityrunning.com/events/runclub/\n\nListed on Same Time Next
+  Week.
+URL:https://bullcityrunning.com/events/runclub/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
+ ntown":geo:36.002168,-78.903493
+END:VEVENT
+BEGIN:VEVENT
 UID:d-saturday-group-run-20261128@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T080000
 DTEND;TZID=America/New_York:20261128T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -734,7 +729,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T080000
 DTEND;TZID=America/New_York:20261205T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -752,7 +747,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20261212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T080000
 DTEND;TZID=America/New_York:20261212T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -770,7 +765,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20261219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261219T080000
 DTEND;TZID=America/New_York:20261219T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -788,7 +783,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20261226@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -806,7 +801,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20270102@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270102T080000
 DTEND;TZID=America/New_York:20270102T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -824,7 +819,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-saturday-group-run-20270109@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270109T080000
 DTEND;TZID=America/New_York:20270109T100000
 SUMMARY:Saturday morning run club · Bull City Running Co.
@@ -842,7 +837,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
 DTEND;TZID=America/New_York:20261130T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -860,7 +855,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
 DTEND;TZID=America/New_York:20261207T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -878,7 +873,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T183000
 DTEND;TZID=America/New_York:20261214T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -896,7 +891,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -914,7 +909,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -932,7 +927,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -950,7 +945,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crunk-run-club-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
 SUMMARY:cRUNk Run Club · Crank Arm Brewing
@@ -968,7 +963,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-pride-climbing-night-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Pride climbing night · The Boulder Garden
@@ -988,7 +983,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="328 Roney St, Durham, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T200000
 DTEND;TZID=America/New_York:20261125T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1005,7 +1000,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T200000
 DTEND;TZID=America/New_York:20261202T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1022,7 +1017,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T200000
 DTEND;TZID=America/New_York:20261209T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1039,7 +1034,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T200000
 DTEND;TZID=America/New_York:20261216T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1056,7 +1051,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T200000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1073,7 +1068,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1090,7 +1085,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T200000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Trivia · Bull McCabe's
@@ -1106,8 +1101,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
  78.904534
 END:VEVENT
 BEGIN:VEVENT
+UID:d-trivia-bull-mccabe-s-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T200000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Trivia · Bull McCabe's
+LOCATION:Bull McCabe's Irish Pub\, 427 W Main St\, Durham\, NC 27701
+DESCRIPTION:Weekly downtown pub trivia run by Arturo Sanchez (Quiz From Hom
+ e)\; classic way to build a regular team.\n\nThree rounds\; also livestrea
+ med\n\nHow to join: Just show up\n\nBefore you go: Meets Wednesdays. Check
+  the start time on the Quiz From Home website before you go.\n\nhttps://qu
+ izfromhome.com/\n\nListed on Same Time Next Week.
+URL:https://quizfromhome.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC 
+ 27701";X-APPLE-RADIUS=70;X-TITLE="Bull McCabe's Irish Pub":geo:35.997132,-
+ 78.904534
+END:VEVENT
+BEGIN:VEVENT
 UID:d-board-game-night-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T190000
 DTEND;TZID=America/New_York:20261130T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1116,9 +1128,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1126,7 +1138,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T190000
 DTEND;TZID=America/New_York:20261203T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1135,9 +1147,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1145,7 +1157,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1154,9 +1166,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1164,7 +1176,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1173,9 +1185,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1183,7 +1195,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1192,9 +1204,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1202,7 +1214,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1211,9 +1223,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1221,7 +1233,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1230,9 +1242,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1240,7 +1252,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1249,9 +1261,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1259,7 +1271,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1268,9 +1280,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1278,7 +1290,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1287,9 +1299,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1297,7 +1309,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-game-night-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T230000
 SUMMARY:Board game night · Moon Dog Meadery
@@ -1306,9 +1318,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
 DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
   newcomers into games\, so it's built for meeting people.\n\nHosted by the
   Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Skips Thanksgiving (Nov 26). Ch
- eck the store's calendar around other holidays.\n\nhttps://www.meetup.com/
- durham-geeks\n\nListed on Same Time Next Week.
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
 URL:https://www.meetup.com/durham-geeks
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1316,7 +1328,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T180000
 DTEND;TZID=America/New_York:20261130T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1334,7 +1346,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T180000
 DTEND;TZID=America/New_York:20261207T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1352,7 +1364,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1370,7 +1382,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1388,7 +1400,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1406,7 +1418,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1424,7 +1436,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-board-games-atomic-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T223000
 SUMMARY:Board game night · Atomic Empire
@@ -1442,7 +1454,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
 END:VEVENT
 BEGIN:VEVENT
 UID:d-chess-club-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T133000
 DTEND;TZID=America/New_York:20261205T173000
 SUMMARY:Chess club · Durham Main Library
@@ -1461,7 +1473,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-chess-club-20261219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261219T133000
 DTEND;TZID=America/New_York:20261219T173000
 SUMMARY:Chess club · Durham Main Library
@@ -1480,7 +1492,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T090000
 DTEND;TZID=America/New_York:20261125T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1488,12 +1500,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1501,7 +1513,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261128@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T090000
 DTEND;TZID=America/New_York:20261128T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1509,12 +1521,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1522,7 +1534,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T090000
 DTEND;TZID=America/New_York:20261202T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1530,12 +1542,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1543,7 +1555,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T090000
 DTEND;TZID=America/New_York:20261203T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1551,12 +1563,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1564,7 +1576,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261204@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261204T090000
 DTEND;TZID=America/New_York:20261204T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1572,12 +1584,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1585,7 +1597,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1593,12 +1605,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1606,7 +1618,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1614,12 +1626,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1627,7 +1639,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1635,12 +1647,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1648,7 +1660,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1656,12 +1668,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1669,7 +1681,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1677,12 +1689,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1690,7 +1702,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1698,12 +1710,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1711,7 +1723,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1719,12 +1731,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1732,7 +1744,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1740,12 +1752,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1753,7 +1765,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1761,12 +1773,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1774,7 +1786,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1782,12 +1794,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1795,7 +1807,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261226@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1803,12 +1815,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1816,7 +1828,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1824,12 +1836,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1837,7 +1849,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270102@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1845,12 +1857,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1858,7 +1870,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1866,12 +1878,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1879,7 +1891,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1887,12 +1899,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1900,7 +1912,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1908,12 +1920,12 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1921,7 +1933,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20270109@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Food Bank sort · Durham branch
@@ -1929,12 +1941,33 @@ LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
 DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
   a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed No
- v 26–27\, Dec 24–25 and Jan 1.\n\nHow to join: Register online\, then 
- book a shift on the Durham branch's volunteer calendar (requests are appro
- ved first)\n\nBefore you go: About 4 miles north of downtown. The old Angi
- er Ave site is closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Sam
- e Time Next Week.
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
 URL:https://foodbankcenc.org/durham
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
@@ -1942,7 +1975,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20261128@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T130000
 DTEND;TZID=America/New_York:20261128T150000
 SUMMARY:Improv jam · Moon Dog Meadery
@@ -1950,9 +1983,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
 DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
  or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
-  posts dates on Meetup)\n\nBefore you go: 4th Saturdays fall on Nov 28 and
-  Dec 26 (holiday weekends)\; check before you go.\n\nhttps://www.meetup.co
- m/durham-community-improv-jam/\n\nListed on Same Time Next Week.
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-community-improv-jam/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1960,7 +1993,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20261212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T150000
 SUMMARY:Improv jam · Moon Dog Meadery
@@ -1968,9 +2001,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
 DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
  or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
-  posts dates on Meetup)\n\nBefore you go: 4th Saturdays fall on Nov 28 and
-  Dec 26 (holiday weekends)\; check before you go.\n\nhttps://www.meetup.co
- m/durham-community-improv-jam/\n\nListed on Same Time Next Week.
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-community-improv-jam/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1978,7 +2011,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20261226@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T150000
 SUMMARY:Improv jam · Moon Dog Meadery
@@ -1986,9 +2019,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
 DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
  or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
-  posts dates on Meetup)\n\nBefore you go: 4th Saturdays fall on Nov 28 and
-  Dec 26 (holiday weekends)\; check before you go.\n\nhttps://www.meetup.co
- m/durham-community-improv-jam/\n\nListed on Same Time Next Week.
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-community-improv-jam/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -1996,7 +2029,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20270109@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Improv jam · Moon Dog Meadery
@@ -2004,9 +2037,9 @@ LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
 DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
  or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
-  posts dates on Meetup)\n\nBefore you go: 4th Saturdays fall on Nov 28 and
-  Dec 26 (holiday weekends)\; check before you go.\n\nhttps://www.meetup.co
- m/durham-community-improv-jam/\n\nListed on Same Time Next Week.
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-community-improv-jam/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
@@ -2014,7 +2047,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2033,7 +2066,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270113@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2052,7 +2085,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270120@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2071,7 +2104,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2090,7 +2123,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270203T173000
 DTEND;TZID=America/New_York:20270203T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2109,7 +2142,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270210T173000
 DTEND;TZID=America/New_York:20270210T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2128,7 +2161,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270217T173000
 DTEND;TZID=America/New_York:20270217T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2147,7 +2180,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270224@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270224T173000
 DTEND;TZID=America/New_York:20270224T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2166,7 +2199,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270303@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270303T173000
 DTEND;TZID=America/New_York:20270303T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2185,7 +2218,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270310@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270310T173000
 DTEND;TZID=America/New_York:20270310T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2204,7 +2237,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270317@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270317T173000
 DTEND;TZID=America/New_York:20270317T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2223,7 +2256,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270324@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270324T173000
 DTEND;TZID=America/New_York:20270324T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2242,7 +2275,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270331@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270331T173000
 DTEND;TZID=America/New_York:20270331T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2261,7 +2294,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270407@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270407T173000
 DTEND;TZID=America/New_York:20270407T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2280,7 +2313,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270414@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270414T173000
 DTEND;TZID=America/New_York:20270414T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2299,7 +2332,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-writing-group-20270421@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270421T173000
 DTEND;TZID=America/New_York:20270421T193000
 SUMMARY:Shut Up and Write! · Durham Main Library
@@ -2318,7 +2351,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T173000
 DTEND;TZID=America/New_York:20261203T183000
 SUMMARY:Spanish conversation · Dulce Cafe
@@ -2326,9 +2359,9 @@ LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
 DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
  ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
   join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
- fore you go: Dates are posted only through Nov 26\; check that it continue
- s Dec-Feb. About 7 miles south of downtown.\n\nhttps://www.meetup.com/durh
- am-spanish-conversation-cafe/\n\nListed on Same Time Next Week.
+ fore you go: Check the library calendar for upcoming dates. About 7 miles 
+ south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
+ afe/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-spanish-conversation-cafe/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
  106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
@@ -2336,7 +2369,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T183000
 SUMMARY:Spanish conversation · Dulce Cafe
@@ -2344,9 +2377,9 @@ LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
 DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
  ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
   join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
- fore you go: Dates are posted only through Nov 26\; check that it continue
- s Dec-Feb. About 7 miles south of downtown.\n\nhttps://www.meetup.com/durh
- am-spanish-conversation-cafe/\n\nListed on Same Time Next Week.
+ fore you go: Check the library calendar for upcoming dates. About 7 miles 
+ south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
+ afe/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-spanish-conversation-cafe/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
  106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
@@ -2354,7 +2387,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T183000
 SUMMARY:Spanish conversation · Dulce Cafe
@@ -2362,9 +2395,9 @@ LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
 DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
  ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
   join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
- fore you go: Dates are posted only through Nov 26\; check that it continue
- s Dec-Feb. About 7 miles south of downtown.\n\nhttps://www.meetup.com/durh
- am-spanish-conversation-cafe/\n\nListed on Same Time Next Week.
+ fore you go: Check the library calendar for upcoming dates. About 7 miles 
+ south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
+ afe/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-spanish-conversation-cafe/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
  106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
@@ -2372,7 +2405,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
 SUMMARY:Spanish conversation · Dulce Cafe
@@ -2380,9 +2413,9 @@ LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
 DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
  ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
   join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
- fore you go: Dates are posted only through Nov 26\; check that it continue
- s Dec-Feb. About 7 miles south of downtown.\n\nhttps://www.meetup.com/durh
- am-spanish-conversation-cafe/\n\nListed on Same Time Next Week.
+ fore you go: Check the library calendar for upcoming dates. About 7 miles 
+ south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
+ afe/\n\nListed on Same Time Next Week.
 URL:https://www.meetup.com/durham-spanish-conversation-cafe/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
  106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
@@ -2390,7 +2423,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-crew-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T140000
 SUMMARY:Trail crew · Eno River (Mountains-to-Sea Trail)
@@ -2410,7 +2443,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 Omega Rd, Durham, NC";
 END:VEVENT
 BEGIN:VEVENT
 UID:d-litter-cleanup-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T110000
 SUMMARY:MLK Jr Parkway cleanup · Lowe's on Fayetteville St
@@ -2422,28 +2455,13 @@ DESCRIPTION:A two-hour litter cleanup along MLK Jr Parkway with Keep Durham
  nly through Dec 13. January and February aren't posted yet.\n\nhttps://kee
  pdurhambeautiful.squarespace.com/events\n\nListed on Same Time Next Week.
 URL:https://keepdurhambeautiful.squarespace.com/events
-END:VEVENT
-BEGIN:VEVENT
-UID:d-litter-cleanup-2-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T110000
-SUMMARY:MLK Jr Parkway cleanup · Lowe's parking lot
-LOCATION:Lowe's parking lot\, 4402 Fayetteville St\, Durham\, NC
-DESCRIPTION:A two-hour litter cleanup along MLK Jr Parkway with Keep Durham
-  Beautiful. A good way to meet civic-minded neighbors.\n\nStarts at the Lo
- we's parking lot\n\nHow to join: Sign up through the form on the Keep Durh
- am Beautiful event page\n\nBefore you go: Dates are posted only through De
- c 13. January and February aren't posted yet.\n\nhttps://keepdurhambeautif
- ul.squarespace.com/events\n\nListed on Same Time Next Week.
-URL:https://keepdurhambeautiful.squarespace.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
- am, NC";X-APPLE-RADIUS=70;X-TITLE="Lowe's parking lot":geo:35.941682,-78.9
- 06178
+ am, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Lowe's Home Improvement":geo:35.9
+ 41682,-78.906178
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sewing-circle-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T170000
 DTEND;TZID=America/New_York:20261202T190000
 SUMMARY:Sewing circle · The Scrap Exchange
@@ -2459,7 +2477,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sewing-circle-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T170000
 DTEND;TZID=America/New_York:20261216T190000
 SUMMARY:Sewing circle · The Scrap Exchange
@@ -2475,7 +2493,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sewing-circle-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T190000
 SUMMARY:Sewing circle · The Scrap Exchange
@@ -2491,7 +2509,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-quiet-volunteer-night-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261125T180000
 DTEND;TZID=America/New_York:20261125T200000
 SUMMARY:Low-distraction volunteer night · The Scrap Exchange
@@ -2508,7 +2526,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261129T080000
 DTEND;TZID=America/New_York:20261129T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2524,7 +2542,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261206@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T080000
 DTEND;TZID=America/New_York:20261206T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2540,7 +2558,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T080000
 DTEND;TZID=America/New_York:20261213T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2556,7 +2574,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261220@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261220T080000
 DTEND;TZID=America/New_York:20261220T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2572,7 +2590,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261227@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2588,7 +2606,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20270103@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2604,7 +2622,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T080000
 DTEND;TZID=America/New_York:20270110T100000
 SUMMARY:Trail run · Bull City Running Co.
@@ -2620,7 +2638,7 @@ URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261126@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261126T183000
 DTEND;TZID=America/New_York:20261126T223000
 SUMMARY:D&D Adventurers League · Atomic Empire
@@ -2631,10 +2649,9 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
  eats on the store's Warhorn page (look for DDEX games)\, then register and
   pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan-Feb 2027 dates aren't posted yet. Check whether the
-  Nov 26 (Thanksgiving) game runs\; Dec 24 and Dec 31 aren't listed.\n\nhtt
- ps://www.atomicempire.com/Store/Event/313\n\nListed on Same Time Next Week
- .
+ \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
+ 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
+ d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
@@ -2642,7 +2659,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T183000
 DTEND;TZID=America/New_York:20261203T223000
 SUMMARY:D&D Adventurers League · Atomic Empire
@@ -2653,10 +2670,9 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
  eats on the store's Warhorn page (look for DDEX games)\, then register and
   pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan-Feb 2027 dates aren't posted yet. Check whether the
-  Nov 26 (Thanksgiving) game runs\; Dec 24 and Dec 31 aren't listed.\n\nhtt
- ps://www.atomicempire.com/Store/Event/313\n\nListed on Same Time Next Week
- .
+ \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
+ 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
+ d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
@@ -2664,7 +2680,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T223000
 SUMMARY:D&D Adventurers League · Atomic Empire
@@ -2675,10 +2691,9 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
  eats on the store's Warhorn page (look for DDEX games)\, then register and
   pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan-Feb 2027 dates aren't posted yet. Check whether the
-  Nov 26 (Thanksgiving) game runs\; Dec 24 and Dec 31 aren't listed.\n\nhtt
- ps://www.atomicempire.com/Store/Event/313\n\nListed on Same Time Next Week
- .
+ \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
+ 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
+ d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
@@ -2686,7 +2701,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T223000
 SUMMARY:D&D Adventurers League · Atomic Empire
@@ -2697,10 +2712,9 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
  eats on the store's Warhorn page (look for DDEX games)\, then register and
   pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan-Feb 2027 dates aren't posted yet. Check whether the
-  Nov 26 (Thanksgiving) game runs\; Dec 24 and Dec 31 aren't listed.\n\nhtt
- ps://www.atomicempire.com/Store/Event/313\n\nListed on Same Time Next Week
- .
+ \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
+ 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
+ d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
@@ -2708,7 +2722,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-friday-night-magic-20261127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Friday Night Magic · Atomic Empire
@@ -2729,7 +2743,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-friday-night-magic-20261204@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Friday Night Magic · Atomic Empire
@@ -2750,7 +2764,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-friday-night-magic-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Friday Night Magic · Atomic Empire
@@ -2771,7 +2785,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-friday-night-magic-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Friday Night Magic · Atomic Empire
@@ -2792,7 +2806,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginning-intermediate-wheel-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T210000
 SUMMARY:Wheel\, Monday · Durham Arts Council (9 weeks)
@@ -2813,7 +2827,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginning-intermediate-wheel-2-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T210000
 SUMMARY:Wheel\, Tuesday · Durham Arts Council (10 weeks)
@@ -2834,7 +2848,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginning-intermediate-wheel-3-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T123000
 SUMMARY:Wheel\, Thursday AM · Durham Arts Council (10 weeks)
@@ -2854,7 +2868,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginning-intermediate-wheel-4-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Wheel\, Thursday PM · Durham Arts Council (10 weeks)
@@ -2875,7 +2889,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-hand-building-101-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T123000
 SUMMARY:Hand-building\, Tue AM · Durham Arts Council (10 weeks)
@@ -2895,7 +2909,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-hand-building-101-2-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T210000
 SUMMARY:Hand-building\, Wed PM · Durham Arts Council (10 weeks)
@@ -2915,7 +2929,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sculptural-hand-building-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T183000
 DTEND;TZID=America/New_York:20270105T210000
 SUMMARY:Sculptural clay · Durham Arts Council (10 weeks)
@@ -2936,7 +2950,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-wheel-throwing-crash-course-20270122@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T210000
 SUMMARY:Wheel throwing crash course · Durham Arts Council
@@ -2958,7 +2972,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-wheel-throwing-crash-course-20270212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270212T180000
 DTEND;TZID=America/New_York:20270212T210000
 SUMMARY:Wheel throwing crash course · Durham Arts Council
@@ -2980,7 +2994,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ceramic-planters-20270115@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270115T183000
 DTEND;TZID=America/New_York:20270115T203000
 SUMMARY:Ceramic planters · Durham Arts Council
@@ -3000,7 +3014,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ceramic-planters-20270129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T203000
 SUMMARY:Ceramic planters · Durham Arts Council
@@ -3020,7 +3034,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ceramic-face-mugs-20270205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270205T183000
 DTEND;TZID=America/New_York:20270205T203000
 SUMMARY:Ceramic face mugs · Durham Arts Council
@@ -3041,7 +3055,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-ceramic-face-mugs-20270219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270219T183000
 DTEND;TZID=America/New_York:20270219T203000
 SUMMARY:Ceramic face mugs · Durham Arts Council
@@ -3062,7 +3076,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-drawing-fundamentals-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T200000
 SUMMARY:Drawing fundamentals · Durham Arts Council (10 weeks)
@@ -3080,7 +3094,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-loose-watercolor-techniques-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T203000
 SUMMARY:Loose watercolor · Durham Arts Council (6 weeks)
@@ -3099,7 +3113,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginning-watercolor-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Beginning watercolor · Durham Arts Council (6 weeks)
@@ -3117,7 +3131,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-intro-to-acrylic-painting-20270217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270217T180000
 DTEND;TZID=America/New_York:20270217T210000
 SUMMARY:Intro to acrylics · Durham Arts Council (4 weeks)
@@ -3136,7 +3150,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-winter-watercolor-botanicals-20270129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T203000
 SUMMARY:Winter watercolor botanicals · Durham Arts Council
@@ -3155,7 +3169,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-pet-portraits-in-acrylic-20270129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T210000
 SUMMARY:Pet portraits in acrylic · Durham Arts Council
@@ -3175,7 +3189,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-pet-portraits-in-acrylic-20270212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270212T180000
 DTEND;TZID=America/New_York:20270212T210000
 SUMMARY:Pet portraits in acrylic · Durham Arts Council
@@ -3195,7 +3209,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-linocut-i-intro-to-printmak-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
 SUMMARY:Linocut I printmaking · Durham Arts Council (6 weeks)
@@ -3214,7 +3228,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-tree-of-life-copper-wrapped-20270122@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T210000
 SUMMARY:Tree of life copper pendant · Durham Arts Council
@@ -3233,7 +3247,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginner-garment-sewing-int-20270113@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270113T183000
 DTEND;TZID=America/New_York:20270113T203000
 SUMMARY:Beginner garment sewing · Durham Arts Council (6 weeks)
@@ -3252,7 +3266,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-beginner-crochet-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T180000
 DTEND;TZID=America/New_York:20270107T200000
 SUMMARY:Beginner crochet · Durham Arts Council (8 weeks)
@@ -3270,7 +3284,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-macrame-wall-hanging-20270129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T210000
 SUMMARY:Macrame wall hanging · Durham Arts Council
@@ -3288,7 +3302,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-silk-scarf-batik-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T180000
 DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:Silk scarf batik · Durham Arts Council
@@ -3306,7 +3320,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sashiko-101-20270205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270205T180000
 DTEND;TZID=America/New_York:20270205T200000
 SUMMARY:Sashiko 101 · Durham Arts Council
@@ -3324,7 +3338,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-embroidery-basics-20270219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270219T180000
 DTEND;TZID=America/New_York:20270219T200000
 SUMMARY:Embroidery basics · Durham Arts Council
@@ -3342,25 +3356,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
  03792
 END:VEVENT
 BEGIN:VEVENT
-UID:d-intro-to-hand-embroidery-wor-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T180000
-DTEND;TZID=America/New_York:20261124T200000
-SUMMARY:Intro to hand embroidery · The Scrap Exchange
-LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
-DESCRIPTION:Learn basic hand-embroidery stitches with all supplies provided
- . It's a calm evening craft that's easy to chat over.\n\nTuesday 6–8pm\,
-  one-night workshop. Ages 7+ (under 12 with an adult).\n\nHow to join: Boo
- k online on The Scrap Exchange's booking page.\n\nhttps://thescrapexchange
- .as.me/Embroidery\n\nListed on Same Time Next Week.
-URL:https://thescrapexchange.as.me/Embroidery
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
- m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
- -78.927537
-END:VEVENT
-BEGIN:VEVENT
 UID:d-fiction-book-club-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T183000
 DTEND;TZID=America/New_York:20261215T193000
 SUMMARY:Fiction book club · South Regional Library
@@ -3380,7 +3377,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T093000
 DTEND;TZID=America/New_York:20261130T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3399,7 +3396,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T093000
 DTEND;TZID=America/New_York:20261207T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3418,7 +3415,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T093000
 DTEND;TZID=America/New_York:20261214T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3437,7 +3434,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T093000
 DTEND;TZID=America/New_York:20261221T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3456,7 +3453,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T093000
 DTEND;TZID=America/New_York:20261228T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3475,7 +3472,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T093000
 DTEND;TZID=America/New_York:20270104T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3494,7 +3491,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-knitting-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T093000
 DTEND;TZID=America/New_York:20270111T113000
 SUMMARY:Morning knitting · North Regional Library
@@ -3513,7 +3510,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-dac-registration-opens-20261204@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261204T100000
 DTEND;TZID=America/New_York:20261204T120000
 SUMMARY:Winter class registration opens · Durham Arts Council
@@ -3530,7 +3527,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261129T183000
 DTEND;TZID=America/New_York:20261129T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3548,7 +3545,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261206@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T183000
 DTEND;TZID=America/New_York:20261206T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3566,7 +3563,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T183000
 DTEND;TZID=America/New_York:20261213T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3584,7 +3581,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261220@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261220T183000
 DTEND;TZID=America/New_York:20261220T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3602,7 +3599,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261227@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261227T183000
 DTEND;TZID=America/New_York:20261227T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3620,7 +3617,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20270103@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270103T183000
 DTEND;TZID=America/New_York:20270103T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3638,7 +3635,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T183000
 DTEND;TZID=America/New_York:20270110T213000
 SUMMARY:Sunday salsa social · TDS Space
@@ -3656,7 +3653,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-clocktower-game-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T160000
 SUMMARY:Blood on the Clocktower · Moon Dog Meadery
@@ -3674,7 +3671,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:d-clocktower-game-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T160000
 SUMMARY:Blood on the Clocktower · Moon Dog Meadery
@@ -3691,25 +3688,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
-UID:d-morning-crochet-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T103000
-DTEND;TZID=America/New_York:20261124T120000
-SUMMARY:Morning Crochet · North Regional Library
-LOCATION:North Regional Library\, 221 Milton Rd\, Durham\, NC 27712
-DESCRIPTION:Drop-in crochet club at the library. Experienced crocheters and
-  beginners share tips and projects.\n\nEvery Tuesday morning\n\nHow to joi
- n: Just show up with a project\n\nBefore you go: Check holiday schedule\n\
- nhttps://durhamcountylibrary.libcal.com/event/16557108\n\nListed on Same T
- ime Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/16557108
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
- 27712";X-APPLE-RADIUS=70;X-TITLE="North Regional Library":geo:36.089268,-7
- 8.913685
-END:VEVENT
-BEGIN:VEVENT
 UID:d-morning-crochet-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T103000
 DTEND;TZID=America/New_York:20261201T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3726,7 +3706,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T103000
 DTEND;TZID=America/New_York:20261208T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3743,7 +3723,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T103000
 DTEND;TZID=America/New_York:20261215T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3760,7 +3740,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T103000
 DTEND;TZID=America/New_York:20261222T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3777,7 +3757,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T103000
 DTEND;TZID=America/New_York:20261229T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3794,7 +3774,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T103000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3811,7 +3791,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-morning-crochet-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T103000
 DTEND;TZID=America/New_York:20270112T120000
 SUMMARY:Morning Crochet · North Regional Library
@@ -3828,7 +3808,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T193000
 DTEND;TZID=America/New_York:20261125T213000
 SUMMARY:English country dance · Reality Center
@@ -3845,7 +3825,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T193000
 DTEND;TZID=America/New_York:20261202T213000
 SUMMARY:English country dance · Reality Center
@@ -3862,7 +3842,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T193000
 DTEND;TZID=America/New_York:20261209T213000
 SUMMARY:English country dance · Reality Center
@@ -3879,7 +3859,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T193000
 DTEND;TZID=America/New_York:20261216T213000
 SUMMARY:English country dance · Reality Center
@@ -3896,7 +3876,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T193000
 DTEND;TZID=America/New_York:20261223T213000
 SUMMARY:English country dance · Reality Center
@@ -3913,7 +3893,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T213000
 SUMMARY:English country dance · Reality Center
@@ -3930,7 +3910,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-english-country-dance-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T193000
 DTEND;TZID=America/New_York:20270106T213000
 SUMMARY:English country dance · Reality Center
@@ -3946,8 +3926,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
  08478
 END:VEVENT
 BEGIN:VEVENT
+UID:d-english-country-dance-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T193000
+DTEND;TZID=America/New_York:20270113T213000
+SUMMARY:English country dance · Reality Center
+LOCATION:The Reality Center\, 916 Lamond Ave\, Durham\, NC 27701
+DESCRIPTION:Weekly English country dancing run by Sun Assembly. All dances 
+ are taught and rotating partners make it easy to meet people.\n\nEvery Wed
+ nesday\; live music on 2nd and 4th Wednesdays\n\nHow to join: Just show up
+ \n\nBefore you go: Calendar lists dances through Dec 23\; check holiday sc
+ hedule\n\nhttps://sunassembly.org/\n\nListed on Same Time Next Week.
+URL:https://sunassembly.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
+  27701";X-APPLE-RADIUS=70;X-TITLE="The Reality Center":geo:36.002334,-78.9
+ 08478
+END:VEVENT
+BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T120000
 DTEND;TZID=America/New_York:20261125T150000
 SUMMARY:Learn to play mahjong · North Regional Library
@@ -3963,7 +3960,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T120000
 DTEND;TZID=America/New_York:20261209T150000
 SUMMARY:Learn to play mahjong · North Regional Library
@@ -3979,7 +3976,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T150000
 SUMMARY:Learn to play mahjong · North Regional Library
@@ -3995,7 +3992,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T120000
 DTEND;TZID=America/New_York:20261223T150000
 SUMMARY:Learn to play mahjong · North Regional Library
@@ -4011,7 +4008,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T150000
 SUMMARY:Learn to play mahjong · North Regional Library
@@ -4027,16 +4024,16 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20261204@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261204T140000
 DTEND;TZID=America/New_York:20261204T153000
 SUMMARY:Social Stitchers · Southwest Regional Library
 LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
 DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
  ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Nov 27\, Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: 
- Check holiday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/170
- 10290\n\nListed on Same Time Next Week.
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
 URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
@@ -4044,16 +4041,16 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T140000
 DTEND;TZID=America/New_York:20261211T153000
 SUMMARY:Social Stitchers · Southwest Regional Library
 LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
 DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
  ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Nov 27\, Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: 
- Check holiday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/170
- 10290\n\nListed on Same Time Next Week.
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
 URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
@@ -4061,16 +4058,16 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T140000
 DTEND;TZID=America/New_York:20261218T153000
 SUMMARY:Social Stitchers · Southwest Regional Library
 LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
 DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
  ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Nov 27\, Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: 
- Check holiday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/170
- 10290\n\nListed on Same Time Next Week.
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
 URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
@@ -4078,16 +4075,16 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T153000
 SUMMARY:Social Stitchers · Southwest Regional Library
 LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
 DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
  ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Nov 27\, Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: 
- Check holiday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/170
- 10290\n\nListed on Same Time Next Week.
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
 URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
@@ -4095,7 +4092,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261128@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261128T110000
 DTEND;TZID=America/New_York:20261128T123000
 SUMMARY:Spanish conversation · South Regional Library
@@ -4111,7 +4108,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T123000
 SUMMARY:Spanish conversation · South Regional Library
@@ -4127,7 +4124,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Spanish conversation · South Regional Library
@@ -4143,7 +4140,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261219@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T123000
 SUMMARY:Spanish conversation · South Regional Library
@@ -4159,7 +4156,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
 DTEND;TZID=America/New_York:20261130T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4178,7 +4175,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
 DTEND;TZID=America/New_York:20261207T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4197,7 +4194,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T183000
 DTEND;TZID=America/New_York:20261214T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4216,7 +4213,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4235,7 +4232,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4254,7 +4251,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4273,7 +4270,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
 SUMMARY:Run club · Triangle Rock Club Durham
@@ -4291,26 +4288,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
  ck Club - Durham":geo:35.948871,-78.92482
 END:VEVENT
 BEGIN:VEVENT
-UID:d-glass-jog-run-club-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T180000
-DTEND;TZID=America/New_York:20261124T200000
-SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
-LOCATION:The Glass Jug Beer Lab (RTP)\, 5410 NC-55\, Suite V\, Durham\, NC 
- 27713
-DESCRIPTION:Weekly 2-mile walk or 5K jog that starts at a ballpark lot and 
- ends in the brewery's beer garden. All paces\, strollers and dogs welcome.
- \n\nWinter series\, Tuesdays\; meet at Parkwood Ballpark lot\n\nHow to joi
- n: Just show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.gl
- ass-jug.com/events\n\nListed on Same Time Next Week.
-URL:https://www.glass-jug.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
- m, NC 27713";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Beer Lab (RTP)":geo:
- 35.890441,-78.896264
-END:VEVENT
-BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T180000
 DTEND;TZID=America/New_York:20261201T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4328,7 +4307,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T180000
 DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4346,7 +4325,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4364,7 +4343,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T180000
 DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4382,7 +4361,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4400,7 +4379,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T180000
 DTEND;TZID=America/New_York:20270105T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4418,7 +4397,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T200000
 SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
@@ -4436,7 +4415,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-latinos-and-latinas-run-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T183000
 DTEND;TZID=America/New_York:20261203T203000
 SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
@@ -4447,10 +4426,13 @@ DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
  n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
  ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
 URL:https://www.glass-jug.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
+ urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
+  Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
 UID:d-latinos-and-latinas-run-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T203000
 SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
@@ -4461,10 +4443,13 @@ DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
  n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
  ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
 URL:https://www.glass-jug.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
+ urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
+  Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
 UID:d-latinos-and-latinas-run-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T203000
 SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
@@ -4475,10 +4460,13 @@ DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
  n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
  ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
 URL:https://www.glass-jug.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
+ urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
+  Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
 UID:d-latinos-and-latinas-run-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T203000
 SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
@@ -4489,10 +4477,13 @@ DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
  n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
  ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
 URL:https://www.glass-jug.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
+ urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
+  Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261129@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261129T080000
 DTEND;TZID=America/New_York:20261129T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4509,7 +4500,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261206@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T080000
 DTEND;TZID=America/New_York:20261206T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4526,7 +4517,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T080000
 DTEND;TZID=America/New_York:20261213T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4543,7 +4534,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261220@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261220T080000
 DTEND;TZID=America/New_York:20261220T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4560,7 +4551,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261227@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261227T080000
 DTEND;TZID=America/New_York:20261227T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4577,7 +4568,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20270103@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270103T080000
 DTEND;TZID=America/New_York:20270103T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4594,7 +4585,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T080000
 DTEND;TZID=America/New_York:20270110T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
@@ -4611,7 +4602,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
 END:VEVENT
 BEGIN:VEVENT
 UID:d-invasive-plant-removal-20261127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261127T100000
 DTEND;TZID=America/New_York:20261127T120000
 SUMMARY:Invasive plant removal · Briggs Ave Preserve
@@ -4629,7 +4620,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1314 S Briggs Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
 DTEND;TZID=America/New_York:20261130T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4646,7 +4637,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
 DTEND;TZID=America/New_York:20261207T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4663,7 +4654,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T183000
 DTEND;TZID=America/New_York:20261214T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4680,7 +4671,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T183000
 DTEND;TZID=America/New_York:20261221T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4697,7 +4688,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T183000
 DTEND;TZID=America/New_York:20261228T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4714,7 +4705,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T183000
 DTEND;TZID=America/New_York:20270104T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4731,7 +4722,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
 SUMMARY:Trivia · Ponysaurus Brewing
@@ -4747,24 +4738,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
  893959
 END:VEVENT
 BEGIN:VEVENT
-UID:d-trivia-dssolvr-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T190000
-DTEND;TZID=America/New_York:20261124T210000
-SUMMARY:Trivia · DSSOLVR Durham
-LOCATION:DSSOLVR Durham\, 630 Rigsbee Ave\, Durham\, NC 27701
-DESCRIPTION:Weekly live-hosted trivia at a Durham taproom that is also dog 
- friendly. Free to play.\n\nEvery Tuesday\; hosted by Hammered Trivia\n\nHo
- w to join: Just show up\n\nBefore you go: Check holiday schedule\n\nhttps:
- //dssolvr.com/events\n\nListed on Same Time Next Week.
-URL:https://dssolvr.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
- C 27701";X-APPLE-RADIUS=70;X-TITLE="DSSOLVR Durham":geo:36.001266,-78.8999
- 05
-END:VEVENT
-BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T190000
 DTEND;TZID=America/New_York:20261201T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4780,7 +4755,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4796,7 +4771,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4812,7 +4787,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4828,7 +4803,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4844,7 +4819,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4860,7 +4835,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-dssolvr-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Trivia · DSSOLVR Durham
@@ -4875,27 +4850,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
  05
 END:VEVENT
 BEGIN:VEVENT
-UID:d-trivia-gizmo-durham-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T190000
-DTEND;TZID=America/New_York:20261124T210000
-SUMMARY:Trivia · Gizmo Brew Works Durham
-LOCATION:Gizmo Brew Works Durham Taproom\, 3109 Shannon Rd\, Ste 201\, Durh
- am\, NC 27707
-DESCRIPTION:Weekly live-hosted trivia at the Durham taproom of Gizmo Brew W
- orks. Free to play\, with beer and prizes.\n\nEvery Tuesday\; hosted by Ha
- mmered Trivia\n\nHow to join: Just show up\n\nBefore you go: Check holiday
-  schedule. No dated trivia post seen yet\; confirm the weekly night is sti
- ll running.\n\nhttps://www.gizmobrewworks.com/durham\n\nListed on Same Tim
- e Next Week.
-URL:https://www.gizmobrewworks.com/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201, 
- Durham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Gizmo Brew Works Durham Tapro
- om":geo:35.968048,-78.955001
-END:VEVENT
-BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T190000
 DTEND;TZID=America/New_York:20261201T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -4914,7 +4870,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T190000
 DTEND;TZID=America/New_York:20261208T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -4933,7 +4889,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -4952,7 +4908,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -4971,7 +4927,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -4990,7 +4946,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -5009,7 +4965,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Trivia · Gizmo Brew Works Durham
@@ -5028,7 +4984,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T090000
 DTEND;TZID=America/New_York:20261125T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5043,10 +4999,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T090000
 DTEND;TZID=America/New_York:20261202T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5061,10 +5020,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5079,10 +5041,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5097,10 +5062,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5115,10 +5083,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5133,10 +5104,13 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T120000
 SUMMARY:Community work day · Duke Campus Farm
@@ -5151,10 +5125,34 @@ DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
  //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
  xt Week.
 URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
 UID:d-kdb-museum-invasives-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T143000
 DTEND;TZID=America/New_York:20261211T163000
 SUMMARY:Invasive plant removal · Museum of Life and Science
@@ -5173,7 +5171,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-kdb-museum-invasives-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T143000
 DTEND;TZID=America/New_York:20270108T163000
 SUMMARY:Invasive plant removal · Museum of Life and Science
@@ -5192,7 +5190,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
 END:VEVENT
 BEGIN:VEVENT
 UID:d-kdb-museum-invasives-20270212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270212T143000
 DTEND;TZID=America/New_York:20270212T163000
 SUMMARY:Invasive plant removal · Museum of Life and Science
@@ -5208,5 +5206,225 @@ URL:https://www.keepdurhambeautiful.org/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
   NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
  Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261201@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261201T113000
+DTEND;TZID=America/New_York:20261201T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261203@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261203T113000
+DTEND;TZID=America/New_York:20261203T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261208@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261208T113000
+DTEND;TZID=America/New_York:20261208T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261210@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261210T113000
+DTEND;TZID=America/New_York:20261210T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261215@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261215T113000
+DTEND;TZID=America/New_York:20261215T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261217@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261217T113000
+DTEND;TZID=America/New_York:20261217T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261222@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261222T113000
+DTEND;TZID=America/New_York:20261222T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261229@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270105@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270105T113000
+DTEND;TZID=America/New_York:20270105T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270107@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270107T113000
+DTEND;TZID=America/New_York:20270107T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270112@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270112T113000
+DTEND;TZID=America/New_York:20270112T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 END:VCALENDAR

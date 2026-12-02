@@ -17,7 +17,7 @@ git add -A
 git commit -m "Publish Same Time Next Week" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || true
 
 if ! gh repo view "$OWNER/$REPO" >/dev/null 2>&1; then
-  gh repo create "$REPO" --public --source . --remote origin --description "Things to do with people in Durham and Raleigh, NC"
+  gh repo create "$REPO" --public --source . --remote origin --description "Things to do with people in Durham, Raleigh, and Chapel Hill & Carrboro, NC"
 fi
 # Use the gh login for this push only, without changing global git settings.
 git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -u origin main

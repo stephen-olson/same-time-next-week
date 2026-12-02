@@ -1,0 +1,3014 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Same Time Next Week//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Same Time Next Week: Triangle volunteering
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Community events in Durham\, Raleigh\, Chapel Hill and Carrbor
+ o\, NC. Mostly weekly and monthly\, checked weekly.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T090000
+DTEND;TZID=America/New_York:20261125T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261128@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261128T090000
+DTEND;TZID=America/New_York:20261128T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261202@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261202T090000
+DTEND;TZID=America/New_York:20261202T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261203@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261203T090000
+DTEND;TZID=America/New_York:20261203T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261204@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261204T090000
+DTEND;TZID=America/New_York:20261204T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261205@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261205T090000
+DTEND;TZID=America/New_York:20261205T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261210@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261216@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261217@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261218@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261219@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261226@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20261230@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270102@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270106@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270107@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270108@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270109@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trail-crew-20261205@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261205T090000
+DTEND;TZID=America/New_York:20261205T140000
+SUMMARY:Trail crew · Eno River (Mountains-to-Sea Trail)
+LOCATION:Eno section of the Mountains-to-Sea Trail\, 317 Omega Rd\, Durham\
+ , NC
+DESCRIPTION:Repair trail and clear invasives with the Friends of the Mounta
+ ins-to-Sea Trail Eno crew\, a regular group that works this section throug
+ h the year.\n\nTrail repair and invasive plant removal\n\nHow to join: Con
+ tact the crew leader listed on the Eno River Association events page to si
+ gn up\n\nBefore you go: Confirm the meeting spot with the crew leader befo
+ re you go.\n\nhttps://www.enoriver.org/events-on-the-eno/\n\nListed on Sam
+ e Time Next Week.
+URL:https://www.enoriver.org/events-on-the-eno/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 Omega Rd, Durham, NC";
+ X-APPLE-RADIUS=70;X-TITLE="Eno section of the Mountains-to-Sea Trail":geo:
+ 36.075543,-78.902535
+END:VEVENT
+BEGIN:VEVENT
+UID:d-litter-cleanup-20261213@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T110000
+SUMMARY:MLK Jr Parkway cleanup · Lowe's on Fayetteville St
+LOCATION:Lowe's Home Improvement\, 4402 Fayetteville St\, Durham\, NC 27713
+DESCRIPTION:A two-hour litter cleanup along MLK Jr Parkway with Keep Durham
+  Beautiful. A good way to meet civic-minded neighbors.\n\nMeet at Lowe's a
+ t MLK Pkwy and Fayetteville St\n\nHow to join: Sign up through the form on
+  the Keep Durham Beautiful event page\n\nBefore you go: Dates are posted o
+ nly through Dec 13. January and February aren't posted yet.\n\nhttps://kee
+ pdurhambeautiful.squarespace.com/events\n\nListed on Same Time Next Week.
+URL:https://keepdurhambeautiful.squarespace.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
+ am, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Lowe's Home Improvement":geo:35.9
+ 41682,-78.906178
+END:VEVENT
+BEGIN:VEVENT
+UID:d-quiet-volunteer-night-20261125@same-time-next-week
+DTSTAMP:20261124T120000Z
+DTSTART;TZID=America/New_York:20261125T180000
+DTEND;TZID=America/New_York:20261125T200000
+SUMMARY:Low-distraction volunteer night · The Scrap Exchange
+LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
+DESCRIPTION:An evening volunteer shift sorting donated craft materials\, se
+ t up as a calmer\, lower-distraction room.\n\nHow to join: Sign up on The 
+ Scrap Exchange's volunteer page (no walk-ins). Ages 18+.\n\nBefore you go:
+  One-time special shift. Sign-up is required.\n\nhttps://www.scrapexchange
+ .org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.scrapexchange.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
+ m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
+ -78.927537
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T180000
+DTEND;TZID=America/New_York:20261125T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261202@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T180000
+DTEND;TZID=America/New_York:20261209T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261216@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261216T180000
+DTEND;TZID=America/New_York:20261216T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20261230@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20270106@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T200000
+SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Check and repack donated food into family-sized boxes alongside
+  other volunteers. This is the only after-work session at the Raleigh ware
+ house.\n\nWednesday also has 9-11:30am and 1-3:30pm sessions\n\nHow to joi
+ n: Online registration is required: use the volunteer calendar on the Rale
+ igh location page\n\nBefore you go: Check holiday weeks (Dec 23\, Dec 30).
+  Ages 12+\, under 16 with an adult.\n\nhttps://foodbankcenc.org/locations/
+ raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20261128@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261128T090000
+DTEND;TZID=America/New_York:20261128T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20261205@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261205T090000
+DTEND;TZID=America/New_York:20261205T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20261219@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261219T090000
+DTEND;TZID=America/New_York:20261219T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20261226@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20270102@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20270109@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-meal-packing-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Holiday meal packing · Christ the King Presbyterian
+LOCATION:Christ the King Presbyterian Church (packing and distribution site
+ )\, 1417 Clifton St\, Raleigh\, NC 27604
+DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
+  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
+ : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
+ n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
+ pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
+  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
+ leighrescue.org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.raleighrescue.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
+ NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
+ packing and distribution site)":geo:35.797105,-78.626713
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-meal-packing-20261126@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Holiday meal packing · Christ the King Presbyterian
+LOCATION:Christ the King Presbyterian Church (packing and distribution site
+ )\, 1417 Clifton St\, Raleigh\, NC 27604
+DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
+  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
+ : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
+ n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
+ pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
+  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
+ leighrescue.org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.raleighrescue.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
+ NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
+ packing and distribution site)":geo:35.797105,-78.626713
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-meal-packing-20261221@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Holiday meal packing · Christ the King Presbyterian
+LOCATION:Christ the King Presbyterian Church (packing and distribution site
+ )\, 1417 Clifton St\, Raleigh\, NC 27604
+DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
+  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
+ : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
+ n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
+ pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
+  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
+ leighrescue.org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.raleighrescue.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
+ NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
+ packing and distribution site)":geo:35.797105,-78.626713
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-meal-packing-20261222@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Holiday meal packing · Christ the King Presbyterian
+LOCATION:Christ the King Presbyterian Church (packing and distribution site
+ )\, 1417 Clifton St\, Raleigh\, NC 27604
+DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
+  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
+ : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
+ n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
+ pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
+  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
+ leighrescue.org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.raleighrescue.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
+ NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
+ packing and distribution site)":geo:35.797105,-78.626713
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-meal-packing-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Holiday meal packing · Christ the King Presbyterian
+LOCATION:Christ the King Presbyterian Church (packing and distribution site
+ )\, 1417 Clifton St\, Raleigh\, NC 27604
+DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
+  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
+ : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
+ n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
+ pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
+  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
+ leighrescue.org/volunteer\n\nListed on Same Time Next Week.
+URL:https://www.raleighrescue.org/volunteer
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
+ NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
+ packing and distribution site)":geo:35.797105,-78.626713
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-3-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T130000
+DTEND;TZID=America/New_York:20261211T153000
+SUMMARY:Food Bank sort\, Friday afternoon · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Sort and repack donated food into family-size bags and boxes wi
+ th a big crew of other volunteers at the Food Bank's Raleigh warehouse.\n\
+ nFriday afternoons have open spots\; Friday mornings are waitlisted. The F
+ ood Bank is closed Dec 25.\n\nHow to join: Register online and pick the Fr
+ iday 1–3:30pm Warehouse Project slot on the volunteer calendar on the Ra
+ leigh location page. Spots are limited\, so book early.\n\nhttps://foodban
+ kcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-clothing-prep-shift-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T130000
+DTEND;TZID=America/New_York:20261211T160000
+SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
+LOCATION:Note in the Pocket – Raleigh Volunteer Center\, 4730 Hargrove Rd
+ \, Raleigh\, NC 27616
+DESCRIPTION:Sort and quality-check donated clothing so it's ready for kids 
+ and families who need it\, working alongside other volunteers.\n\nHow to j
+ oin: Create an account on Note in the Pocket's volunteer portal and sign u
+ p for a Friday slot of 'Prep Clothing Donations in Raleigh - PM'.\n\nhttps
+ ://volunteer.noteinthepocket.org/need/detail/?need_id=637509\n\nListed on 
+ Same Time Next Week.
+URL:https://volunteer.noteinthepocket.org/need/detail/?need_id=637509
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
+  NC 27616";X-APPLE-RADIUS=70;X-TITLE="Note in the Pocket – Raleigh Volun
+ teer Center":geo:35.849673,-78.590549
+END:VEVENT
+BEGIN:VEVENT
+UID:r-clothing-prep-shift-20261218@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261218T130000
+DTEND;TZID=America/New_York:20261218T160000
+SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
+LOCATION:Note in the Pocket – Raleigh Volunteer Center\, 4730 Hargrove Rd
+ \, Raleigh\, NC 27616
+DESCRIPTION:Sort and quality-check donated clothing so it's ready for kids 
+ and families who need it\, working alongside other volunteers.\n\nHow to j
+ oin: Create an account on Note in the Pocket's volunteer portal and sign u
+ p for a Friday slot of 'Prep Clothing Donations in Raleigh - PM'.\n\nhttps
+ ://volunteer.noteinthepocket.org/need/detail/?need_id=637509\n\nListed on 
+ Same Time Next Week.
+URL:https://volunteer.noteinthepocket.org/need/detail/?need_id=637509
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
+  NC 27616";X-APPLE-RADIUS=70;X-TITLE="Note in the Pocket – Raleigh Volun
+ teer Center":geo:35.849673,-78.590549
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-20261218@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261218T160000
+DTEND;TZID=America/New_York:20261218T214500
+SUMMARY:Holiday Express volunteer · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help run games\, crafts\, s'mores and photo stations at Holiday
+  Express\, Pullen Park's December lights-and-Santa festival for families. 
+ You're assigned a zone when you arrive.\n\nThe earlier Friday nights (Dec 
+ 4 and Dec 11) are already full.\n\nHow to join: Create a free account in R
+ aleigh Parks' CERVIS volunteer system and register for 'Night 18' (Fri\, D
+ ec 18) of 2026 Holiday Express Event Volunteers.\n\nhttps://www.cervistech
+ .com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105\n\nListed on Sa
+ me Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-winterfaire-volunteer-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T153000
+DTEND;TZID=America/New_York:20261211T190000
+SUMMARY:Winterfaire volunteer · Moore Square
+LOCATION:Moore Square\, 226 E Martin St\, Raleigh\, NC 27601
+DESCRIPTION:Help set up and run crafts\, lawn games and Santa activities on
+  opening night of Moore Square Winterfaire\, a free downtown holiday festi
+ val with local vendors.\n\nThree Friday shifts: noon–4pm (setup)\, 3:30
+ –7pm (setup and activities) and 6:30–10:30pm (activities and breakdown
+ ). Weekend shifts are posted too.\n\nHow to join: Create a free account in
+  Raleigh Parks' CERVIS volunteer system and pick a Friday shift under '202
+ 6 Moore Square Winterfaire Event Support'.\n\nhttps://www.cervistech.com/a
+ cts/webreg/eventdetail.php?event_id=3397&org_id=0105\n\nListed on Same Tim
+ e Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh, 
+ NC 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.63564
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mural-painting-20261205@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261205T100000
+DTEND;TZID=America/New_York:20261205T130000
+SUMMARY:Mural painting volunteer · Brentwood Park
+LOCATION:Brentwood Park\, 3315 Vinson Ct\, Raleigh\, NC 27604
+DESCRIPTION:Help Raleigh Arts staff paint a big paint-by-number mural that'
+ s part of refreshing the Brentwood neighborhood center. No art experience 
+ needed.\n\nA Sunday\, Dec 6 slot is only a makeup date if Saturday is canc
+ eled.\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volun
+ teer system and sign up for the Dec 5 slot of 'Mural Painting at Brentwood
+  Park'.\n\nhttps://www.cervistech.com/acts/webreg/eventdetail.php?event_id
+ =3380&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3380&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3315 Vinson Ct, Raleigh, N
+ C 27604";X-APPLE-RADIUS=70;X-TITLE="Brentwood Park":geo:35.827275,-78.5979
+ 12
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-2-20261206@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261206T160000
+DTEND;TZID=America/New_York:20261206T214500
+SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
+  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
+ mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
+ t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
+ Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
+ y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
+ ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T160000
+DTEND;TZID=America/New_York:20261212T214500
+SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
+  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
+ mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
+ t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
+ Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
+ y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
+ ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261213T160000
+DTEND;TZID=America/New_York:20261213T214500
+SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
+  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
+ mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
+ t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
+ Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
+ y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
+ ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-sensory-friendly-holiday-express-20261206@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261206T123000
+DTEND;TZID=America/New_York:20261206T163000
+SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help at a calmer\, early-opening version of Pullen Park's Holid
+ ay Express for guests with sensory sensitivities\, with crafts\, holiday l
+ ights and a visit with Santa and Mrs. Claus.\n\nHow to join: Create a free
+  account in Raleigh Parks' CERVIS volunteer system and pick a Sunday under
+  '2026 Sensory-Friendly Holiday Express Event Volunteers'.\n\nhttps://www.
+ cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105\n\nLi
+ sted on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-sensory-friendly-holiday-express-20261213@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261213T123000
+DTEND;TZID=America/New_York:20261213T163000
+SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
+LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
+DESCRIPTION:Help at a calmer\, early-opening version of Pullen Park's Holid
+ ay Express for guests with sensory sensitivities\, with crafts\, holiday l
+ ights and a visit with Santa and Mrs. Claus.\n\nHow to join: Create a free
+  account in Raleigh Parks' CERVIS volunteer system and pick a Sunday under
+  '2026 Sensory-Friendly Holiday Express Event Volunteers'.\n\nhttps://www.
+ cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105\n\nLi
+ sted on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
+END:VEVENT
+BEGIN:VEVENT
+UID:r-invasive-plant-removal-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T120000
+SUMMARY:Invasive plant removal · Fallon Park
+LOCATION:Fallon Park\, 2601 Oxford Rd\, Raleigh\, NC 27608
+DESCRIPTION:Work with park staff to cut and pull invasive\, non-native plan
+ ts out of the woods at Fallon Park\, and learn to identify them along the 
+ way.\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volunt
+ eer system and sign up for '2026 Fallon Park Invasive Removal'.\n\nhttps:/
+ /www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105\
+ n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2601 Oxford Rd, Raleigh, N
+ C 27608";X-APPLE-RADIUS=70;X-TITLE="Fallon Park":geo:35.817119,-78.635825
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-open-house-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T093000
+DTEND;TZID=America/New_York:20261212T123000
+SUMMARY:Holiday Open House volunteer · Mordecai Historic Park
+LOCATION:Mordecai Historic Park\, 1 Mimosa St\, Raleigh\, NC 27604
+DESCRIPTION:Help host the annual Holiday Open House at Mordecai Historic Pa
+ rk. Volunteers might staff the info table\, help with crafts\, greet visit
+ ors in the decorated Mordecai House\, or help with other activities around
+  the park.\n\nTwo Saturday shifts: 9:30am–12:30pm and 12:30–2:30pm.\n\
+ nHow to join: Create a free account in Raleigh Parks' CERVIS volunteer sys
+ tem and pick a Dec 12 shift under 'Holiday Open House'.\n\nhttps://www.cer
+ vistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105\n\nListe
+ d on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Mimosa St, Raleigh, NC 2
+ 7604";X-APPLE-RADIUS=70;X-TITLE="Mordecai Historic Park":geo:35.792578,-78
+ .634065
+END:VEVENT
+BEGIN:VEVENT
+UID:r-winterfaire-volunteer-2-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T140000
+DTEND;TZID=America/New_York:20261212T180000
+SUMMARY:Winterfaire volunteer\, Saturday · Moore Square
+LOCATION:Moore Square\, 226 E Martin St\, Raleigh\, NC 27601
+DESCRIPTION:Help run crafts\, lawn games\, Santa activities and the Saturda
+ y-only s'mores station at Moore Square Winterfaire\, a free downtown holid
+ ay festival with local vendors.\n\nThree Saturday shifts: 10:30am–2:25pm
+  (setup and activities)\, 2–6pm (activities) and 5:30–9:30pm (activiti
+ es and breakdown).\n\nHow to join: Create a free account in Raleigh Parks'
+  CERVIS volunteer system and pick a Saturday shift under '2026 Moore Squar
+ e Winterfaire Event Support'.\n\nhttps://www.cervistech.com/acts/webreg/ev
+ entdetail.php?event_id=3397&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh, 
+ NC 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.63564
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:r-trail-work-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T133000
+DTEND;TZID=America/New_York:20261212T150000
+SUMMARY:Trail work · Annie Louise Wilkerson Nature Preserve
+LOCATION:Annie Louise Wilkerson Nature Preserve\, 5229 Awls Haven Dr\, Rale
+ igh\, NC 27614
+DESCRIPTION:Help park staff line the preserve's trails with logs and spread
+  mulch to protect the soil and keep hikers on the official paths.\n\nHow t
+ o join: Create a free account in Raleigh Parks' CERVIS volunteer system an
+ d sign up for the Dec 12 slot of 'Wilkerson Trail Improvements'.\n\nhttps:
+ //www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105
+ \n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5229 Awls Haven Dr, Raleig
+ h, NC 27614";X-APPLE-RADIUS=70;X-TITLE="Annie Louise Wilkerson Nature Pres
+ erve":geo:35.920299,-78.599009
+END:VEVENT
+BEGIN:VEVENT
+UID:r-winterfaire-volunteer-3-20261213@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Winterfaire volunteer\, Sunday · Moore Square
+LOCATION:Moore Square\, 226 E Martin St\, Raleigh\, NC 27601
+DESCRIPTION:Help run crafts\, lawn games and Santa activities on the last d
+ ay of Moore Square Winterfaire\, a free downtown holiday festival with loc
+ al vendors\, or help pack it all up.\n\nThree Sunday shifts: 9:30am–1:30
+ pm (setup and activities)\, 1–5pm (activities) and 4:30–8:30pm (breakd
+ own).\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volun
+ teer system and pick a Sunday shift under '2026 Moore Square Winterfaire E
+ vent Support'.\n\nhttps://www.cervistech.com/acts/webreg/eventdetail.php?e
+ vent_id=3397&org_id=0105\n\nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh, 
+ NC 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.63564
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:r-holiday-party-volunteer-20261220@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261220T150000
+DTEND;TZID=America/New_York:20261220T180000
+SUMMARY:Holiday party volunteer · Worthdale Community Center
+LOCATION:Worthdale Community Center\, 1001 Cooper Rd\, Raleigh\, NC 27610
+DESCRIPTION:Help staff host Worthdale's annual indoor holiday party for nei
+ ghborhood families\, with carnival games\, crafts\, food and a toy giveawa
+ y in the gym.\n\nHow to join: Create a free account in Raleigh Parks' CERV
+ IS volunteer system and sign up for 'Worthdale Holiday Event'.\n\nhttps://
+ www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&org_id=0105\n
+ \nListed on Same Time Next Week.
+URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&or
+ g_id=0105
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
+ C 27610";X-APPLE-RADIUS=70;X-TITLE="Worthdale Community Center":geo:35.763
+ 679,-78.58744
+END:VEVENT
+BEGIN:VEVENT
+UID:d-invasive-plant-removal-20261127@same-time-next-week
+DTSTAMP:20261124T120000Z
+DTSTART;TZID=America/New_York:20261127T100000
+DTEND;TZID=America/New_York:20261127T120000
+SUMMARY:Invasive plant removal · Briggs Ave Preserve
+LOCATION:Briggs Ave Community Garden + Preserve\, 1314 S Briggs Ave\, Durha
+ m\, NC 27707
+DESCRIPTION:Group workday removing invasive plants with Keep Durham Beautif
+ ul. Tools and gloves are provided.\n\nFriday after Thanksgiving\; long pan
+ ts and closed-toe shoes required\n\nHow to join: Register on the Keep Durh
+ am Beautiful event page\n\nhttps://keepdurhambeautiful.squarespace.com/eve
+ nts/2026/briggs-ipr-nov\n\nListed on Same Time Next Week.
+URL:https://keepdurhambeautiful.squarespace.com/events/2026/briggs-ipr-nov
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1314 S Briggs Ave, Durham,
+  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
+ ve":geo:35.968624,-78.877829
+END:VEVENT
+BEGIN:VEVENT
+UID:r-reid-wildflower-workday-20261212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T120000
+SUMMARY:Wildflower garden workday · Margaret Reid Garden
+LOCATION:Margaret Reid Wildflower Garden (NC Native Plant Society\, Triangl
+ e Chapter)\, 1439 Dixie Trail\, Raleigh\, NC (corner of Dixie Trail and Le
+ wis Farm Rd)
+DESCRIPTION:Native-plant enthusiasts meet once a month to weed\, plant and 
+ tidy a small public wildflower garden in west Raleigh. You can learn nativ
+ e plants while you work.\n\n10 AM–noon December–February\; 9 AM–noon
+  March–June and September–November\n\nHow to join: No formal signup is
+  listed. Email the chapter at ReidChapter@gmail.com to confirm\, then show
+  up.\n\nBefore you go: No workdays are listed for July and August.\n\nhttp
+ s://ncwildflower.org/triangle\n\nListed on Same Time Next Week.
+URL:https://ncwildflower.org/triangle
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
+  NC (corner of Dixie Trail and Lewis Farm Rd)";X-APPLE-RADIUS=70;X-TITLE="
+ Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter
+ )":geo:35.807476,-78.678361
+END:VEVENT
+BEGIN:VEVENT
+UID:r-reid-wildflower-workday-20270109@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+SUMMARY:Wildflower garden workday · Margaret Reid Garden
+LOCATION:Margaret Reid Wildflower Garden (NC Native Plant Society\, Triangl
+ e Chapter)\, 1439 Dixie Trail\, Raleigh\, NC (corner of Dixie Trail and Le
+ wis Farm Rd)
+DESCRIPTION:Native-plant enthusiasts meet once a month to weed\, plant and 
+ tidy a small public wildflower garden in west Raleigh. You can learn nativ
+ e plants while you work.\n\n10 AM–noon December–February\; 9 AM–noon
+  March–June and September–November\n\nHow to join: No formal signup is
+  listed. Email the chapter at ReidChapter@gmail.com to confirm\, then show
+  up.\n\nBefore you go: No workdays are listed for July and August.\n\nhttp
+ s://ncwildflower.org/triangle\n\nListed on Same Time Next Week.
+URL:https://ncwildflower.org/triangle
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
+  NC (corner of Dixie Trail and Lewis Farm Rd)";X-APPLE-RADIUS=70;X-TITLE="
+ Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter
+ )":geo:35.807476,-78.678361
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T090000
+DTEND;TZID=America/New_York:20261125T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261202@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261202T090000
+DTEND;TZID=America/New_York:20261202T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261216@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20261230@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20270106@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T143000
+DTEND;TZID=America/New_York:20261211T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20270108@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270108T143000
+DTEND;TZID=America/New_York:20270108T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:d-kdb-museum-invasives-20270212@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270212T143000
+DTEND;TZID=America/New_York:20270212T163000
+SUMMARY:Invasive plant removal · Museum of Life and Science
+LOCATION:Museum of Life and Science grounds (Keep Durham Beautiful with Rew
+ ild NC)\, 433 W. Murray Ave\, Durham\, NC 27704
+DESCRIPTION:A recurring monthly work party that pulls invasive plants from 
+ the woods around the museum\, led by Keep Durham Beautiful and Rewild NC.\
+ n\nSecond Friday of the month\n\nHow to join: RSVP for the date on the Kee
+ p Durham Beautiful events page and complete their volunteer waiver.\n\nBef
+ ore you go: Dates after February 2027 are not posted yet.\n\nhttps://www.k
+ eepdurhambeautiful.org/events\n\nListed on Same Time Next Week.
+URL:https://www.keepdurhambeautiful.org/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
+  NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
+ Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20261130@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261130T180000
+DTEND;TZID=America/New_York:20261130T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20261207@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20261214@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261214T180000
+DTEND;TZID=America/New_York:20261214T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20261221@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20261228@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20270104@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20270111@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T120000
+DTEND;TZID=America/New_York:20261125T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261201@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261201T120000
+DTEND;TZID=America/New_York:20261201T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261202@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261202T120000
+DTEND;TZID=America/New_York:20261202T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261203@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261203T120000
+DTEND;TZID=America/New_York:20261203T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261208@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T120000
+DTEND;TZID=America/New_York:20261209T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261210@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261210T120000
+DTEND;TZID=America/New_York:20261210T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261215@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261215T120000
+DTEND;TZID=America/New_York:20261215T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261216@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261216T120000
+DTEND;TZID=America/New_York:20261216T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261217@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261217T120000
+DTEND;TZID=America/New_York:20261217T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261222@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261222T120000
+DTEND;TZID=America/New_York:20261222T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T120000
+DTEND;TZID=America/New_York:20261223T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261229@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20261230@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270105@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270106@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270107@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270112@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270112T120000
+DTEND;TZID=America/New_York:20270112T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T093000
+DTEND;TZID=America/New_York:20261125T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T093000
+DTEND;TZID=America/New_York:20261209T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T093000
+DTEND;TZID=America/New_York:20261223T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T093000
+DTEND;TZID=America/New_York:20270113T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261201@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261201T113000
+DTEND;TZID=America/New_York:20261201T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261203@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261203T113000
+DTEND;TZID=America/New_York:20261203T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261208@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261208T113000
+DTEND;TZID=America/New_York:20261208T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261210@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261210T113000
+DTEND;TZID=America/New_York:20261210T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261215@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261215T113000
+DTEND;TZID=America/New_York:20261215T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261217@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261217T113000
+DTEND;TZID=America/New_York:20261217T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261222@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261222T113000
+DTEND;TZID=America/New_York:20261222T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20261229@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270105@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270105T113000
+DTEND;TZID=America/New_York:20270105T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270107@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270107T113000
+DTEND;TZID=America/New_York:20270107T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:d-crayons2calculators-20270112@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270112T113000
+DTEND;TZID=America/New_York:20270112T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261125@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261125T090000
+DTEND;TZID=America/New_York:20261125T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261127@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261127T090000
+DTEND;TZID=America/New_York:20261127T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261130@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261130T090000
+DTEND;TZID=America/New_York:20261130T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261201@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261201T090000
+DTEND;TZID=America/New_York:20261201T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261202@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261202T090000
+DTEND;TZID=America/New_York:20261202T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261203@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261203T090000
+DTEND;TZID=America/New_York:20261203T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261204@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261204T090000
+DTEND;TZID=America/New_York:20261204T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261207@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261207T090000
+DTEND;TZID=America/New_York:20261207T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261208@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261208T090000
+DTEND;TZID=America/New_York:20261208T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261209@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261210@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261211@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261214@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261214T090000
+DTEND;TZID=America/New_York:20261214T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261215@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261216@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261217@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261218@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261221@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261222@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261223@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261228@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261229@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20261230@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270104@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270104T090000
+DTEND;TZID=America/New_York:20270104T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270105@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270105T090000
+DTEND;TZID=America/New_York:20270105T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270106@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270107@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270108@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270108T090000
+DTEND;TZID=America/New_York:20270108T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270111@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270111T090000
+DTEND;TZID=America/New_York:20270111T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270112@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270112T090000
+DTEND;TZID=America/New_York:20270112T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T090000
+DTEND;TZID=America/New_York:20270113T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+END:VCALENDAR

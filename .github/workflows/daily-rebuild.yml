@@ -11,7 +11,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: daily-rebuild
@@ -27,27 +26,28 @@ jobs:
           TOKEN: ${{ github.token }}
         run: git clone -q --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
-      - name: Rebuild for today
+      - name: Rebuild and publish
         working-directory: site
         run: |
-          TZ=America/New_York python3 -I build.py --today "$(TZ=America/New_York date +%F)"
-
-      - name: Publish if the page changed
-        working-directory: site
-        env:
-          TOKEN: ${{ github.token }}
-        run: |
-          if git diff --quiet -- docs/index.html; then
-            echo "Already up to date for today."
-            exit 0
-          fi
+          TODAY="$(TZ=America/New_York date +%F)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
-          git commit -q -m "Daily rebuild $(TZ=America/New_York date +%F)"
-          git pull -q --rebase origin main
-          git push -q origin HEAD:main
-          # Make sure GitHub Pages picks up the new build (pushes from this token may not start one).
-          curl -s -o /dev/null -w "Pages build request: HTTP %{http_code}\n" -X POST \
-            -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds" || true
+
+          build_and_push() {
+            TZ=America/New_York python3 -I build.py --today "$TODAY"
+            if git diff --quiet -- docs; then
+              echo "Already up to date for $TODAY."
+              return 0
+            fi
+            git add docs
+            git commit -q -m "Daily rebuild $TODAY"
+            git push -q origin HEAD:main
+          }
+
+          # If a weekly check pushed while we were building, pull fresh data and rebuild cleanly.
+          if ! build_and_push; then
+            echo "origin/main moved; refreshing and rebuilding cleanly..."
+            git fetch -q origin main
+            git reset --hard -q origin/main
+            build_and_push
+          fi

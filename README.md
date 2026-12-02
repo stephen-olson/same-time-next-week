@@ -20,10 +20,10 @@ Things to do with people in Durham, Raleigh, and Chapel Hill & Carrboro, NC: jam
 ## Build
 
 ```bash
-python3 -I build.py
+python3 -I build.py --lint
 ```
 
-The site address and form links come from `config.json`.
+The site address and form links come from `config.json`. Pass `--lint` to check for stale copy, missing map pins, expired listings, or duplicates.
 
 ## How it stays up to date
 
@@ -32,7 +32,7 @@ Every day at about 5am Eastern, a GitHub Action rebuilds the site from `data/eve
 Every week:
 
 1. Monday evening (20:17 UTC, with a backup at 05:17 UTC Tuesday), a GitHub Action saves the date and time lines from each organizer page on the `snapshots` branch.
-2. Tuesday at about 15:00 UTC (10am Eastern), right after the owner's weekly Claude usage resets, a scheduled Claude Code cloud session follows `UPDATE.md`. It checks every listing against those page copies and web search, puts anything it can't confirm on hold, rebuilds the site and publishes it.
+2. Tuesday at about 15:00 UTC (10am Eastern), right after the owner's weekly Claude usage resets, a scheduled Claude Code cloud session follows `UPDATE.md`. It checks every listing against those page copies and web search, puts anything it can't confirm on hold, scouts fresh Triangle leads (including TikTok, Reddit, and local volunteer hubs) into `data/candidates.json`, rebuilds the site and publishes it.
 
 ## How listings work
 

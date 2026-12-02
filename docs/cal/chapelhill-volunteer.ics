@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Same Time Next Week: Chapel Hill & Carrboro volunteering
 X-WR-TIMEZONE:America/New_York
-X-WR-CALDESC:Social events in Durham\, Raleigh\, Chapel Hill and Carrboro\,
-  NC. Every listing is re-checked weekly.
+X-WR-CALDESC:Community events in Durham\, Raleigh\, Chapel Hill and Carrbor
+ o\, NC. Mostly weekly and monthly\, checked weekly.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T180000
 DTEND;TZID=America/New_York:20261130T193000
 SUMMARY:Evening food bagging · TABLE
@@ -46,7 +46,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T180000
 DTEND;TZID=America/New_York:20261207T193000
 SUMMARY:Evening food bagging · TABLE
@@ -64,7 +64,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T193000
 SUMMARY:Evening food bagging · TABLE
@@ -82,7 +82,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T193000
 SUMMARY:Evening food bagging · TABLE
@@ -100,7 +100,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T193000
 SUMMARY:Evening food bagging · TABLE
@@ -118,7 +118,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T193000
 SUMMARY:Evening food bagging · TABLE
@@ -136,7 +136,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T193000
 SUMMARY:Evening food bagging · TABLE
@@ -153,25 +153,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-midday-bagging-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T120000
-DTEND;TZID=America/New_York:20261124T143000
-SUMMARY:Midday fresh food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
- o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
- gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
- .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
- et started.\n\nBefore you go: Check for a holiday break in late December.\
- n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-midday-bagging-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T120000
 DTEND;TZID=America/New_York:20261125T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -188,7 +171,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T120000
 DTEND;TZID=America/New_York:20261201T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -205,7 +188,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T120000
 DTEND;TZID=America/New_York:20261202T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -222,7 +205,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T120000
 DTEND;TZID=America/New_York:20261203T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -239,7 +222,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T120000
 DTEND;TZID=America/New_York:20261208T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -256,7 +239,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T120000
 DTEND;TZID=America/New_York:20261209T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -273,7 +256,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T120000
 DTEND;TZID=America/New_York:20261210T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -290,7 +273,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -307,7 +290,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -324,7 +307,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -341,7 +324,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -358,7 +341,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T120000
 DTEND;TZID=America/New_York:20261223T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -375,7 +358,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -392,7 +375,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -409,7 +392,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -426,7 +409,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -443,7 +426,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -460,7 +443,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -476,8 +459,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
+UID:c-table-midday-bagging-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
 UID:c-town-food-distribution-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T093000
 DTEND;TZID=America/New_York:20261125T113000
 SUMMARY:Food distribution · Town of Chapel Hill
@@ -497,7 +497,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:c-town-food-distribution-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T093000
 DTEND;TZID=America/New_York:20261209T113000
 SUMMARY:Food distribution · Town of Chapel Hill
@@ -517,9 +517,29 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:c-town-food-distribution-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T093000
+DTEND;TZID=America/New_York:20270113T113000
 SUMMARY:Food distribution · Town of Chapel Hill
 LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
  , Chapel Hill\, NC 27514

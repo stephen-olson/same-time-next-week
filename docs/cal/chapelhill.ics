@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Same Time Next Week: Chapel Hill & Carrboro
 X-WR-TIMEZONE:America/New_York
-X-WR-CALDESC:Social events in Durham\, Raleigh\, Chapel Hill and Carrboro\,
-  NC. Every listing is re-checked weekly.
+X-WR-CALDESC:Community events in Durham\, Raleigh\, Chapel Hill and Carrbor
+ o\, NC. Mostly weekly and monthly\, checked weekly.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d-contra-carrboro-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T193000
 DTEND;TZID=America/New_York:20261211T230000
 SUMMARY:Contra dance · Carrboro Century Center
@@ -39,8 +39,8 @@ DESCRIPTION:Triangle Country Dancers' flagship monthly contra with live mus
  rs.\n\nBeginner lesson at 7:30. The New Year's Eve dance (Contrazz!\, call
  er Barbara Groh) runs 8pm to midnight\, $18–40.\n\nHow to join: Just sho
  w up\; pay at the door\n\nBefore you go: January and February dates aren't
-  posted yet. The hall is about 12 miles from downtown Durham.\n\nhttps://w
- ww.tcdancers.org/new-events\n\nListed on Same Time Next Week.
+  posted yet.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Tim
+ e Next Week.
 URL:https://www.tcdancers.org/new-events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
@@ -48,7 +48,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-contra-carrboro-20261231@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Contra dance · Carrboro Century Center
@@ -59,8 +59,8 @@ DESCRIPTION:Triangle Country Dancers' flagship monthly contra with live mus
  rs.\n\nBeginner lesson at 7:30. The New Year's Eve dance (Contrazz!\, call
  er Barbara Groh) runs 8pm to midnight\, $18–40.\n\nHow to join: Just sho
  w up\; pay at the door\n\nBefore you go: January and February dates aren't
-  posted yet. The hall is about 12 miles from downtown Durham.\n\nhttps://w
- ww.tcdancers.org/new-events\n\nListed on Same Time Next Week.
+  posted yet.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Tim
+ e Next Week.
 URL:https://www.tcdancers.org/new-events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
@@ -68,7 +68,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-contra-carrboro-2-20261205@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T190000
 DTEND;TZID=America/New_York:20261205T223000
 SUMMARY:Contra dance\, Saturday · Carrboro Century Center
@@ -86,7 +86,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-swing-dance-20270116@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Swing dance party · Carrboro Century Center
@@ -97,10 +97,9 @@ DESCRIPTION:The Triangle Swing Dance Society's monthly live-band swing danc
  pm (included)\; live band 8-11pm. Optional $5 'Beyond the Basics' lesson a
  t 6:45pm. Only Jan 16 is posted so far.\n\nHow to join: Buy tickets on the
   Triangle Swing Dance Society website (on sale about 2 weeks before) or at
-  the door\n\nBefore you go: Only Nov 21 is posted so far. Dances are rough
- ly monthly\, often on the 3rd Saturday\, so check for December through Feb
- ruary dates.\n\nhttps://triangleswingdancesociety.squarespace.com/events\n
- \nListed on Same Time Next Week.
+  the door\n\nBefore you go: Dances are roughly monthly\, often on the 3rd 
+ Saturday\; check for upcoming dates.\n\nhttps://triangleswingdancesociety.
+ squarespace.com/events\n\nListed on Same Time Next Week.
 URL:https://triangleswingdancesociety.squarespace.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
@@ -108,7 +107,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bird-club-meeting-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T190000
 DTEND;TZID=America/New_York:20261203T210000
 SUMMARY:Bird club meeting · NC Botanical Garden
@@ -126,7 +125,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Old Mason Farm Rd, Cha
 END:VEVENT
 BEGIN:VEVENT
 UID:d-bird-club-meeting-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Bird club meeting · NC Botanical Garden
@@ -144,7 +143,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Old Mason Farm Rd, Cha
 END:VEVENT
 BEGIN:VEVENT
 UID:c-waltz-sunday-20261213@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T151500
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Waltz Sunday · United Church of Chapel Hill
@@ -161,7 +160,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1321 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-waltz-sunday-20270110@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T151500
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:Waltz Sunday · United Church of Chapel Hill
@@ -178,7 +177,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1321 Martin Luther King Jr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -195,7 +194,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -212,7 +211,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -229,7 +228,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -246,7 +245,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -263,7 +262,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -280,7 +279,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-craft-night-steel-string-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Craft night · Steel String Brewery
@@ -296,8 +295,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  0212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
+UID:c-craft-night-steel-string-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Craft night · Steel String Brewery
+LOCATION:Steel String Brewery\, 106A S Greensboro St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly craft night at a Carrboro taproom. Bring knitting\, croc
+ het or any hand project and sit with other crafters.\n\nEvery Wednesday at
+  the taproom\n\nHow to join: Just show up with a project\n\nBefore you go:
+  Check holiday schedule\n\nhttps://steelstringbrewery.com/calendar/\n\nLis
+ ted on Same Time Next Week.
+URL:https://steelstringbrewery.com/calendar/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
+ boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
+ 0212,-79.072342
+END:VEVENT
+BEGIN:VEVENT
 UID:c-chime-in-open-mic-20261127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261127T190000
 DTEND;TZID=America/New_York:20261127T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -314,7 +330,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -331,7 +347,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:The Chime In poetry open mic · Lanza's Cafe
@@ -347,26 +363,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
  79.079677
 END:VEVENT
 BEGIN:VEVENT
-UID:c-carrboro-run-club-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T183300
-DTEND;TZID=America/New_York:20261124T193300
-SUMMARY:Carrboro Run Club · Dingo Dog Brewing
-LOCATION:Dingo Dog Brewing\, 410 N Greensboro St\, Suite 150\, Carrboro\, N
- C 27510
-DESCRIPTION:Weekly run or walk from a Carrboro taproom with route options f
- rom 1.5 to 5 miles. A regular crowd and a post-run pint make it easy to me
- et people.\n\nEvery Tuesday\; 1.5\, 3\, 4 and 5 mile routes\n\nHow to join
- : Just show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.din
- godogbrewing.com/events\n\nListed on Same Time Next Week.
-URL:https://www.dingodogbrewing.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
-  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing":ge
- o:35.913893,-79.072155
-END:VEVENT
-BEGIN:VEVENT
 UID:c-carrboro-run-club-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T183300
 DTEND;TZID=America/New_York:20261201T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -384,7 +382,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T183300
 DTEND;TZID=America/New_York:20261208T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -402,7 +400,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T183300
 DTEND;TZID=America/New_York:20261215T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -420,7 +418,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T183300
 DTEND;TZID=America/New_York:20261222T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -438,7 +436,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T183300
 DTEND;TZID=America/New_York:20261229T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -456,7 +454,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T183300
 DTEND;TZID=America/New_York:20270105T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -474,7 +472,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-carrboro-run-club-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T183300
 DTEND;TZID=America/New_York:20270112T193300
 SUMMARY:Carrboro Run Club · Dingo Dog Brewing
@@ -492,7 +490,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T183000
 DTEND;TZID=America/New_York:20261203T193000
 SUMMARY:Run club · Steel String Brewery
@@ -509,7 +507,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T193000
 SUMMARY:Run club · Steel String Brewery
@@ -526,7 +524,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Run club · Steel String Brewery
@@ -543,7 +541,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-run-club-steel-string-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T183000
 DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Run club · Steel String Brewery
@@ -560,7 +558,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-forest-ecology-hike-20261127@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261127T090000
 DTEND;TZID=America/New_York:20261127T113000
 SUMMARY:Fall forest ecology hike · Johnston Mill Preserve
@@ -578,7 +576,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6001 Turkey Farm Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-speed-hike-20261128@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261128T090000
 DTEND;TZID=America/New_York:20261128T110000
 SUMMARY:Speed hike · Johnston Mill Preserve
@@ -596,7 +594,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2713 Mt Sinai Rd, Chapel H
 END:VEVENT
 BEGIN:VEVENT
 UID:c-stardusters-ballroom-20261212@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T223000
 SUMMARY:Ballroom dance with lesson · Carrboro Century Center
@@ -614,7 +612,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
 END:VEVENT
 BEGIN:VEVENT
 UID:c-stardusters-ballroom-20270109@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:Ballroom dance with lesson · Carrboro Century Center
@@ -631,24 +629,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  91036,-79.0722
 END:VEVENT
 BEGIN:VEVENT
-UID:c-go-night-lanza-s-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T173000
-DTEND;TZID=America/New_York:20261124T200000
-SUMMARY:Go games · Lanza's Cafe
-LOCATION:Lanza's Cafe\, 601 W Main St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly casual Go games with the Triangle Go Group at a Carrboro
-  cafe. All playing levels are welcome\, so beginners can find a partner.\n
- \nEvery Tuesday\; all levels\, beginners welcome\n\nHow to join: Just show
-  up\n\nBefore you go: Check holiday schedule\n\nhttps://trianglegoclub.org
- /games.htm\n\nListed on Same Time Next Week.
-URL:https://trianglegoclub.org/games.htm
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
- C 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-79.079677
-END:VEVENT
-BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T173000
 DTEND;TZID=America/New_York:20261201T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -664,7 +646,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T173000
 DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -680,7 +662,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T173000
 DTEND;TZID=America/New_York:20261215T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -696,7 +678,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -712,7 +694,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -728,7 +710,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -744,7 +726,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-go-night-lanza-s-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T200000
 SUMMARY:Go games · Lanza's Cafe
@@ -760,7 +742,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
 END:VEVENT
 BEGIN:VEVENT
 UID:c-speed-jigsaw-puzzling-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T203000
 SUMMARY:Speed jigsaw puzzling · Steel String Brewery Taproom
@@ -768,10 +750,10 @@ LOCATION:Steel String Brewery Taproom\, 106A S Greensboro St\, Carrboro\, N
  C 27510
 DESCRIPTION:Teams of up to four race to finish a new puzzle each month. Sol
  o players can buy a pairing ticket and get matched with an open team.\n\n3
- rd Thursdays\; tickets are limited (Nov 19 is sold out)\n\nHow to join: Bu
- y a team or solo puzzle pairing ticket on the event page\n\nBefore you go:
-  Check holiday schedule\n\nhttps://steelstringbrewery.com/events/speed-jig
- saw-puzzling/\n\nListed on Same Time Next Week.
+ rd Thursdays\; tickets are limited\, so book ahead.\n\nHow to join: Buy a 
+ team or solo puzzle pairing ticket on the event page\n\nBefore you go: Che
+ ck holiday schedule\n\nhttps://steelstringbrewery.com/events/speed-jigsaw-
+ puzzling/\n\nListed on Same Time Next Week.
 URL:https://steelstringbrewery.com/events/speed-jigsaw-puzzling/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery Taproom":g
@@ -779,7 +761,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -798,7 +780,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -817,7 +799,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -836,7 +818,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -855,7 +837,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -874,7 +856,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -893,7 +875,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-wed-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T213000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -911,8 +893,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  lassroom 2)":geo:35.963842,-79.040644
 END:VEVENT
 BEGIN:VEVENT
+UID:c-intl-folk-dance-wed-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T213000
+SUMMARY:International folk dancing · Carol Woods Fitness Center
+LOCATION:Carol Woods Fitness Center (Classroom 2)\, 750 Weaver Dairy Rd\, C
+ hapel Hill\, NC 27514
+DESCRIPTION:Weekly circle\, line and set dancing from the Balkans\, Greece\
+ , British Isles and more. No partner or experience needed\, and the group 
+ has met since 1964.\n\nEvery Wednesday\; easy dances first\, new dance tau
+ ght at 8\n\nHow to join: Just show up\n\nBefore you go: Check holiday sche
+ dule\n\nhttps://www.trianglefolkdancers.org/home/dchifd\n\nListed on Same 
+ Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/dchifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
+ l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
+ lassroom 2)":geo:35.963842,-79.040644
+END:VEVENT
+BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T190000
 DTEND;TZID=America/New_York:20261130T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -930,7 +931,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T190000
 DTEND;TZID=America/New_York:20261207T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -948,7 +949,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -966,7 +967,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T190000
 DTEND;TZID=America/New_York:20261221T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -984,7 +985,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1002,7 +1003,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1020,7 +1021,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
@@ -1038,7 +1039,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T190000
 DTEND;TZID=America/New_York:20261203T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1056,7 +1057,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T190000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1074,7 +1075,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1092,7 +1093,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-beginner-folk-dance-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Beginner folk dance class · Carol Woods Fitness Center
@@ -1110,7 +1111,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261204@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261204T110000
 DTEND;TZID=America/New_York:20261204T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1118,15 +1119,17 @@ LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516
 DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
   all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Nov 20\, Nov 27\, Dec 25\, Jan 1\n\nHow to join: Sign up at t
- he front desk when you arrive\n\nBefore you go: Check holiday schedule\n\n
- https://sites.google.com/view/seymourfolkdance/home\n\nListed on Same Time
-  Next Week.
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
 URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261211@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T110000
 DTEND;TZID=America/New_York:20261211T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1134,15 +1137,17 @@ LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516
 DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
   all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Nov 20\, Nov 27\, Dec 25\, Jan 1\n\nHow to join: Sign up at t
- he front desk when you arrive\n\nBefore you go: Check holiday schedule\n\n
- https://sites.google.com/view/seymourfolkdance/home\n\nListed on Same Time
-  Next Week.
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
 URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261218@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261218T110000
 DTEND;TZID=America/New_York:20261218T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1150,15 +1155,17 @@ LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516
 DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
   all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Nov 20\, Nov 27\, Dec 25\, Jan 1\n\nHow to join: Sign up at t
- he front desk when you arrive\n\nBefore you go: Check holiday schedule\n\n
- https://sites.google.com/view/seymourfolkdance/home\n\nListed on Same Time
-  Next Week.
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
 URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20270108@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T130000
 SUMMARY:Daytime folk dancing · Seymour Center
@@ -1166,33 +1173,17 @@ LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516
 DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
   all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Nov 20\, Nov 27\, Dec 25\, Jan 1\n\nHow to join: Sign up at t
- he front desk when you arrive\n\nBefore you go: Check holiday schedule\n\n
- https://sites.google.com/view/seymourfolkdance/home\n\nListed on Same Time
-  Next Week.
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
 URL:https://sites.google.com/view/seymourfolkdance/home
-END:VEVENT
-BEGIN:VEVENT
-UID:c-trivia-steel-string-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T200000
-DTEND;TZID=America/New_York:20261124T220000
-SUMMARY:Trivia · Steel String Brewery
-LOCATION:Steel String Brewery Taproom\, 106A S Greensboro St\, Carrboro\, N
- C 27510
-DESCRIPTION:Weekly live-hosted trivia at a Carrboro brewery taproom. Teams 
- of up to six play for prizes\, including best team name.\n\nEvery Tuesday\
- ; hosts alternate weeks\n\nHow to join: Just show up\n\nBefore you go: Che
- ck holiday schedule\n\nhttps://steelstringbrewery.com/events/trivia-night\
- n\nListed on Same Time Next Week.
-URL:https://steelstringbrewery.com/events/trivia-night
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
- boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery Taproom":g
- eo:35.910212,-79.072342
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T200000
 DTEND;TZID=America/New_York:20261201T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1210,7 +1201,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T200000
 DTEND;TZID=America/New_York:20261208T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1228,7 +1219,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T200000
 DTEND;TZID=America/New_York:20261215T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1246,7 +1237,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T200000
 DTEND;TZID=America/New_York:20261222T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1264,7 +1255,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1282,7 +1273,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T200000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1300,7 +1291,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-steel-string-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T200000
 DTEND;TZID=America/New_York:20270112T220000
 SUMMARY:Trivia · Steel String Brewery
@@ -1318,7 +1309,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T190000
 DTEND;TZID=America/New_York:20261125T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1337,7 +1328,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T190000
 DTEND;TZID=America/New_York:20261202T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1356,7 +1347,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T190000
 DTEND;TZID=America/New_York:20261209T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1375,7 +1366,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1394,7 +1385,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1413,7 +1404,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1432,7 +1423,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
 END:VEVENT
 BEGIN:VEVENT
 UID:c-trivia-haw-river-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T210000
 SUMMARY:Trivia · Haw River Tap & Table
@@ -1450,8 +1441,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
  910643,-79.06902
 END:VEVENT
 BEGIN:VEVENT
+UID:c-trivia-haw-river-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T210000
+SUMMARY:Trivia · Haw River Tap & Table
+LOCATION:Haw River Tap & Table\, 300 E Main St\, Unit C\, Carrboro\, NC 275
+ 10
+DESCRIPTION:Weekly live-hosted trivia at a Carrboro taproom and kitchen. Fr
+ ee to play\, with prizes for winning teams.\n\nEvery Wednesday\; hosted by
+  Hammered Trivia\n\nHow to join: Just show up\n\nBefore you go: Check holi
+ day schedule. No dated trivia post seen yet\; confirm the weekly night is 
+ still running.\n\nhttps://haw-river-carrboro.squarespace.com/calendar\n\nL
+ isted on Same Time Next Week.
+URL:https://haw-river-carrboro.squarespace.com/calendar
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
+ rboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Haw River Tap & Table":geo:35.
+ 910643,-79.06902
+END:VEVENT
+BEGIN:VEVENT
 UID:c-table-evening-bagging-20261130@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T180000
 DTEND;TZID=America/New_York:20261130T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1469,7 +1479,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261207@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261207T180000
 DTEND;TZID=America/New_York:20261207T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1487,7 +1497,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261214@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1505,7 +1515,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261221@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1523,7 +1533,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20261228@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1541,7 +1551,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20270104@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270104T180000
 DTEND;TZID=America/New_York:20270104T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1559,7 +1569,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-evening-bagging-20270111@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T193000
 SUMMARY:Evening food bagging · TABLE
@@ -1576,25 +1586,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-midday-bagging-20261124@same-time-next-week
-DTSTAMP:20261201T172050Z
-DTSTART;TZID=America/New_York:20261124T120000
-DTEND;TZID=America/New_York:20261124T143000
-SUMMARY:Midday fresh food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
- o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
- gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
- .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
- et started.\n\nBefore you go: Check for a holiday break in late December.\
- n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-midday-bagging-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T120000
 DTEND;TZID=America/New_York:20261125T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1611,7 +1604,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261201@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T120000
 DTEND;TZID=America/New_York:20261201T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1628,7 +1621,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261202@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T120000
 DTEND;TZID=America/New_York:20261202T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1645,7 +1638,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261203@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T120000
 DTEND;TZID=America/New_York:20261203T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1662,7 +1655,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261208@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261208T120000
 DTEND;TZID=America/New_York:20261208T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1679,7 +1672,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T120000
 DTEND;TZID=America/New_York:20261209T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1696,7 +1689,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261210@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T120000
 DTEND;TZID=America/New_York:20261210T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1713,7 +1706,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261215@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1730,7 +1723,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261216@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261216T120000
 DTEND;TZID=America/New_York:20261216T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1747,7 +1740,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261217@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261217T120000
 DTEND;TZID=America/New_York:20261217T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1764,7 +1757,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261222@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1781,7 +1774,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T120000
 DTEND;TZID=America/New_York:20261223T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1798,7 +1791,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261229@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1815,7 +1808,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20261230@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1832,7 +1825,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270105@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1849,7 +1842,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270106@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1866,7 +1859,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270107@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1883,7 +1876,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
 END:VEVENT
 BEGIN:VEVENT
 UID:c-table-midday-bagging-20270112@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T143000
 SUMMARY:Midday fresh food bagging · TABLE
@@ -1899,8 +1892,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
+UID:c-table-midday-bagging-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
 UID:c-town-food-distribution-20261125@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261125T093000
 DTEND;TZID=America/New_York:20261125T113000
 SUMMARY:Food distribution · Town of Chapel Hill
@@ -1920,7 +1930,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:c-town-food-distribution-20261209@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261209T093000
 DTEND;TZID=America/New_York:20261209T113000
 SUMMARY:Food distribution · Town of Chapel Hill
@@ -1940,9 +1950,29 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:c-town-food-distribution-20261223@same-time-next-week
-DTSTAMP:20261201T172050Z
+DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261223T093000
 DTEND;TZID=America/New_York:20261223T113000
+SUMMARY:Food distribution · Town of Chapel Hill
+LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
+ , Chapel Hill\, NC 27514
+DESCRIPTION:Help the Town hand out free groceries to residents at a drive-t
+ hrough distribution\, twice a month.\n\nDistribution starts at 9:30 AM\; y
+ our sign-up slot gives the arrival time\n\nHow to join: Sign up for a date
+  through the Town's SignUpGenius link on the Food Distribution page. Quest
+ ions: jthompson@townofchapelhill.org.\n\nBefore you go: No end time is pub
+ lished. Check the Town calendar for cancellations.\n\nhttps://www.chapelhi
+ llnc.gov/Town-Services/Food-Distribution\n\nListed on Same Time Next Week.
+URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
+ ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
+ f Chapel Hill)":geo:35.970336,-79.071107
+END:VEVENT
+BEGIN:VEVENT
+UID:c-town-food-distribution-20270113@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270113T093000
+DTEND;TZID=America/New_York:20270113T113000
 SUMMARY:Food distribution · Town of Chapel Hill
 LOCATION:Eubanks Park-and-Ride Lot (Town of Chapel Hill)\, 2000 Eubanks Rd\
  , Chapel Hill\, NC 27514

@@ -8,14 +8,15 @@ Writes to --out (default: docs/):
 
 Date rules:
   - "confirmed" events show only the dates in their "dates" list.
-  - "regular" events show their weekly/monthly pattern from a month ago until
-    HORIZON_DAYS after the build date (skipping major holidays), plus any
-    posted "dates". If the weekly check stops running, listings run out
-    instead of going stale.
+  - "regular" events show their weekly/monthly pattern through HORIZON_DAYS
+    after the build date (skipping major holidays), plus any posted "dates".
+    If the weekly check stops running, listings run out instead of going stale.
+  - Calendar feeds keep a 7-day trailing window so subscribed apps don't drop
+    yesterday's events abruptly; the web page ships upcoming dates only.
 
 Usage:
   python3 -I build.py [--today YYYY-MM-DD] [--out DIR] [--site-url URL]
-                      [--report-url URL] [--preview FILE]
+                      [--report-url URL] [--preview FILE] [--lint]
 """
 import argparse
 import datetime as dt
@@ -24,15 +25,22 @@ import json
 import re
 import struct
 import zlib
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 HORIZON_DAYS = 42
-PAST_DAYS = 31
+ICS_PAST_DAYS = 7
 DAYS = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MON_FULL = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+]
 CATEGORIES = {"music", "dance", "art", "fitness", "trivia", "games", "comedy", "books", "learning", "social", "volunteer"}
+VTYPES = {"animals", "food", "outdoors", "building", "kids", "other"}
+PGROUPS = {"volunteer", "classes", "groups", "sports"}
 FEEDS = {
     "durham": ("Same Time Next Week: Durham", lambda e: e["city"] == "durham"),
     "raleigh": ("Same Time Next Week: Raleigh", lambda e: e["city"] == "raleigh"),
@@ -42,6 +50,7 @@ FEEDS = {
     "raleigh-volunteer": ("Same Time Next Week: Raleigh volunteering", lambda e: e["city"] == "raleigh" and e.get("philanthropy")),
     "chapelhill-volunteer": ("Same Time Next Week: Chapel Hill & Carrboro volunteering",
                              lambda e: e["city"] == "chapelhill" and e.get("philanthropy")),
+    "all-volunteer": ("Same Time Next Week: Triangle volunteering", lambda e: bool(e.get("philanthropy"))),
 }
 CITIES = ("durham", "raleigh", "chapelhill")  # chapelhill = Chapel Hill & Carrboro
 VTIMEZONE = [
@@ -76,6 +85,7 @@ def holidays(years):
         out[nth_weekday(y, 1, 0, 3)] = ("MLK Day", False)
         out[nth_weekday(y, 2, 0, 3)] = ("Presidents' Day", False)
         out[nth_weekday(y, 5, 0, -1)] = ("Memorial Day", False)
+        out[dt.date(y, 6, 19)] = ("Juneteenth", False)
         out[dt.date(y, 7, 4)] = ("Independence Day", True)
         out[nth_weekday(y, 9, 0, 1)] = ("Labor Day", False)
         tg = nth_weekday(y, 11, 3, 4)
@@ -113,10 +123,10 @@ def pattern_dates(rec, start, end):
     return sorted(out)
 
 
-def occurrences(e, today, hol):
+def occurrences(e, today, hol, past_days=0):
     if e.get("kind") == "program":
         return []
-    lo = today - dt.timedelta(days=PAST_DAYS)
+    lo = today - dt.timedelta(days=past_days)
     out = {d(x) for x in e.get("dates", []) if d(x) >= lo}
     rec = e.get("recurrence")
     if e.get("tier") == "regular" and rec:
@@ -189,6 +199,13 @@ def cost_info(c):
     return False, s
 
 
+def _check_date(val, label, where):
+    try:
+        d(val)
+    except Exception as exc:
+        raise AssertionError(f"bad ISO date for {label} ({val!r}): {where}") from exc
+
+
 def validate(events):
     seen = set()
     for e in events:
@@ -199,14 +216,38 @@ def validate(events):
         assert e.get("city") in CITIES, f"bad city: {where}"
         assert e.get("kind") in ("event", "program"), f"bad kind: {where}"
         assert e.get("category") in CATEGORIES, f"bad category: {where}"
+        assert (e["category"] == "volunteer") == bool(e.get("philanthropy")), f"volunteer/philanthropy mismatch: {where}"
         assert e.get("title"), f"missing title: {where}"
+        if e.get("vtype") is not None:
+            assert e["vtype"] in VTYPES, f"bad vtype: {where}"
+        if e.get("pgroup") is not None:
+            assert e["pgroup"] in PGROUPS, f"bad pgroup: {where}"
         if e["kind"] == "event":
             assert e.get("entry") in ("show", "signup"), f"bad entry: {where}"
             assert e.get("tier") in ("confirmed", "regular"), f"bad tier: {where}"
             if e["tier"] == "regular":
-                assert e.get("recurrence", {}).get("type") in ("weekly", "monthly"), f"regular needs a pattern: {where}"
+                rec = e.get("recurrence") or {}
+                assert rec.get("type") in ("weekly", "monthly"), f"regular needs a pattern: {where}"
+                if rec["type"] == "weekly":
+                    assert rec.get("days"), f"weekly recurrence needs days: {where}"
+                    for wd in rec["days"]:
+                        assert wd[:3].lower() in DAYS, f"bad weekday {wd!r}: {where}"
+                else:
+                    wds = as_list(rec.get("day", rec.get("days")))
+                    assert wds and all(isinstance(w, str) and w[:3].lower() in DAYS for w in wds), f"bad monthly day: {where}"
+                    nths = as_list(rec.get("nth"))
+                    assert nths and all(isinstance(n, int) and (n == -1 or 1 <= n <= 5) for n in nths), f"bad monthly nth: {where}"
+                for k in ("from", "until"):
+                    if rec.get(k):
+                        _check_date(rec[k], f"recurrence.{k}", where)
             else:
                 assert e.get("dates"), f"confirmed needs dates: {where}"
+        for k in ("dates", "except"):
+            for x in e.get(k) or []:
+                _check_date(x, k, where)
+        for k in ("lastChecked", "holdSince"):
+            if e.get(k):
+                _check_date(e[k], k, where)
         for k in ("start", "end"):
             if e.get(k):
                 assert re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", e[k]), f"bad {k}: {where}"
@@ -216,6 +257,52 @@ def validate(events):
             g = e["geo"]
             assert (isinstance(g, list) and len(g) == 2 and all(isinstance(x, (int, float)) for x in g)
                     and 33 < g[0] < 37 and -85 < g[1] < -75), f"bad geo (want [lat, lon] in NC): {where}"
+
+
+def lint_events(events, today, hol):
+    """Return non-fatal data hygiene warnings for the weekly review."""
+    warnings = []
+    # Build a regex for dates in the 2 months prior to today (likely stale copy).
+    prev_months = []
+    y, m = today.year, today.month
+    for _ in range(2):
+        m -= 1
+        if m == 0:
+            y, m = y - 1, 12
+        prev_months.append(MON[m - 1])
+        prev_months.append(MON_FULL[m - 1])
+    stale_re = re.compile(r"\b(?:" + "|".join(prev_months) + r")\.?\s+\d{1,2}\b", re.I)
+
+    by_slot = defaultdict(list)
+    for e in events:
+        eid = e["id"]
+        if e.get("hold"):
+            hs = e.get("holdSince")
+            if hs and (today - d(hs)).days >= 56:
+                warnings.append(f"held 8+ weeks (consider deleting): {eid} (since {hs})")
+            continue
+        lc = e.get("lastChecked")
+        if lc and (today - d(lc)).days > 14:
+            warnings.append(f"stale lastChecked ({(today - d(lc)).days}d): {eid} ({lc})")
+        if e.get("address") and not e.get("geo") and not e.get("noMap"):
+            warnings.append(f"missing geo pin: {eid} ({e['address']})")
+        for field in ("title", "description", "firstTime", "timeNote", "howToJoin", "verifyNote", "schedule"):
+            val = e.get(field) or ""
+            m_hit = stale_re.search(val)
+            if m_hit:
+                warnings.append(f"past-month date in {eid}.{field}: {m_hit.group(0)!r}")
+        if e["kind"] == "event":
+            occ = occurrences(e, today, hol, past_days=0)
+            if not occ:
+                warnings.append(f"no upcoming dates: {eid} ({e['title']})")
+            addr = (e.get("address") or "").split(",")[0].strip().lower()
+            if addr and e.get("start"):
+                for day in occ[:4]:
+                    by_slot[(day.isoformat(), addr, e["start"], e["title"].split(" · ")[0].lower())].append(eid)
+    for slot, ids in by_slot.items():
+        if len(ids) > 1:
+            warnings.append(f"possible duplicate on {slot[0]} at {slot[2]}: {', '.join(ids)}")
+    return warnings
 
 
 # ---------- calendar feeds ----------
@@ -253,7 +340,6 @@ def travel_lines(e, alerts=True):
     return lines
 
 
-
 def ics_esc(s):
     return str(s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
@@ -273,12 +359,20 @@ def fold(line):
 
 def plus_two(t):
     h, m = map(int, t.split(":"))
-    return f"{min(h + 2, 23):02d}:{m:02d}"
+    return f"{(h + 2) % 24:02d}:{m:02d}"
 
 
-def vevent(e, day, stamp):
+def event_stamp(e, today):
+    """Deterministic RFC 5545 DTSTAMP from lastChecked so unchanged events don't churn git diffs."""
+    checked = e.get("lastChecked")
+    if checked:
+        return checked.replace("-", "") + "T120000Z"
+    return today.strftime("%Y%m%dT000000Z")
+
+
+def vevent(e, day, today):
     ds = day.strftime("%Y%m%d")
-    lines = ["BEGIN:VEVENT", f"UID:{e['id']}-{ds}@same-time-next-week", f"DTSTAMP:{stamp}"]
+    lines = ["BEGIN:VEVENT", f"UID:{e['id']}-{ds}@same-time-next-week", f"DTSTAMP:{event_stamp(e, today)}"]
     if e.get("start"):
         end = e.get("end") or plus_two(e["start"])
         end_day = day + dt.timedelta(days=1) if end <= e["start"] else day
@@ -302,20 +396,18 @@ def vevent(e, day, stamp):
     return lines
 
 
-def write_feeds(events, out, today, stamp):
+def write_feeds(events, out, today):
     (out / "cal").mkdir(parents=True, exist_ok=True)
-    since = today - dt.timedelta(days=7)
     for name, (title, keep) in FEEDS.items():
         lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Same Time Next Week//EN", "CALSCALE:GREGORIAN",
                  "METHOD:PUBLISH", f"X-WR-CALNAME:{ics_esc(title)}", "X-WR-TIMEZONE:America/New_York",
-                 "X-WR-CALDESC:Social events in Durham\\, Raleigh\\, Chapel Hill and Carrboro\\, NC. Every listing is re-checked weekly.",
+                 "X-WR-CALDESC:Community events in Durham\\, Raleigh\\, Chapel Hill and Carrboro\\, NC. Mostly weekly and monthly\\, checked weekly.",
                  "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"] + VTIMEZONE
         for e in events:
             if e["kind"] != "event" or not keep(e):
                 continue
-            for x in e["_occ"]:
-                if x >= since:
-                    lines += vevent(e, x, stamp)
+            for x in e["_ics_occ"]:
+                lines += vevent(e, x, today)
         lines.append("END:VCALENDAR")
         (out / "cal" / f"{name}.ics").write_text("\r\n".join(fold(l) for l in lines) + "\r\n", encoding="utf-8")
 
@@ -323,22 +415,35 @@ def write_feeds(events, out, today, stamp):
 # ---------- icons ----------
 
 def png(size):
-    """App icon: a red pushpin holding a paper ticket on cork (drawn with anti-aliased shapes)."""
+    """App icon: a red pushpin holding a paper stub ticket on cork (anti-aliased shapes)."""
     s = size / 32.0
-    cork, paper, blue, tan, pin, hi = (213, 182, 139), (255, 253, 247), (32, 65, 154), (201, 188, 166), (210, 58, 44), (245, 154, 141)
+    cork = (213, 182, 139)
+    paper = (255, 253, 247)
+    stub = (242, 230, 209)
+    blue = (29, 59, 139)
+    tan = (196, 181, 156)
+    pin = (210, 58, 44)
+    hi = (246, 163, 150)
     # (kind, x, y, w-or-radius, h, corner radius, colour) in a 32-unit box
-    shapes = [("rect", 0, 0, 32, 32, 8, cork), ("rect", 8, 10, 16, 16, 1.5, paper), ("rect", 11, 16, 10, 2, 1, blue),
-              ("rect", 11, 20, 7, 2, 1, tan), ("circle", 16, 10, 3.6, 0, 0, pin), ("circle", 14.9, 8.9, 1.2, 0, 0, hi)]
+    shapes = [
+        ("rect", 0, 0, 32, 32, 8, cork),
+        ("rect", 5, 10, 22, 16, 2, paper),
+        ("rect", 21.5, 10, 5.5, 16, 1.8, stub),
+        ("rect", 8, 15.2, 10.5, 2.2, 1.1, blue),
+        ("rect", 8, 19.6, 7.8, 2.0, 1.0, tan),
+        ("circle", 16, 9.6, 3.8, 0, 0, pin),
+        ("circle", 14.8, 8.4, 1.25, 0, 0, hi),
+    ]
 
     def cover(sh, px, py):
         kind, x, y, w, h, r, _ = sh
         if kind == "circle":
-            d = ((px - x * s) ** 2 + (py - y * s) ** 2) ** 0.5 - w * s
+            dist = ((px - x * s) ** 2 + (py - y * s) ** 2) ** 0.5 - w * s
         else:
             cx, cy, bx, by, rr = (x + w / 2) * s, (y + h / 2) * s, w / 2 * s, h / 2 * s, r * s
             qx, qy = abs(px - cx) - bx + rr, abs(py - cy) - by + rr
-            d = (max(qx, 0) ** 2 + max(qy, 0) ** 2) ** 0.5 + min(max(qx, qy), 0) - rr
-        return max(0.0, min(1.0, 0.5 - d))
+            dist = (max(qx, 0) ** 2 + max(qy, 0) ** 2) ** 0.5 + min(max(qx, qy), 0) - rr
+        return max(0.0, min(1.0, 0.5 - dist))
 
     rows = []
     for yy in range(size):
@@ -361,10 +466,55 @@ def png(size):
             + chunk(b"IDAT", raw) + chunk(b"IEND", b""))
 
 
-ICON_SVG = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#D5B68B"/>'
-            '<rect x="8" y="10" width="16" height="16" rx="1.5" fill="#FFFDF7"/><rect x="11" y="16" width="10" height="2" rx="1" fill="#20419A"/>'
-            '<rect x="11" y="20" width="7" height="2" rx="1" fill="#C9BCA6"/><circle cx="16" cy="10" r="3.6" fill="#D23A2C"/>'
-            '<circle cx="14.9" cy="8.9" r="1.2" fill="#F59A8D"/></svg>')
+ICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
+    '<rect width="32" height="32" rx="8" fill="#D5B68B"/>'
+    '<rect x="5" y="10" width="22" height="16" rx="2" fill="#FFFDF7"/>'
+    '<path d="M21.5 10H25a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3.5Z" fill="#F2E6D1"/>'
+    '<line x1="21.5" y1="12.5" x2="21.5" y2="23.5" stroke="#C5B191" stroke-width="1.2" stroke-dasharray="1.8 1.8"/>'
+    '<rect x="8" y="15.2" width="10.5" height="2.2" rx="1.1" fill="#1D3B8B"/>'
+    '<rect x="8" y="19.6" width="7.8" height="2" rx="1" fill="#C4B59C"/>'
+    '<circle cx="16" cy="9.6" r="3.8" fill="#D23A2C"/>'
+    '<circle cx="14.8" cy="8.4" r="1.25" fill="#F6A396"/>'
+    '</svg>'
+)
+
+
+def structured_data_json(client, today, site_url):
+    """Compact Schema.org WebSite + upcoming 7-day Event JSON-LD for search indexing."""
+    cutoff = (today + dt.timedelta(days=7)).isoformat()
+    graph = [{
+        "@type": "WebSite",
+        "name": "Same Time Next Week",
+        "description": "Community events and volunteer shifts in Durham, Raleigh, and Chapel Hill & Carrboro, NC. Mostly weekly and monthly, checked weekly.",
+        **({"url": site_url} if site_url else {}),
+    }]
+    for e in client:
+        if e.get("kind") != "event":
+            continue
+        upcoming = [k for k in e.get("occ", []) if today.isoformat() <= k < cutoff]
+        if not upcoming:
+            continue
+        day = upcoming[0]
+        item = {
+            "@type": "Event",
+            "name": e["title"],
+            "startDate": f"{day}T{e['start']}:00" if e.get("start") else day,
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": {
+                "@type": "Place",
+                "name": e.get("venue") or e["title"],
+                **({"address": e["address"]} if e.get("address") else {}),
+            },
+        }
+        if e.get("description"):
+            item["description"] = e["description"]
+        if e.get("url"):
+            item["url"] = e["url"]
+        graph.append(item)
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -375,6 +525,7 @@ def main():
     ap.add_argument("--suggest-url", default="")
     ap.add_argument("--preview", default="")
     ap.add_argument("--template", default=str(ROOT / "template.html"), help="page design to build from (for trying alternate designs)")
+    ap.add_argument("--lint", action="store_true", help="print data quality warnings after building")
     args = ap.parse_args()
 
     today = d(args.today)
@@ -388,32 +539,32 @@ def main():
     counter = str(cfg.get("goatcounter") or "").strip().lower()
     if counter and not re.fullmatch(r"[a-z0-9-]+", counter):
         raise SystemExit(f"config.json: goatcounter should be just the site code (letters, numbers, dashes), not {counter!r}")
-    events = json.loads((ROOT / "data" / "events.json").read_text())["events"]
-    validate(events)
+    all_events = json.loads((ROOT / "data" / "events.json").read_text())["events"]
+    validate(all_events)
     hol = holidays(range(today.year - 1, today.year + 2))
-    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
-    held = [e for e in events if e.get("hold")]
-    events = [e for e in events if not e.get("hold")]
+    held = [e for e in all_events if e.get("hold")]
+    events = [e for e in all_events if not e.get("hold")]
     client = []
+    skip_fields = ("recurrence", "dates", "except", "schedule", "tier", "hold", "holdReason", "holdSince", "evidence", "solo")
     for e in events:
-        occ = occurrences(e, today, hol)
+        occ = occurrences(e, today, hol, past_days=0)
         e["_occ"] = occ
+        e["_ics_occ"] = occurrences(e, today, hol, past_days=ICS_PAST_DAYS)
         if e["kind"] == "program" and e.get("pgroup") != "volunteer":
             continue  # join-first programs other than volunteer roles stay in the data but are not shown
-        free, short_cost = cost_info(e.get("cost"))
-        c = {k: v for k, v in e.items() if not k.startswith("_") and k not in
-             ("recurrence", "dates", "except", "schedule", "tier", "hold", "holdReason", "holdSince", "evidence")}
-        c.update(occ=[x.isoformat() for x in occ], rtext=rtext(e, occ, today), free=free, costShort=short_cost)
+        _, short_cost = cost_info(e.get("cost"))
+        c = {k: v for k, v in e.items() if not k.startswith("_") and k not in skip_fields}
+        c.update(occ=[x.isoformat() for x in occ], rtext=rtext(e, occ, today), costShort=short_cost)
         town = re.search(r"(?:^|,)\s*([A-Za-z .'-]+?),\s*NC\b", e.get("address") or "")
         if town and not re.search(r"durham|raleigh", town.group(1), re.I):
             c["area"] = town.group(1).strip()
         if e["kind"] == "event" and not occ:
-            continue  # nothing to show right now
+            continue  # nothing upcoming right now
         client.append(c)
 
-    lo, hi = today - dt.timedelta(days=PAST_DAYS), max([x for e in events for x in e["_occ"]] + [today])
-    hol_labels = {k.isoformat(): v[0] for k, v in hol.items() if lo <= k <= hi}
+    hi = max([x for e in events for x in e["_occ"]] + [today])
+    hol_labels = {k.isoformat(): v[0] for k, v in hol.items() if today <= k <= hi}
     data = {
         "generated": today.isoformat(),
         "horizonEnd": (today + dt.timedelta(days=HORIZON_DAYS)).isoformat(),
@@ -443,23 +594,25 @@ def main():
         '<meta name="apple-mobile-web-app-title" content="Same Time Next Week">\n'
         '<meta property="og:type" content="website">\n<meta property="og:site_name" content="Same Time Next Week">\n'
         '<meta property="og:title" content="Same Time Next Week: things to do with people in Durham, Raleigh and Chapel Hill">\n'
-        '<meta property="og:description" content="Jams, dances, run clubs, game nights and volunteer shifts, most of them weekly or monthly. Just show up, and keep coming back. Checked weekly.">\n'
+        '<meta property="og:description" content="Jams, dances, classes, run clubs, game nights and volunteer shifts, mostly weekly and monthly. Just show up, and keep coming back. Checked weekly.">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
     )
     card = ROOT / "assets" / "og-card.png"
-    card_version = hashlib.sha1(card.read_bytes()).hexdigest()[:8] if card.exists() else "1"  # new image, new link, so shared previews refresh
+    card_version = hashlib.sha1(card.read_bytes()).hexdigest()[:8] if card.exists() else "1"
     if site_url:
         extra_head += (f'<link rel="canonical" href="{site_url}">\n'
                        f'<meta property="og:url" content="{site_url}">\n'
                        f'<meta property="og:image" content="{site_url}og-card.png?v={card_version}">\n'
+                       '<meta property="og:image:type" content="image/png">\n'
                        '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
                        '<meta property="og:image:alt" content="Same Time Next Week: things to do with people in Durham, Raleigh and Chapel Hill">\n')
+    extra_head += f'<script type="application/ld+json">{structured_data_json(client, today, site_url)}</script>\n'
     if counter:
         extra_head += (f'<script data-goatcounter="https://{counter}.goatcounter.com/count" '
                        'async src="https://gc.zgo.at/count.js"></script>\n')
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(f'<!doctype html>\n<html lang="en">\n<head>\n{extra_head}{head}</head>\n<body>\n{page(False)}</body>\n</html>\n')
-    write_feeds(events, out, today, stamp)
+    write_feeds(events, out, today)
     (out / "manifest.webmanifest").write_text(json.dumps({
         "name": "Same Time Next Week", "short_name": "Same Time", "start_url": "./", "display": "standalone",
         "background_color": "#D5B68B", "theme_color": "#D5B68B",
@@ -469,9 +622,18 @@ def main():
     }, indent=1))
     (out / "icon.svg").write_text(ICON_SVG)
     for size in (180, 512):
-        p = out / f"icon-{size}.png"
-        p.write_bytes(png(size))  # always redraw, so icon color changes reach the site
+        (out / f"icon-{size}.png").write_bytes(png(size))
     (out / ".nojekyll").write_text("")
+    if site_url:
+        base = site_url.rstrip("/") + "/"
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+        (out / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f'  <url><loc>{base}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>daily</changefreq></url>\n'
+            '</urlset>\n',
+            encoding="utf-8",
+        )
     for asset in sorted((ROOT / "assets").glob("*")) if (ROOT / "assets").is_dir() else []:
         (out / asset.name).write_bytes(asset.read_bytes())
     if args.preview:
@@ -481,6 +643,14 @@ def main():
     print(f"built {out} for {today}: {len(shown)} events with dates, "
           f"{sum(len(c['occ']) for c in shown)} dates, {sum(c['kind'] == 'program' for c in client)} programs, "
           f"{len(events) - len(client)} with no dates in range, {len(held)} on hold")
+    if args.lint:
+        warns = lint_events(all_events, today, hol)
+        if warns:
+            print(f"\nlint ({len(warns)} warnings):")
+            for w in warns:
+                print(f"  - {w}")
+        else:
+            print("\nlint: 0 warnings")
 
 
 if __name__ == "__main__":

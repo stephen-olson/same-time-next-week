@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stephen-olson.github.io/same-time-next-week/sitemap.xml
