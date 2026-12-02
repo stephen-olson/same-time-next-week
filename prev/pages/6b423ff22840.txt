@@ -1,0 +1,32 @@
+URL: https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517706770
+Fetched: 2026-12-02T05:20:50Z (HTTP 200, rendered via headless browser)
+For listings: r-candle-making-night
+Page title: Activity Information - Gals & Pals: Night Out - Candle Making
+Description: Get ready to unleash your inner artist and mingle with like-minded creatives! Each session provides a new creative project and mocktail, and some projects may take more or less time. Whether you’re meeting old friends or making new ones, join us as we celebrate friendship and cultivate a new third place! We provide all needed materials.
+
+Lines with dates, times, prices or the listing's name:
+Gals & Pals: Night Out - CCGALSPALS
+Gals & Pals: Night Out - Candle Making
+Gals & Pals: Night Out - Candle Making
+Get ready to unleash your inner artist and mingle with like-minded creatives! Each session provides a new creative project and mocktail, and some projects may take more or less time. Whether you’re meeting old friends or making new ones, join us as we celebrate friendship and cultivate a new third p…
+We provide all needed materials.
+Fees
+Add to Selection List
+…
+Activity Details
+Gals & Pals: Night Out - Candle Making
+Meeting Details
+Date(s): 12/04/2026 -12/04/2026
+Time: 6:30 pm - 8:00 pm
+Days: Fri
+Brier Creek Community Center
+10810 Globe Rd
+Raleigh, NC, 27617
+(919)996-3301
+Location Map: Brier Creek CC ArtOpens in a new tab
+Registration Event
+Registration for this activity starts on 07/21/2026 at 5:30 am.
+Eligibility
+…
+Allow Interface Type of WebTrac,Mobile WebTrac.
+Allow Transaction Date/Time on or after 07/21/26 @ 5:30 am.

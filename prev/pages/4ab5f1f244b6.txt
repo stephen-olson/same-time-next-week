@@ -1,0 +1,11 @@
+URL: https://thescrapexchange.as.me/Reduction
+Fetched: 2026-12-02T05:20:50Z (HTTP 200, rendered via headless browser, ended at https://thescrapexchange.as.me/schedule/45543d55/?appointmentTypeIds[]=94194336)
+For listings: d-intro-to-reduction-printmaking
+Page title: Schedule Appointment with The Scrap Exchange
+Description: Schedule your appointment online The Scrap Exchange
+
+Lines with dates, times, prices or the listing's name:
+Login
+The Scrap Exchange
+Online scheduling is not currently available
+Please contact the business directly.
