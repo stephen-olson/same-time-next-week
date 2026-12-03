@@ -514,26 +514,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  lding)":geo:35.999817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
-UID:d-bull-city-run-club-20261125@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T180000
-DTEND;TZID=America/New_York:20261125T200000
-SUMMARY:Bull City Run Club · Bull City Running Co.
-LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
- urham\, NC 27701
-DESCRIPTION:Durham's big weekly social run (Season 16) from the downtown ru
- nning store\; all paces and lots of regulars.\n\nCheck-in 5:30-6:30pm\; ra
- in or shine\; cup-free (bring a bottle)\n\nHow to join: Just show up and c
- heck in\n\nBefore you go: The club's attendance-tracking season runs March
-  to November. Ask at check-in whether the winter runs keep the same time.\
- n\nhttps://bullcityrunning.com/events/runclub/\n\nListed on Same Time Next
-  Week.
-URL:https://bullcityrunning.com/events/runclub/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
- , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
- ntown":geo:36.002168,-78.903493
-END:VEVENT
-BEGIN:VEVENT
 UID:d-bull-city-run-club-20261202@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T180000
@@ -946,21 +926,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="328 Roney St, Durham, NC 2
  262
 END:VEVENT
 BEGIN:VEVENT
-UID:d-trivia-bull-mccabe-s-20261125@same-time-next-week
+UID:d-pride-climbing-night-20270114@same-time-next-week
 DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T200000
-DTEND;TZID=America/New_York:20261125T220000
-SUMMARY:Trivia · Bull McCabe's
-LOCATION:Bull McCabe's Irish Pub\, 427 W Main St\, Durham\, NC 27701
-DESCRIPTION:Weekly downtown pub trivia run by Arturo Sanchez (Quiz From Hom
- e)\; classic way to build a regular team.\n\nThree rounds\; also livestrea
- med\n\nHow to join: Just show up\n\nBefore you go: Meets Wednesdays. Check
-  the start time on the Quiz From Home website before you go.\n\nhttps://qu
- izfromhome.com/\n\nListed on Same Time Next Week.
-URL:https://quizfromhome.com/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC 
- 27701";X-APPLE-RADIUS=70;X-TITLE="Bull McCabe's Irish Pub":geo:35.997132,-
- 78.904534
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T210000
+SUMMARY:Pride climbing night · The Boulder Garden
+LOCATION:The Boulder Garden\, 328 Roney St\, Durham\, NC 27701
+DESCRIPTION:Monthly discounted bouldering + community night at the downtown
+  bouldering gym\, centered on LGBTQ+ climbers and community-building.\n\nA
+ ll climbing levels\n\nHow to join: Book on The Boulder Garden's Capitan sc
+ hedule\n\nBefore you go: Dec 10 is posted\; Jan 14 and Feb 11 aren't poste
+ d yet. New to bouldering? The gym also runs an Intro to Bouldering Clinic.
+ \n\nhttps://climber.hellocapitan.com/thebouldergarden/schedule/event-type-
+ details/2722/\n\nListed on Same Time Next Week.
+URL:https://climber.hellocapitan.com/thebouldergarden/schedule/event-type-d
+ etails/2722/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="328 Roney St, Durham, NC 2
+ 7701";X-APPLE-RADIUS=70;X-TITLE="The Boulder Garden":geo:35.999372,-78.902
+ 262
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-bull-mccabe-s-20261202@same-time-next-week
@@ -1291,6 +1274,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
+UID:d-board-game-night-20270114@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T230000
+SUMMARY:Board game night · Moon Dog Meadery
+LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
+ , NC 27705
+DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
+  newcomers into games\, so it's built for meeting people.\n\nHosted by the
+  Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
+URL:https://www.meetup.com/durham-geeks
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
+ :geo:36.015476,-78.919191
+END:VEVENT
+BEGIN:VEVENT
 UID:d-board-games-atomic-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T180000
@@ -1453,27 +1455,6 @@ URL:https://durhamcountylibrary.libcal.com/event/17022971
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham, 
  NC 27701";X-APPLE-RADIUS=70;X-TITLE="Durham County Main Library, Meeting R
  oom #4347":geo:35.994988,-78.89725
-END:VEVENT
-BEGIN:VEVENT
-UID:d-food-bank-sort-20261125@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T090000
-DTEND;TZID=America/New_York:20261125T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261128@same-time-next-week
@@ -1921,6 +1902,27 @@ UID:d-food-bank-sort-20270113@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270113T090000
 DTEND;TZID=America/New_York:20270113T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270114@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270114T090000
+DTEND;TZID=America/New_York:20270114T113000
 SUMMARY:Food Bank sort · Durham branch
 LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
@@ -2393,6 +2395,24 @@ UID:d-spanish-conversation-20270107@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T183000
+SUMMARY:Spanish conversation · Dulce Cafe
+LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
+DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
+ ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
+  join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
+ fore you go: Check the library calendar for upcoming dates. About 7 miles 
+ south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
+ afe/\n\nListed on Same Time Next Week.
+URL:https://www.meetup.com/durham-spanish-conversation-cafe/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
+ 106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
+ 7,-78.929084
+END:VEVENT
+BEGIN:VEVENT
+UID:d-spanish-conversation-20270114@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270114T173000
+DTEND;TZID=America/New_York:20270114T183000
 SUMMARY:Spanish conversation · Dulce Cafe
 LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
 DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
@@ -3826,23 +3846,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
  8.913685
 END:VEVENT
 BEGIN:VEVENT
-UID:d-english-country-dance-20261125@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T193000
-DTEND;TZID=America/New_York:20261125T213000
-SUMMARY:English country dance · Reality Center
-LOCATION:The Reality Center\, 916 Lamond Ave\, Durham\, NC 27701
-DESCRIPTION:Weekly English country dancing run by Sun Assembly. All dances 
- are taught and rotating partners make it easy to meet people.\n\nEvery Wed
- nesday\; live music on 2nd and 4th Wednesdays\n\nHow to join: Just show up
- \n\nBefore you go: Calendar lists dances through Dec 23\; check holiday sc
- hedule\n\nhttps://sunassembly.org/\n\nListed on Same Time Next Week.
-URL:https://sunassembly.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
-  27701";X-APPLE-RADIUS=70;X-TITLE="The Reality Center":geo:36.002334,-78.9
- 08478
-END:VEVENT
-BEGIN:VEVENT
 UID:d-english-country-dance-20261202@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T193000
@@ -3960,22 +3963,6 @@ URL:https://sunassembly.org/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
   27701";X-APPLE-RADIUS=70;X-TITLE="The Reality Center":geo:36.002334,-78.9
  08478
-END:VEVENT
-BEGIN:VEVENT
-UID:d-mahjong-north-regional-20261125@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T120000
-DTEND;TZID=America/New_York:20261125T150000
-SUMMARY:Learn to play mahjong · North Regional Library
-LOCATION:North Regional Library\, 221 Milton Rd\, Durham\, NC 27712
-DESCRIPTION:Library mahjong session that teaches American mahjong. Beginner
- s are welcome.\n\nWednesday afternoons\n\nHow to join: Just show up\n\nhtt
- ps://durhamcountylibrary.libcal.com/event/15734606\n\nListed on Same Time 
- Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/15734606
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
- 27712";X-APPLE-RADIUS=70;X-TITLE="North Regional Library":geo:36.089268,-7
- 8.913685
 END:VEVENT
 BEGIN:VEVENT
 UID:d-mahjong-north-regional-20261209@same-time-next-week
@@ -4501,6 +4488,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
   Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
+UID:d-latinos-and-latinas-run-20270114@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T203000
+SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
+LOCATION:The Glass Jug Downtown (Durham Central Park)\, 545 Foster St\, Sui
+ te 10\, Durham\, NC 27701
+DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
+ l Park\, followed by drinks together.\n\nEvery Thursday\; downtown run the
+ n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
+ ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
+URL:https://www.glass-jug.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
+ urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
+  Central Park)":geo:36.000998,-78.901535
+END:VEVENT
+BEGIN:VEVENT
 UID:d-brunch-run-20261129@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261129T080000
@@ -5002,27 +5006,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201,
  om":geo:35.968048,-78.955001
 END:VEVENT
 BEGIN:VEVENT
-UID:d-duke-campus-farm-workday-20261125@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261125T090000
-DTEND;TZID=America/New_York:20261125T120000
-SUMMARY:Community work day · Duke Campus Farm
-LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
-DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
-  to the public with no Duke affiliation or farming experience needed.\n\nA
- lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
- eet sign-up (linked on the page). No one is turned away at the gate. Group
- s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
- ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
- te given. Confirm December–January sessions are still running.\n\nhttps:
- //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
- xt Week.
-URL:https://farm.duke.edu/get-involved/community-work-days
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
- rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
- ,-79.019118
-END:VEVENT
-BEGIN:VEVENT
 UID:d-duke-campus-farm-workday-20261202@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T090000
@@ -5447,6 +5430,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 BEGIN:VEVENT
+UID:d-crayons2calculators-20270114@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270114T113000
+DTEND;TZID=America/New_York:20270114T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
+END:VEVENT
+BEGIN:VEVENT
 UID:d-blues-jam-blue-note-20261201@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261201T190000
@@ -5575,25 +5578,6 @@ DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
  ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
  leblues.com/\n\nListed on Same Time Next Week.
 URL:https://www.triangleblues.com/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
-  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
- 78.903094
-END:VEVENT
-BEGIN:VEVENT
-UID:d-bretts-open-mic-20261125@same-time-next-week
-DTSTAMP:20261202T120000Z
-DTSTART;TZID=America/New_York:20261125T190000
-DTEND;TZID=America/New_York:20261125T220000
-SUMMARY:Brett's open mic · The Blue Note Grill
-LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
-DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
-  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
- \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
- ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
- play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
- calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
- n\nListed on Same Time Next Week.
-URL:https://www.thebluenotegrill.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
   NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
  78.903094
