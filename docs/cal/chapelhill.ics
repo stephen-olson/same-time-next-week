@@ -1181,6 +1181,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel
  all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
+UID:c-folk-dance-seymour-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T110000
+DTEND;TZID=America/New_York:20270115T130000
+SUMMARY:Daytime folk dancing · Seymour Center
+LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
+  Hill\, NC 27516
+DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
+  all ages. You can follow along behind the line or just watch.\n\nFridays\
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
+URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
+END:VEVENT
+BEGIN:VEVENT
 UID:c-trivia-steel-string-20261201@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T200000

@@ -2019,6 +2019,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-food-bank-sort-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T090000
+DTEND;TZID=America/New_York:20270115T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-jam-20261203@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261203T203000
@@ -4437,26 +4458,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-meal-packing-20261126@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Holiday meal packing · Christ the King Presbyterian
-LOCATION:Christ the King Presbyterian Church (packing and distribution site
- )\, 1417 Clifton St\, Raleigh\, NC 27604
-DESCRIPTION:Pack and deliver holiday meals in teams with the Raleigh Rescue
-  Mission. Unlike its onsite shifts\, no training is required.\n\nChristmas
- : packing Dec 21–22\, delivery Dec 23. Shift times are on SignUpGenius.\
- n\nHow to join: Sign up for a Christmas packing or delivery shift on SignU
- pGenius.\n\nBefore you go: Regular onsite volunteering at the Mission (314
-  E Hargett St) requires orientation and is for ages 16+.\n\nhttps://www.ra
- leighrescue.org/volunteer\n\nListed on Same Time Next Week.
-URL:https://www.raleighrescue.org/volunteer
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
- NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
- packing and distribution site)":geo:35.797105,-78.626713
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261221@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;VALUE=DATE:20261221
@@ -4746,27 +4747,6 @@ DESCRIPTION:An all-paces group trail run that explores a new local trail ea
  ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
  lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
 URL:https://bullcityrunning.com/events/runclub/
-END:VEVENT
-BEGIN:VEVENT
-UID:d-d-and-d-night-20261126@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261126T183000
-DTEND;TZID=America/New_York:20261126T223000
-SUMMARY:D&D Adventurers League · Atomic Empire
-LOCATION:Atomic Empire\, 3400 Westgate Dr\, Durham\, NC 27707
-DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
- lay with whoever else signs up\, so the table is a ready-made social group
- \, and no experience is needed.\n\nBring dice (sold in the store)\, a penc
- il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
- eats on the store's Warhorn page (look for DDEX games)\, then register and
-  pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
- 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
- d on Same Time Next Week.
-URL:https://www.atomicempire.com/Store/Event/313
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
- NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
- 03
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261203@same-time-next-week
@@ -5830,6 +5810,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
  5,-78.653018
 END:VEVENT
 BEGIN:VEVENT
+UID:r-bike-library-open-mic-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T210000
+SUMMARY:Open mic · The Bike Library
+LOCATION:The Bike Library\, 600 W Cabarrus St #113\, Raleigh\, NC 27603
+DESCRIPTION:A third-Friday open mic at a downtown bike shop and cafe\, open
+  to musicians\, poets\, storytellers and people who just want to listen. T
+ alking with performers between sets is an easy way to meet people.\n\nHow 
+ to join: Show up on the third Friday. If you want to perform\, arrive earl
+ y and ask about a slot.\n\nBefore you go: Check the events page before you
+  go.\n\nhttps://thebikelibrary.com/events\n\nListed on Same Time Next Week
+ .
+URL:https://thebikelibrary.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
+ leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library":geo:35.77456
+ 5,-78.653018
+END:VEVENT
+BEGIN:VEVENT
 UID:r-spanish-night-20261212@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261212T180000
@@ -6377,6 +6376,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
  leigh (Founders Hall)":geo:35.801007,-78.678515
 END:VEVENT
 BEGIN:VEVENT
+UID:r-coffee-house-open-mic-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T193000
+DTEND;TZID=America/New_York:20270115T213000
+SUMMARY:Coffee House open mic · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh (Founders Hall)\, 331
+ 3 Wade Ave\, Raleigh\, NC 27607
+DESCRIPTION:A monthly open mic for music\, poetry and stories in the hall u
+ nder the sanctuary. Each performer gets one 10-minute set\, and you're wel
+ come to just listen.\n\nPerformers sign up on a limited list starting arou
+ nd 7pm.\n\nHow to join: Just show up\; to perform\, add your name to the l
+ ist when you arrive\n\nhttps://uufr.org/connect/music-at-uufr/\n\nListed o
+ n Same Time Next Week.
+URL:https://uufr.org/connect/music-at-uufr/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh (Founders Hall)":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
 UID:r-improv-jam-20261204@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261204T190000
@@ -6494,6 +6512,26 @@ UID:r-international-folk-dancing-20270108@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:International folk dancing · Glen Eden Pilot Park
+LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
+ h\, NC 27612
+DESCRIPTION:Circle and line dances from cultures around the world\, with no
+  partner needed. The Raleigh International Folk Dancers have met on Friday
+ s since 1968\, and the early part of the night is for teaching easier danc
+ es.\n\nEasier dances are taught early in the evening. From December it may
+  end at 9pm. On holiday weekends\, check with the group first.\n\nHow to j
+ oin: Just show up\n\nhttps://www.trianglefolkdancers.org/home/rifd\n\nList
+ ed on Same Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/rifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Glen Eden Dr, Raleigh
+ , NC 27612";X-APPLE-RADIUS=70;X-TITLE="Glen Eden Pilot Park Community Cent
+ er":geo:35.826793,-78.684631
+END:VEVENT
+BEGIN:VEVENT
+UID:r-international-folk-dancing-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T183000
+DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:International folk dancing · Glen Eden Pilot Park
 LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
  h\, NC 27612
@@ -7965,6 +8003,23 @@ UID:d-social-stitchers-20270108@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T153000
+SUMMARY:Social Stitchers · Southwest Regional Library
+LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
+DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
+ ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
+URL:https://durhamcountylibrary.libcal.com/event/17010290
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
+ C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
+ 388,-78.954678
+END:VEVENT
+BEGIN:VEVENT
+UID:d-social-stitchers-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T140000
+DTEND;TZID=America/New_York:20270115T153000
 SUMMARY:Social Stitchers · Southwest Regional Library
 LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
 DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
@@ -9890,6 +9945,24 @@ UID:c-folk-dance-seymour-20270108@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270108T110000
 DTEND;TZID=America/New_York:20270108T130000
+SUMMARY:Daytime folk dancing · Seymour Center
+LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
+  Hill\, NC 27516
+DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
+  all ages. You can follow along behind the line or just watch.\n\nFridays\
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
+URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
+END:VEVENT
+BEGIN:VEVENT
+UID:c-folk-dance-seymour-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T110000
+DTEND;TZID=America/New_York:20270115T130000
 SUMMARY:Daytime folk dancing · Seymour Center
 LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516
@@ -12534,6 +12607,27 @@ UID:r-shepherds-table-20270114@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270114T090000
 DTEND;TZID=America/New_York:20270114T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270115@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270115T090000
+DTEND;TZID=America/New_York:20270115T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603
