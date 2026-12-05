@@ -531,6 +531,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-food-bank-sort-20270116@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
 UID:d-trail-crew-20261205@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
@@ -853,6 +874,27 @@ UID:r-food-bank-sort-2-20270109@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
+UID:r-food-bank-sort-2-20270116@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
 LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
  Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
@@ -2451,27 +2493,6 @@ URL:https://www.bullcityschools.org/crayons2calculators
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
  S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
-UID:r-shepherds-table-20261127@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261127T090000
-DTEND;TZID=America/New_York:20261127T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261130@same-time-next-week

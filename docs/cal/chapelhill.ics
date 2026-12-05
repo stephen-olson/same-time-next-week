@@ -295,23 +295,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  0212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
-UID:c-chime-in-open-mic-20261127@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261127T190000
-DTEND;TZID=America/New_York:20261127T210000
-SUMMARY:The Chime In poetry open mic · Lanza's Cafe
-LOCATION:Lanza's Cafe\, 601 W Main St\, Suite C\, Carrboro\, NC 27510
-DESCRIPTION:Twice-monthly open mic for poetry\, stories\, songs and spoken 
- word at a Carrboro cafe. Readers and listeners both welcome.\n\n2nd and 4t
- h Fridays\, 7 to 9pm\n\nHow to join: Just show up\n\nBefore you go: Check 
- holiday schedule\n\nhttps://lanzascafe.com/events\n\nListed on Same Time N
- ext Week.
-URL:https://lanzascafe.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
- rrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-
- 79.079677
-END:VEVENT
-BEGIN:VEVENT
 UID:c-chime-in-open-mic-20261211@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261211T190000
