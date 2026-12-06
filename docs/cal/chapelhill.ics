@@ -2803,4 +2803,20 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
  C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
  072191
 END:VEVENT
+BEGIN:VEVENT
+UID:c-karaoke-speakeasy-20270117@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270117T210000
+DTEND;TZID=America/New_York:20270117T233000
+SUMMARY:Karaoke night · Speakeasy Carrboro
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
+ s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
+ your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
+ com/live-music/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/live-music/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
 END:VCALENDAR

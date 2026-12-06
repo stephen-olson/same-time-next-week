@@ -633,24 +633,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
-UID:d-saturday-group-run-20261128@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261128T080000
-DTEND;TZID=America/New_York:20261128T100000
-SUMMARY:Saturday morning run club · Bull City Running Co.
-LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
- urham\, NC 27701
-DESCRIPTION:Weekly Saturday morning group run from the downtown shop\; good
-  weekend complement to the Wednesday club.\n\nHow to join: Just show up\n\
- nBefore you go: Bull City Running also hosts Trail Run Sundays at 8am on r
- otating local trails.\n\nhttps://bullcityrunning.com/events/runclub/\n\nLi
- sted on Same Time Next Week.
-URL:https://bullcityrunning.com/events/runclub/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
- , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
- ntown":geo:36.002168,-78.903493
-END:VEVENT
-BEGIN:VEVENT
 UID:d-saturday-group-run-20261205@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T080000
@@ -1454,27 +1436,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
  oom #4347":geo:35.994988,-78.89725
 END:VEVENT
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261128@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261128T090000
-DTEND;TZID=America/New_York:20261128T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261202@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T090000
@@ -1998,24 +1959,6 @@ URL:https://thisismettlesome.com/live/2026/12/3/musical-improv-jam
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 Taylor St, Suite 9-156
  , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Mettlesome (Golden Belt)":g
  eo:35.991895,-78.889668
-END:VEVENT
-BEGIN:VEVENT
-UID:d-improv-games-20261128@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261128T130000
-DTEND;TZID=America/New_York:20261128T150000
-SUMMARY:Improv jam · Moon Dog Meadery
-LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
- , NC 27705
-DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
- or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
-  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
- liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
- munity-improv-jam/\n\nListed on Same Time Next Week.
-URL:https://www.meetup.com/durham-community-improv-jam/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
- rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
- :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20261212@same-time-next-week
@@ -2652,6 +2595,22 @@ UID:d-trail-run-20270110@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T080000
 DTEND;TZID=America/New_York:20270110T100000
+SUMMARY:Trail run · Bull City Running Co.
+LOCATION:A different local trail each week
+DESCRIPTION:An all-paces group trail run that explores a new local trail ea
+ ch week. A standing weekly run is an easy way to become a familiar face.\n
+ \nEvery Sunday at 8am on a different local trail.\n\nHow to join: Find the
+  week's trail on Bull City Running's Facebook\, Instagram\, X/Twitter or S
+ trava club.\n\nBefore you go: Check Bull City Running's Instagram\, Facebo
+ ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
+ lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
+URL:https://bullcityrunning.com/events/runclub/
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trail-run-20270117@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270117T080000
+DTEND;TZID=America/New_York:20270117T100000
 SUMMARY:Trail run · Bull City Running Co.
 LOCATION:A different local trail each week
 DESCRIPTION:An all-paces group trail run that explores a new local trail ea
@@ -3688,6 +3647,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
  61,-78.842854
 END:VEVENT
 BEGIN:VEVENT
+UID:d-sunday-salsa-social-20270117@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T213000
+SUMMARY:Sunday salsa social · TDS Space
+LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
+DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
+ basic lesson. Rotating DJs and a mixed crowd make it easy to meet people.\
+ n\nEvery Sunday\; beginner lesson at 6:30\, dancing 7:15 to 9:30\n\nHow to
+  join: Just show up and pay at the door\n\nBefore you go: Check holiday sc
+ hedule\n\nhttps://www.meetup.com/salsaforu/\n\nListed on Same Time Next We
+ ek.
+URL:https://www.meetup.com/salsaforu/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
+  NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
+ 61,-78.842854
+END:VEVENT
+BEGIN:VEVENT
 UID:d-clocktower-game-20261213@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261213T130000
@@ -4109,22 +4086,6 @@ URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
  388,-78.954678
-END:VEVENT
-BEGIN:VEVENT
-UID:d-spanish-conversation-2-20261128@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261128T110000
-DTEND;TZID=America/New_York:20261128T123000
-SUMMARY:Spanish conversation · South Regional Library
-LOCATION:South Regional Library\, 4505 S Alston Ave\, Durham\, NC 27713
-DESCRIPTION:Coffee and relaxed Spanish conversation at the library\, with a
-  mix of Spanish and English.\n\nSaturday mornings\n\nHow to join: Just sho
- w up\n\nhttps://durhamcountylibrary.libcal.com/event/17296552\n\nListed on
-  Same Time Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/17296552
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
-  NC 27713";X-APPLE-RADIUS=70;X-TITLE="South Regional Library":geo:35.90321
- 6,-78.888852
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261205@same-time-next-week
@@ -4625,6 +4586,23 @@ UID:d-brunch-run-20270110@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T080000
 DTEND;TZID=America/New_York:20270110T093000
+SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
+LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
+DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
+ t with 3 to 5 mile routes.\n\nEvery Sunday\; 3 to 5 miles\n\nHow to join: 
+ Just show up (free registration link on Fleet Feet's page)\n\nBefore you g
+ o: Check holiday schedule\n\nhttps://www.fleetfeet.com/s/carrboro/happenin
+ gs/the-pub-run\n\nListed on Same Time Next Week.
+URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
+ 05";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Durham (9th Street)":geo:36.0099
+ 81,-78.922105
+END:VEVENT
+BEGIN:VEVENT
+UID:d-brunch-run-20270117@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270117T080000
+DTEND;TZID=America/New_York:20270117T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
 LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
 DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree

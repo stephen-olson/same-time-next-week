@@ -391,6 +391,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
  ,-78.671665
 END:VEVENT
 BEGIN:VEVENT
+UID:r-swing-dance-20270117@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T220000
+SUMMARY:Sunday night swing · Raleigh Elks Lodge
+LOCATION:Raleigh Elks Lodge No. 735\, 5538 Lead Mine Rd\, Raleigh\, NC
+DESCRIPTION:Large weekly swing dance with a free lesson\, often 100+ dancer
+ s on a typical Sunday. Some Sundays add afternoon sessions: ballroom on th
+ e 1st Sunday\, country on the 2nd.\n\nFree East Coast Swing lesson at 6pm\
+ ; Lindy/ECS/Blues 7–8:45pm\; West Coast Swing and Hustle 8:45–10pm\n\n
+ How to join: Just show up\n\nBefore you go: North Raleigh\, about 15 minut
+ es from downtown. The holiday Sundays (Dec 20 and 27) and January-February
+  aren't listed. Check the site.\n\nhttps://www.carolinadanceclub.com/\n\nL
+ isted on Same Time Next Week.
+URL:https://www.carolinadanceclub.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
+ , NC";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge No. 735":geo:35.855949
+ ,-78.671665
+END:VEVENT
+BEGIN:VEVENT
 UID:r-first-friday-art-walk-20261204@same-time-next-week
 DTSTAMP:20261124T120000Z
 DTSTART;TZID=America/New_York:20261204T180000
@@ -1689,27 +1709,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-food-bank-sort-2-20261128@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261128T090000
-DTEND;TZID=America/New_York:20261128T113000
-SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
-LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
- Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
- lvd)
-DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
- ng beside the same crews is an easy way to talk to people.\n\nThere's also
-  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
- ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
- go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
- s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
-URL:https://foodbankcenc.org/locations/raleigh/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
- , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
- ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
- 35.803883,-78.618074
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261205@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
@@ -2160,6 +2159,26 @@ UID:r-java-jog-sunday-run-20270110@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T100000
+SUMMARY:Java Jog Sunday run · The Bike Library
+LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
+ C 27603
+DESCRIPTION:A casual\, entry-level Sunday morning group run from The Bike L
+ ibrary's cafe in the Platform Raleigh courtyard. Pace varies by group\, an
+ d everyone gets coffee afterward\, which makes it easy to get to know the 
+ regulars.\n\nHow to join: Just show up at the TBL Cafe by 9am. The run hea
+ ds out at 9:05am.\n\nBefore you go: Check the events page for the current 
+ start time and route length.\n\nhttps://thebikelibrary.com/events\n\nListe
+ d on Same Time Next Week.
+URL:https://thebikelibrary.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
+ leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library (TBL Cafe)":g
+ eo:35.774565,-78.653018
+END:VEVENT
+BEGIN:VEVENT
+UID:r-java-jog-sunday-run-20270117@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270117T090000
+DTEND;TZID=America/New_York:20270117T100000
 SUMMARY:Java Jog Sunday run · The Bike Library
 LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
  C 27603
@@ -3219,24 +3238,6 @@ URL:https://uufr.org/connect/saturday-socials/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
   27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
  leigh":geo:35.801007,-78.678515
-END:VEVENT
-BEGIN:VEVENT
-UID:r-wheel-throwing-class-2-20261128@same-time-next-week
-DTSTAMP:20261124T120000Z
-DTSTART;TZID=America/New_York:20261128T103000
-DTEND;TZID=America/New_York:20261128T120000
-SUMMARY:Beginner wheel throwing\, Saturday · Klaystation
-LOCATION:Klaystation\, 3516 Spring Forest Rd\, Raleigh\, NC 27616
-DESCRIPTION:A one-time\, 90-minute intro to the pottery wheel. Your clay co
- mes centered\, and an instructor shows the group how to throw a basic cup 
- and bowl.\n\nDec 5 class is 10:30am–noon. Dec 12 class is 4–5:30pm.\n\
- nHow to join: Book a Saturday time on Klaystation's 'Beginners Wheel Throw
- ing Class' booking page.\n\nhttps://app.getoccasion.com/p/n/5cjnvvSL\n\nLi
- sted on Same Time Next Week.
-URL:https://app.getoccasion.com/p/n/5cjnvvSL
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3516 Spring Forest Rd, Ral
- eigh, NC 27616";X-APPLE-RADIUS=70;X-TITLE="Klaystation":geo:35.855011,-78.
- 582555
 END:VEVENT
 BEGIN:VEVENT
 UID:r-wheel-throwing-class-2-20261205@same-time-next-week
