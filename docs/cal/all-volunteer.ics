@@ -1830,6 +1830,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
+UID:c-table-evening-bagging-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
 UID:c-table-midday-bagging-20261201@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T120000
@@ -3087,6 +3105,27 @@ UID:r-shepherds-table-20270115@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T090000
+DTEND;TZID=America/New_York:20270118T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

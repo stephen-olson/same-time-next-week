@@ -964,6 +964,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
+UID:d-crunk-run-club-20270118@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T203000
+SUMMARY:cRUNk Run Club · Crank Arm Brewing
+LOCATION:Crank Arm Brewing - Durham\, 620 Fernway Ave\, Durham\, NC 27701
+DESCRIPTION:Free weekly downtown group run for all paces that ends back at 
+ the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
+ l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
+ day with the brewery before you go: it's usually listed on Mondays\, but s
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
+ C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
+ 817,-78.904662
+END:VEVENT
+BEGIN:VEVENT
 UID:d-pride-climbing-night-20261210@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261210T190000
@@ -1351,6 +1369,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
+UID:d-board-game-night-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T230000
+SUMMARY:Board game night · Moon Dog Meadery
+LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
+ , NC 27705
+DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
+  newcomers into games\, so it's built for meeting people.\n\nHosted by the
+  Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
+URL:https://www.meetup.com/durham-geeks
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
+ :geo:36.015476,-78.919191
+END:VEVENT
+BEGIN:VEVENT
 UID:d-board-games-atomic-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T180000
@@ -1463,6 +1500,24 @@ UID:d-board-games-atomic-20270111@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T223000
+SUMMARY:Board game night · Atomic Empire
+LOCATION:Atomic Empire\, 3400 Westgate Dr #14B\, Durham\, NC 27707
+DESCRIPTION:Weekly open board gaming at Durham's big game store.\n\nBring a
+  game or borrow from the demo shelf\n\nHow to join: Just show up\; check t
+ he store Discord #weekly-events-digest\n\nBefore you go: Space can be limi
+ ted when other events are on. About 4 miles southwest of downtown.\n\nhttp
+ s://www.atomicempire.com/Store/Event/2664\n\nListed on Same Time Next Week
+ .
+URL:https://www.atomicempire.com/Store/Event/2664
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
+ ham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78
+ .961103
+END:VEVENT
+BEGIN:VEVENT
+UID:d-board-games-atomic-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T223000
 SUMMARY:Board game night · Atomic Empire
 LOCATION:Atomic Empire\, 3400 Westgate Dr #14B\, Durham\, NC 27707
 DESCRIPTION:Weekly open board gaming at Durham's big game store.\n\nBring a
@@ -2673,6 +2728,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="556 Pylon Dr, Raleigh, NC
  03358
 END:VEVENT
 BEGIN:VEVENT
+UID:r-beginner-bluegrass-jam-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:PineCone beginner bluegrass jam · Harry's Guitar Shop
+LOCATION:Harry's Guitar Shop\, 556 Pylon Dr\, Raleigh\, NC 27606
+DESCRIPTION:Coached jam for people with little or no experience playing wit
+ h others\, facilitated by Jef Walter. Each month has first-timers alongsid
+ e people who have come for years.\n\nFirst hour is one big group that stop
+ s to talk through songs\; second hour splits into two smaller groups\n\nHo
+ w to join: Just show up with your instrument\n\nBefore you go: Meets on 3r
+ d Mondays at Harry's (the separate 4th-Monday open jam is now at Raleigh B
+ rewing). Jan 18 (MLK Day) and Feb 15 aren't posted yet.\n\nhttps://pinecon
+ e.org/event/pinecone-beginners-bluegrass-jam-6/\n\nListed on Same Time Nex
+ t Week.
+URL:https://pinecone.org/event/pinecone-beginners-bluegrass-jam-6/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="556 Pylon Dr, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Harry's Guitar Shop":geo:35.791946,-78.7
+ 03358
+END:VEVENT
+BEGIN:VEVENT
 UID:r-open-bluegrass-jam-20261228@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T190000
@@ -2832,26 +2908,6 @@ DESCRIPTION:First-Thursday open mic for music\, poetry and comedy in a smal
 URL:https://www.rebusworks.us/calendar
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="301-2 Kinsey St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Rebus Works":geo:35.776905,-78.649638
-END:VEVENT
-BEGIN:VEVENT
-UID:r-swing-dance-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T180000
-DTEND;TZID=America/New_York:20261129T220000
-SUMMARY:Sunday night swing · Raleigh Elks Lodge
-LOCATION:Raleigh Elks Lodge No. 735\, 5538 Lead Mine Rd\, Raleigh\, NC
-DESCRIPTION:Large weekly swing dance with a free lesson\, often 100+ dancer
- s on a typical Sunday. Some Sundays add afternoon sessions: ballroom on th
- e 1st Sunday\, country on the 2nd.\n\nFree East Coast Swing lesson at 6pm\
- ; Lindy/ECS/Blues 7–8:45pm\; West Coast Swing and Hustle 8:45–10pm\n\n
- How to join: Just show up\n\nBefore you go: North Raleigh\, about 15 minut
- es from downtown. The holiday Sundays (Dec 20 and 27) and January-February
-  aren't listed. Check the site.\n\nhttps://www.carolinadanceclub.com/\n\nL
- isted on Same Time Next Week.
-URL:https://www.carolinadanceclub.com/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
- , NC";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge No. 735":geo:35.855949
- ,-78.671665
 END:VEVENT
 BEGIN:VEVENT
 UID:r-swing-dance-20261206@same-time-next-week
@@ -3833,6 +3889,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3524 Wade Ave, Raleigh, NC
  6
 END:VEVENT
 BEGIN:VEVENT
+UID:r-latinos-run-raleigh-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T203000
+SUMMARY:Latinos Run Raleigh · Fleet Feet Ridgewood
+LOCATION:Fleet Feet Ridgewood\, 3524 Wade Ave\, Raleigh\, NC
+DESCRIPTION:Weekly community run club that starts from Fleet Feet's Ridgewo
+ od store on Wade Ave. One of the few Monday options.\n\nHow to join: Just 
+ show up\n\nBefore you go: Check with the group about routes and paces befo
+ re your first run.\n\nhttps://fleetfeet.com/s/raleigh/events/pub-runs-run-
+ clubs\n\nListed on Same Time Next Week.
+URL:https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3524 Wade Ave, Raleigh, NC
+ ";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Ridgewood":geo:35.801245,-78.68471
+ 6
+END:VEVENT
+BEGIN:VEVENT
 UID:r-climbing-meetup-20261211@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261211T183000
@@ -4616,22 +4689,6 @@ URL:https://raleighnc.gov/arts/take-class-pullen-arts-center
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="105 Pullen Rd, Raleigh, NC
   27607";X-APPLE-RADIUS=70;X-TITLE="Pullen Arts Center":geo:35.782677,-78.6
  65467
-END:VEVENT
-BEGIN:VEVENT
-UID:d-trail-run-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T080000
-DTEND;TZID=America/New_York:20261129T100000
-SUMMARY:Trail run · Bull City Running Co.
-LOCATION:A different local trail each week
-DESCRIPTION:An all-paces group trail run that explores a new local trail ea
- ch week. A standing weekly run is an easy way to become a familiar face.\n
- \nEvery Sunday at 8am on a different local trail.\n\nHow to join: Find the
-  week's trail on Bull City Running's Facebook\, Instagram\, X/Twitter or S
- trava club.\n\nBefore you go: Check Bull City Running's Instagram\, Facebo
- ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
- lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
-URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261206@same-time-next-week
@@ -5627,24 +5684,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
   Library (North Meeting Room)":geo:36.089268,-78.913685
 END:VEVENT
 BEGIN:VEVENT
-UID:r-java-jog-sunday-run-20261129@same-time-next-week
+UID:d-morning-knitting-20270118@same-time-next-week
 DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T090000
-DTEND;TZID=America/New_York:20261129T100000
-SUMMARY:Java Jog Sunday run · The Bike Library
-LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
- C 27603
-DESCRIPTION:A casual\, entry-level Sunday morning group run from The Bike L
- ibrary's cafe in the Platform Raleigh courtyard. Pace varies by group\, an
- d everyone gets coffee afterward\, which makes it easy to get to know the 
- regulars.\n\nHow to join: Just show up at the TBL Cafe by 9am. The run hea
- ds out at 9:05am.\n\nBefore you go: Check the events page for the current 
- start time and route length.\n\nhttps://thebikelibrary.com/events\n\nListe
- d on Same Time Next Week.
-URL:https://thebikelibrary.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
- leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library (TBL Cafe)":g
- eo:35.774565,-78.653018
+DTSTART;TZID=America/New_York:20270118T093000
+DTEND;TZID=America/New_York:20270118T113000
+SUMMARY:Morning knitting · North Regional Library
+LOCATION:Durham County Library – North Regional Library (North Meeting Ro
+ om)\, 221 Milton Rd\, Durham\, NC 27712
+DESCRIPTION:A Monday-morning social group for knitters\, crocheters and any
+ one doing other handwork. Bring a project and chat while you work\; beginn
+ ers can get tips from experienced crafters.\n\nHow to join: Drop in with w
+ hatever project you're working on.\n\nBefore you go: On holiday weeks\, ch
+ eck the library calendar to confirm it's meeting.\n\nhttps://durhamcountyl
+ ibrary.libcal.com/event/15792181\n\nListed on Same Time Next Week.
+URL:https://durhamcountylibrary.libcal.com/event/15792181
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
+ 27712";X-APPLE-RADIUS=70;X-TITLE="Durham County Library – North Regional
+  Library (North Meeting Room)":geo:36.089268,-78.913685
 END:VEVENT
 BEGIN:VEVENT
 UID:r-java-jog-sunday-run-20261206@same-time-next-week
@@ -6284,6 +6340,26 @@ UID:r-fpc-pickleball-20270113@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T150000
+SUMMARY:Pickleball · First Presbyterian Church
+LOCATION:First Presbyterian Church\, 112 S Salisbury St\, Raleigh\, NC 2760
+ 1
+DESCRIPTION:Weekday-afternoon pickleball hosted by a downtown church\; no e
+ xperience is required. It's a low-pressure way to meet people while learni
+ ng the game.\n\nHow to join: Show up at 1pm on a Monday or Wednesday. To c
+ onfirm where to go first\, call the church office at (919) 821-5750.\n\nBe
+ fore you go: Call the church office at (919) 821-5750 to ask where to ente
+ r and whether loaner paddles are available.\n\nhttps://fpcraleigh.org/even
+ ts/\n\nListed on Same Time Next Week.
+URL:https://fpcraleigh.org/events/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="112 S Salisbury St, Raleig
+ h, NC 27601";X-APPLE-RADIUS=70;X-TITLE="First Presbyterian Church":geo:35.
+ 779405,-78.640189
+END:VEVENT
+BEGIN:VEVENT
+UID:r-fpc-pickleball-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T130000
+DTEND;TZID=America/New_York:20270118T150000
 SUMMARY:Pickleball · First Presbyterian Church
 LOCATION:First Presbyterian Church\, 112 S Salisbury St\, Raleigh\, NC 2760
  1
@@ -7309,24 +7385,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
  -78.643532
 END:VEVENT
 BEGIN:VEVENT
-UID:d-sunday-salsa-social-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T183000
-DTEND;TZID=America/New_York:20261129T213000
-SUMMARY:Sunday salsa social · TDS Space
-LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
-DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
- basic lesson. Rotating DJs and a mixed crowd make it easy to meet people.\
- n\nEvery Sunday\; beginner lesson at 6:30\, dancing 7:15 to 9:30\n\nHow to
-  join: Just show up and pay at the door\n\nBefore you go: Check holiday sc
- hedule\n\nhttps://www.meetup.com/salsaforu/\n\nListed on Same Time Next We
- ek.
-URL:https://www.meetup.com/salsaforu/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
-  NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
- 61,-78.842854
-END:VEVENT
-BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261206@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T183000
@@ -8244,6 +8302,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
  ck Club - Durham":geo:35.948871,-78.92482
 END:VEVENT
 BEGIN:VEVENT
+UID:d-run-club-trc-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T203000
+SUMMARY:Run club · Triangle Rock Club Durham
+LOCATION:Triangle Rock Club - Durham\, 1010 Martin Luther King Jr Pkwy\, Su
+ ite 400\, Durham\, NC 27713
+DESCRIPTION:Weekly group run from a climbing gym out to the Third Fork Cree
+ k greenways\, hosted by Fleet Feet. Runners of all paces\, and a chance to
+  stay and climb afterward.\n\nEvery Monday\, 3 or 5 mile routes\; optional
+  climbing after\n\nHow to join: Register free on Fleet Feet's page\, then 
+ show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.fleetfeet.
+ com/s/carrboro/happenings/the-pub-run\n\nListed on Same Time Next Week.
+URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
+  Pkwy, Suite 400, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Triangle Ro
+ ck Club - Durham":geo:35.948871,-78.92482
+END:VEVENT
+BEGIN:VEVENT
 UID:c-carrboro-run-club-20261201@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261201T183300
@@ -8666,23 +8743,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  0212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
-UID:d-brunch-run-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T080000
-DTEND;TZID=America/New_York:20261129T093000
-SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
-LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
-DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
- t with 3 to 5 mile routes.\n\nEvery Sunday\; 3 to 5 miles\n\nHow to join: 
- Just show up (free registration link on Fleet Feet's page)\n\nBefore you g
- o: Check holiday schedule\n\nhttps://www.fleetfeet.com/s/carrboro/happenin
- gs/the-pub-run\n\nListed on Same Time Next Week.
-URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
- 05";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Durham (9th Street)":geo:36.0099
- 81,-78.922105
-END:VEVENT
-BEGIN:VEVENT
 UID:d-brunch-run-20261206@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T080000
@@ -8968,6 +9028,24 @@ UID:r-go-club-20270111@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T220000
+SUMMARY:Go club · Side Quest Game Lounge
+LOCATION:Side Quest Game Lounge + Bar\, 317 W Morgan St\, Suite 113\, Ralei
+ gh\, NC 27601
+DESCRIPTION:Weekly casual Go games at a downtown game bar\, with players of
+  all levels. Boards and stones are provided and the hosts are used to teac
+ hing beginners.\n\nEvery Monday\; come any time between 6 and 10\n\nHow to
+  join: Just show up\n\nhttps://www.trianglegoclub.org/games.htm\n\nListed 
+ on Same Time Next Week.
+URL:https://www.trianglegoclub.org/games.htm
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 W Morgan St, Suite 113
+ , Raleigh, NC 27601";X-APPLE-RADIUS=70;X-TITLE="Side Quest Game Lounge + B
+ ar":geo:35.779689,-78.643706
+END:VEVENT
+BEGIN:VEVENT
+UID:r-go-club-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T220000
 SUMMARY:Go club · Side Quest Game Lounge
 LOCATION:Side Quest Game Lounge + Bar\, 317 W Morgan St\, Suite 113\, Ralei
  gh\, NC 27601
@@ -9777,6 +9855,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  lassroom 1 or 2)":geo:35.963842,-79.040644
 END:VEVENT
 BEGIN:VEVENT
+UID:c-intl-folk-dance-mon-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:International folk dancing · Carol Woods Fitness Center
+LOCATION:Carol Woods Fitness Center (Classroom 1 or 2)\, 750 Weaver Dairy R
+ d\, Chapel Hill\, NC 27514
+DESCRIPTION:Weekly international folk dancing in circles and lines\, with t
+ eaching as needed. No partner required.\n\nEvery Monday\; easy to intermed
+ iate dances\n\nHow to join: Just show up\n\nBefore you go: Check holiday s
+ chedule\n\nhttps://www.trianglefolkdancers.org/home/dchifd\n\nListed on Sa
+ me Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/dchifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
+ l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
+ lassroom 1 or 2)":geo:35.963842,-79.040644
+END:VEVENT
+BEGIN:VEVENT
 UID:c-beginner-folk-dance-20261203@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261203T190000
@@ -10207,6 +10303,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh,
  5.779847,-78.654724
 END:VEVENT
 BEGIN:VEVENT
+UID:r-nog-monday-run-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T193000
+SUMMARY:Monday run club · The Bend Bar (nOG)
+LOCATION:The Bend Bar and State of Beer\, 849 W Morgan St\, Raleigh\, NC 27
+ 603
+DESCRIPTION:Raleigh's long-running charity run club meets weekly\, with wal
+ kers and runners of all abilities and beer\, food and trivia afterward.\n\
+ nEvery Monday\; 3\, 4 or 5 mile routes\; arrive 15 min early on your first
+  night\n\nHow to join: Just show up\; sign a waiver on arrival\n\nBefore y
+ ou go: Check Instagram or the website for holiday schedule updates.\n\nhtt
+ ps://nogrunclub.com/morgan-street-run-club/\n\nListed on Same Time Next We
+ ek.
+URL:https://nogrunclub.com/morgan-street-run-club/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bend Bar and State of Beer":geo:3
+ 5.779847,-78.654724
+END:VEVENT
+BEGIN:VEVENT
 UID:r-trivia-ponysaurus-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T190000
@@ -10333,6 +10449,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Suite
  Raleigh (Raleigh Iron Works)":geo:35.808721,-78.619484
 END:VEVENT
 BEGIN:VEVENT
+UID:r-trivia-ponysaurus-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:Trivia night · Ponysaurus Raleigh
+LOCATION:Ponysaurus Brewing Co. Raleigh (Raleigh Iron Works)\, 2221 Iron Wo
+ rks Dr\, Suite 100\, Raleigh\, NC 27604
+DESCRIPTION:Weekly live-hosted pub trivia at the brewery's Raleigh Iron Wor
+ ks taproom. Teams answer on their phones and winners get beer prizes.\n\nE
+ very Monday\, hosted by Geeks Who Drink\n\nHow to join: Just show up\n\nBe
+ fore you go: Check holiday schedule\n\nhttps://ponysaurusbrewing.com/ralei
+ gh\n\nListed on Same Time Next Week.
+URL:https://ponysaurusbrewing.com/raleigh
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Suite 
+ 100, Raleigh, NC 27604";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing Co. 
+ Raleigh (Raleigh Iron Works)":geo:35.808721,-78.619484
+END:VEVENT
+BEGIN:VEVENT
 UID:d-trivia-ponysaurus-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T183000
@@ -10439,6 +10573,23 @@ UID:d-trivia-ponysaurus-20270111@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
+SUMMARY:Trivia · Ponysaurus Brewing
+LOCATION:Ponysaurus Brewing Co.\, 219 Hood St\, Durham\, NC 27701
+DESCRIPTION:Weekly live-hosted trivia at a Durham pizzeria and beer garden.
+  Teams answer on their phones and play for beer prizes.\n\nEvery Monday\; 
+ hosted by Geeks Who Drink\n\nHow to join: Just show up\n\nBefore you go: C
+ heck holiday schedule\n\nhttps://ponysaurusbrewing.com/events\n\nListed on
+  Same Time Next Week.
+URL:https://ponysaurusbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
+ 701";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing Co.":geo:35.990123,-78.
+ 893959
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trivia-ponysaurus-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T203000
 SUMMARY:Trivia · Ponysaurus Brewing
 LOCATION:Ponysaurus Brewing Co.\, 219 Hood St\, Durham\, NC 27701
 DESCRIPTION:Weekly live-hosted trivia at a Durham pizzeria and beer garden.
@@ -11316,6 +11467,24 @@ UID:c-table-evening-bagging-20270111@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T193000
 SUMMARY:Evening food bagging · TABLE
 LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
 DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
@@ -12604,6 +12773,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
   of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
+UID:r-shepherds-table-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T090000
+DTEND;TZID=America/New_York:20270118T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
 UID:d-blues-jam-blue-note-20261201@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261201T190000
@@ -12988,6 +13178,25 @@ UID:c-open-mic-speakeasy-20270111@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20270111T200000
 DTEND;TZID=America/New_York:20270112T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20270118@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270118T200000
+DTEND;TZID=America/New_York:20270119T010000
 SUMMARY:Carrboro open mic · Speakeasy
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
 DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
@@ -13397,6 +13606,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
  pany":geo:35.913893,-79.072155
 END:VEVENT
 BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20270118@same-time-next-week
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
 UID:c-dingo-dog-cake-and-cards-20261202@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261202T190000
@@ -13636,22 +13862,6 @@ DESCRIPTION:Long-running weekly acoustic roots\, bluegrass\, and folk music
  \nHow to join: Just show up—no cover charge and no tickets needed.\n\nht
  tps://www.speakeasycarrboro.com/live-music/\n\nListed on Same Time Next We
  ek.
-URL:https://www.speakeasycarrboro.com/live-music/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
- C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
- 072191
-END:VEVENT
-BEGIN:VEVENT
-UID:c-karaoke-speakeasy-20261129@same-time-next-week
-DTSTAMP:20261202T120000Z
-DTSTART;TZID=America/New_York:20261129T210000
-DTEND;TZID=America/New_York:20261129T233000
-SUMMARY:Karaoke night · Speakeasy Carrboro
-LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
-DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
- s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
- your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
- com/live-music/\n\nListed on Same Time Next Week.
 URL:https://www.speakeasycarrboro.com/live-music/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
  C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.

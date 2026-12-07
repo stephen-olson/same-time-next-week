@@ -90,6 +90,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="556 Pylon Dr, Raleigh, NC
  03358
 END:VEVENT
 BEGIN:VEVENT
+UID:r-beginner-bluegrass-jam-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:PineCone beginner bluegrass jam · Harry's Guitar Shop
+LOCATION:Harry's Guitar Shop\, 556 Pylon Dr\, Raleigh\, NC 27606
+DESCRIPTION:Coached jam for people with little or no experience playing wit
+ h others\, facilitated by Jef Walter. Each month has first-timers alongsid
+ e people who have come for years.\n\nFirst hour is one big group that stop
+ s to talk through songs\; second hour splits into two smaller groups\n\nHo
+ w to join: Just show up with your instrument\n\nBefore you go: Meets on 3r
+ d Mondays at Harry's (the separate 4th-Monday open jam is now at Raleigh B
+ rewing). Jan 18 (MLK Day) and Feb 15 aren't posted yet.\n\nhttps://pinecon
+ e.org/event/pinecone-beginners-bluegrass-jam-6/\n\nListed on Same Time Nex
+ t Week.
+URL:https://pinecone.org/event/pinecone-beginners-bluegrass-jam-6/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="556 Pylon Dr, Raleigh, NC 
+ 27606";X-APPLE-RADIUS=70;X-TITLE="Harry's Guitar Shop":geo:35.791946,-78.7
+ 03358
+END:VEVENT
+BEGIN:VEVENT
 UID:r-open-bluegrass-jam-20261228@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261228T190000
@@ -249,26 +270,6 @@ DESCRIPTION:First-Thursday open mic for music\, poetry and comedy in a smal
 URL:https://www.rebusworks.us/calendar
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="301-2 Kinsey St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Rebus Works":geo:35.776905,-78.649638
-END:VEVENT
-BEGIN:VEVENT
-UID:r-swing-dance-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T180000
-DTEND;TZID=America/New_York:20261129T220000
-SUMMARY:Sunday night swing · Raleigh Elks Lodge
-LOCATION:Raleigh Elks Lodge No. 735\, 5538 Lead Mine Rd\, Raleigh\, NC
-DESCRIPTION:Large weekly swing dance with a free lesson\, often 100+ dancer
- s on a typical Sunday. Some Sundays add afternoon sessions: ballroom on th
- e 1st Sunday\, country on the 2nd.\n\nFree East Coast Swing lesson at 6pm\
- ; Lindy/ECS/Blues 7–8:45pm\; West Coast Swing and Hustle 8:45–10pm\n\n
- How to join: Just show up\n\nBefore you go: North Raleigh\, about 15 minut
- es from downtown. The holiday Sundays (Dec 20 and 27) and January-February
-  aren't listed. Check the site.\n\nhttps://www.carolinadanceclub.com/\n\nL
- isted on Same Time Next Week.
-URL:https://www.carolinadanceclub.com/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
- , NC";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge No. 735":geo:35.855949
- ,-78.671665
 END:VEVENT
 BEGIN:VEVENT
 UID:r-swing-dance-20261206@same-time-next-week
@@ -1250,6 +1251,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3524 Wade Ave, Raleigh, NC
  6
 END:VEVENT
 BEGIN:VEVENT
+UID:r-latinos-run-raleigh-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T203000
+SUMMARY:Latinos Run Raleigh · Fleet Feet Ridgewood
+LOCATION:Fleet Feet Ridgewood\, 3524 Wade Ave\, Raleigh\, NC
+DESCRIPTION:Weekly community run club that starts from Fleet Feet's Ridgewo
+ od store on Wade Ave. One of the few Monday options.\n\nHow to join: Just 
+ show up\n\nBefore you go: Check with the group about routes and paces befo
+ re your first run.\n\nhttps://fleetfeet.com/s/raleigh/events/pub-runs-run-
+ clubs\n\nListed on Same Time Next Week.
+URL:https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3524 Wade Ave, Raleigh, NC
+ ";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Ridgewood":geo:35.801245,-78.68471
+ 6
+END:VEVENT
+BEGIN:VEVENT
 UID:r-climbing-meetup-20261211@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261211T183000
@@ -2035,26 +2053,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="105 Pullen Rd, Raleigh, NC
  65467
 END:VEVENT
 BEGIN:VEVENT
-UID:r-java-jog-sunday-run-20261129@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261129T090000
-DTEND;TZID=America/New_York:20261129T100000
-SUMMARY:Java Jog Sunday run · The Bike Library
-LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
- C 27603
-DESCRIPTION:A casual\, entry-level Sunday morning group run from The Bike L
- ibrary's cafe in the Platform Raleigh courtyard. Pace varies by group\, an
- d everyone gets coffee afterward\, which makes it easy to get to know the 
- regulars.\n\nHow to join: Just show up at the TBL Cafe by 9am. The run hea
- ds out at 9:05am.\n\nBefore you go: Check the events page for the current 
- start time and route length.\n\nhttps://thebikelibrary.com/events\n\nListe
- d on Same Time Next Week.
-URL:https://thebikelibrary.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
- leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library (TBL Cafe)":g
- eo:35.774565,-78.653018
-END:VEVENT
-BEGIN:VEVENT
 UID:r-java-jog-sunday-run-20261206@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261206T090000
@@ -2692,6 +2690,26 @@ UID:r-fpc-pickleball-20270113@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T150000
+SUMMARY:Pickleball · First Presbyterian Church
+LOCATION:First Presbyterian Church\, 112 S Salisbury St\, Raleigh\, NC 2760
+ 1
+DESCRIPTION:Weekday-afternoon pickleball hosted by a downtown church\; no e
+ xperience is required. It's a low-pressure way to meet people while learni
+ ng the game.\n\nHow to join: Show up at 1pm on a Monday or Wednesday. To c
+ onfirm where to go first\, call the church office at (919) 821-5750.\n\nBe
+ fore you go: Call the church office at (919) 821-5750 to ask where to ente
+ r and whether loaner paddles are available.\n\nhttps://fpcraleigh.org/even
+ ts/\n\nListed on Same Time Next Week.
+URL:https://fpcraleigh.org/events/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="112 S Salisbury St, Raleig
+ h, NC 27601";X-APPLE-RADIUS=70;X-TITLE="First Presbyterian Church":geo:35.
+ 779405,-78.640189
+END:VEVENT
+BEGIN:VEVENT
+UID:r-fpc-pickleball-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T130000
+DTEND;TZID=America/New_York:20270118T150000
 SUMMARY:Pickleball · First Presbyterian Church
 LOCATION:First Presbyterian Church\, 112 S Salisbury St\, Raleigh\, NC 2760
  1
@@ -3826,6 +3844,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 W Morgan St, Suite 113
  ar":geo:35.779689,-78.643706
 END:VEVENT
 BEGIN:VEVENT
+UID:r-go-club-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Go club · Side Quest Game Lounge
+LOCATION:Side Quest Game Lounge + Bar\, 317 W Morgan St\, Suite 113\, Ralei
+ gh\, NC 27601
+DESCRIPTION:Weekly casual Go games at a downtown game bar\, with players of
+  all levels. Boards and stones are provided and the hosts are used to teac
+ hing beginners.\n\nEvery Monday\; come any time between 6 and 10\n\nHow to
+  join: Just show up\n\nhttps://www.trianglegoclub.org/games.htm\n\nListed 
+ on Same Time Next Week.
+URL:https://www.trianglegoclub.org/games.htm
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 W Morgan St, Suite 113
+ , Raleigh, NC 27601";X-APPLE-RADIUS=70;X-TITLE="Side Quest Game Lounge + B
+ ar":geo:35.779689,-78.643706
+END:VEVENT
+BEGIN:VEVENT
 UID:r-pullen-ballroom-dance-20261202@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261202T190000
@@ -4445,6 +4481,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh,
  5.779847,-78.654724
 END:VEVENT
 BEGIN:VEVENT
+UID:r-nog-monday-run-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T193000
+SUMMARY:Monday run club · The Bend Bar (nOG)
+LOCATION:The Bend Bar and State of Beer\, 849 W Morgan St\, Raleigh\, NC 27
+ 603
+DESCRIPTION:Raleigh's long-running charity run club meets weekly\, with wal
+ kers and runners of all abilities and beer\, food and trivia afterward.\n\
+ nEvery Monday\; 3\, 4 or 5 mile routes\; arrive 15 min early on your first
+  night\n\nHow to join: Just show up\; sign a waiver on arrival\n\nBefore y
+ ou go: Check Instagram or the website for holiday schedule updates.\n\nhtt
+ ps://nogrunclub.com/morgan-street-run-club/\n\nListed on Same Time Next We
+ ek.
+URL:https://nogrunclub.com/morgan-street-run-club/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bend Bar and State of Beer":geo:3
+ 5.779847,-78.654724
+END:VEVENT
+BEGIN:VEVENT
 UID:r-trivia-ponysaurus-20261130@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20261130T190000
@@ -4557,6 +4613,24 @@ UID:r-trivia-ponysaurus-20270111@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
+SUMMARY:Trivia night · Ponysaurus Raleigh
+LOCATION:Ponysaurus Brewing Co. Raleigh (Raleigh Iron Works)\, 2221 Iron Wo
+ rks Dr\, Suite 100\, Raleigh\, NC 27604
+DESCRIPTION:Weekly live-hosted pub trivia at the brewery's Raleigh Iron Wor
+ ks taproom. Teams answer on their phones and winners get beer prizes.\n\nE
+ very Monday\, hosted by Geeks Who Drink\n\nHow to join: Just show up\n\nBe
+ fore you go: Check holiday schedule\n\nhttps://ponysaurusbrewing.com/ralei
+ gh\n\nListed on Same Time Next Week.
+URL:https://ponysaurusbrewing.com/raleigh
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Suite 
+ 100, Raleigh, NC 27604";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing Co. 
+ Raleigh (Raleigh Iron Works)":geo:35.808721,-78.619484
+END:VEVENT
+BEGIN:VEVENT
+UID:r-trivia-ponysaurus-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T210000
 SUMMARY:Trivia night · Ponysaurus Raleigh
 LOCATION:Ponysaurus Brewing Co. Raleigh (Raleigh Iron Works)\, 2221 Iron Wo
  rks Dr\, Suite 100\, Raleigh\, NC 27604
@@ -5249,6 +5323,27 @@ UID:r-shepherds-table-20270115@same-time-next-week
 DTSTAMP:20261201T120000Z
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270118@same-time-next-week
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/New_York:20270118T090000
+DTEND;TZID=America/New_York:20270118T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603
