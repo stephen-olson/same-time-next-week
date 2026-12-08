@@ -1,0 +1,12 @@
+URL: https://thescrapexchange.as.me/IntroToCrochet
+Fetched: 2026-12-08T16:49:20Z (HTTP 200, rendered via headless browser, ended at https://thescrapexchange.as.me/schedule/45543d55/?appointmentTypeIds[]=94292637)
+For listings: d-yay-you-re-gonna-crochet
+Page title: Schedule Appointment with The Scrap Exchange
+Description: Schedule your appointment online The Scrap Exchange
+
+Lines with dates, times, prices or the listing's name:
+Login
+The Scrap Exchange
+Select Class
+Quantity:
+Time Zone:Eastern Time (GMT-05:00)

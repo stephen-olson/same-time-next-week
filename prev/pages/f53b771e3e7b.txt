@@ -1,0 +1,14 @@
+URL: https://triangleland.org/wp-json/tribe/events/v1/events
+Fetched: 2026-12-02T07:03:48Z (HTTP 200)
+For listings: c-speed-hike
+
+Events from JSON API (title | start | place | url):
+- Friday Under the Stars | 2026-12-04 18:00:00 | Three Bears (Private Preserve) | https://triangleland.org/event/friday-under-the-stars-11
+- Saturday Birding at Brumley | 2026-12-05 08:30:00 | Brumley North Nature Preserve | https://triangleland.org/event/saturday-birding-at-brumley-7
+- Morning Hike at White Pines | 2026-12-05 09:00:00 | White Pines Nature Preserve | https://triangleland.org/event/morning-hike-at-white-pines-2
+- Nature Journaling Hike | 2026-12-06 09:00:00 | Williamson Farm and Nature Preserve | https://triangleland.org/event/nature-journaling-hike
+- Birding with Wake Audubon | 2026-12-11 08:00:00 | Williamson Farm and Nature Preserve | https://triangleland.org/event/birding-with-wake-audubon-12
+- Get Wild: Nature Detectives! | 2026-12-12 13:30:00 | Johnston Mill Preserve Secondary Entrance | https://triangleland.org/event/get-wild-nature-detectives
+- Trail Talks with TLC: Brumley South | 2026-12-18 09:00:00 | Brumley South- University Station Entrance | https://triangleland.org/event/trail-talks-with-tlc-brumley-south
+- Winter Solstice Bird Walk | 2026-12-21 15:00:00 | Brumley North Nature Preserve | https://triangleland.org/event/winter-solstice-bird-walk-2
+- Speed Hike at Johnston Mill | 2026-12-26 09:00:00 | Johnston Mill Main Entrance | https://triangleland.org/event/speed-hike-at-johnston-mill-8
