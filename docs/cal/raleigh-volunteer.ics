@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261202@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261202T180000
 DTEND;TZID=America/New_York:20261202T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -50,7 +50,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261209@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -72,7 +72,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261216@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -94,7 +94,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261223@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -116,7 +116,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20261230@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -138,7 +138,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20270106@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -160,7 +160,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-20270113@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
 SUMMARY:Food Bank sort\, Wednesday evening · Raleigh branch
@@ -182,7 +182,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DTEND;TZID=America/New_York:20261205T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -203,7 +203,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -224,7 +224,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261219@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -245,7 +245,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261226@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261226T090000
 DTEND;TZID=America/New_York:20261226T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -266,7 +266,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20270102@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -287,7 +287,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20270109@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -308,7 +308,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-2-20270116@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T113000
 SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
@@ -329,7 +329,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261221@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -349,7 +349,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261222@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -369,7 +369,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261223@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Holiday meal packing · Christ the King Presbyterian
@@ -389,7 +389,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-food-bank-sort-3-20261211@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T130000
 DTEND;TZID=America/New_York:20261211T153000
 SUMMARY:Food Bank sort\, Friday afternoon · Raleigh branch
@@ -410,8 +410,30 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
+UID:r-food-bank-sort-3-20261218@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20261218T130000
+DTEND;TZID=America/New_York:20261218T153000
+SUMMARY:Food Bank sort\, Friday afternoon · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Sort and repack donated food into family-size bags and boxes wi
+ th a big crew of other volunteers at the Food Bank's Raleigh warehouse.\n\
+ nFriday afternoons have open spots\; Friday mornings are waitlisted. The F
+ ood Bank is closed Dec 25.\n\nHow to join: Register online and pick the Fr
+ iday 1–3:30pm Warehouse Project slot on the volunteer calendar on the Ra
+ leigh location page. Spots are limited\, so book early.\n\nhttps://foodban
+ kcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
 UID:r-clothing-prep-shift-20261211@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T130000
 DTEND;TZID=America/New_York:20261211T160000
 SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
@@ -430,7 +452,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-clothing-prep-shift-20261218@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261218T130000
 DTEND;TZID=America/New_York:20261218T160000
 SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
@@ -448,8 +470,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
  teer Center":geo:35.849673,-78.590549
 END:VEVENT
 BEGIN:VEVENT
+UID:r-clothing-prep-shift-20270108@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270108T130000
+DTEND;TZID=America/New_York:20270108T160000
+SUMMARY:Clothing prep\, Friday afternoon · Note in the Pocket
+LOCATION:Note in the Pocket – Raleigh Volunteer Center\, 4730 Hargrove Rd
+ \, Raleigh\, NC 27616
+DESCRIPTION:Sort and quality-check donated clothing so it's ready for kids 
+ and families who need it\, working alongside other volunteers.\n\nHow to j
+ oin: Create an account on Note in the Pocket's volunteer portal and sign u
+ p for a Friday slot of 'Prep Clothing Donations in Raleigh - PM'.\n\nhttps
+ ://volunteer.noteinthepocket.org/need/detail/?need_id=637509\n\nListed on 
+ Same Time Next Week.
+URL:https://volunteer.noteinthepocket.org/need/detail/?need_id=637509
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
+  NC 27616";X-APPLE-RADIUS=70;X-TITLE="Note in the Pocket – Raleigh Volun
+ teer Center":geo:35.849673,-78.590549
+END:VEVENT
+BEGIN:VEVENT
 UID:r-holiday-express-volunteer-20261218@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T214500
 SUMMARY:Holiday Express volunteer · Pullen Park
@@ -469,7 +510,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-20261211@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T153000
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:Winterfaire volunteer · Moore Square
@@ -490,28 +531,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
  5
 END:VEVENT
 BEGIN:VEVENT
-UID:r-mural-painting-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261205T100000
-DTEND;TZID=America/New_York:20261205T130000
-SUMMARY:Mural painting volunteer · Brentwood Park
-LOCATION:Brentwood Park\, 3315 Vinson Ct\, Raleigh\, NC 27604
-DESCRIPTION:Help Raleigh Arts staff paint a big paint-by-number mural that'
- s part of refreshing the Brentwood neighborhood center. No art experience 
- needed.\n\nA Sunday\, Dec 6 slot is only a makeup date if Saturday is canc
- eled.\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volun
- teer system and sign up for the Dec 5 slot of 'Mural Painting at Brentwood
-  Park'.\n\nhttps://www.cervistech.com/acts/webreg/eventdetail.php?event_id
- =3380&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3380&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3315 Vinson Ct, Raleigh, N
- C 27604";X-APPLE-RADIUS=70;X-TITLE="Brentwood Park":geo:35.827275,-78.5979
- 12
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261206@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261206T160000
 DTEND;TZID=America/New_York:20261206T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -530,7 +551,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -549,7 +570,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -568,7 +589,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261219@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -587,7 +608,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261220@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261220T160000
 DTEND;TZID=America/New_York:20261220T214500
 SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
@@ -606,7 +627,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-sensory-friendly-holiday-express-20261206@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261206T123000
 DTEND;TZID=America/New_York:20261206T163000
 SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
@@ -625,7 +646,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-sensory-friendly-holiday-express-20261213@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T123000
 DTEND;TZID=America/New_York:20261213T163000
 SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
@@ -644,7 +665,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
 END:VEVENT
 BEGIN:VEVENT
 UID:r-invasive-plant-removal-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Invasive plant removal · Fallon Park
@@ -662,7 +683,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2601 Oxford Rd, Raleigh, N
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-open-house-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T093000
 DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Holiday Open House volunteer · Mordecai Historic Park
@@ -683,7 +704,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Mimosa St, Raleigh, NC 2
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T180000
 SUMMARY:Winterfaire volunteer\, Saturday · Moore Square
@@ -704,7 +725,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-trail-work-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T133000
 DTEND;TZID=America/New_York:20261212T150000
 SUMMARY:Trail work · Annie Louise Wilkerson Nature Preserve
@@ -724,7 +745,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5229 Awls Haven Dr, Raleig
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-3-20261213@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T170000
 SUMMARY:Winterfaire volunteer\, Sunday · Moore Square
@@ -745,7 +766,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-party-volunteer-20261220@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261220T150000
 DTEND;TZID=America/New_York:20261220T180000
 SUMMARY:Holiday party volunteer · Worthdale Community Center
@@ -764,7 +785,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
 END:VEVENT
 BEGIN:VEVENT
 UID:r-produce-giveaway-20261206@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261206T163000
 DTEND;TZID=America/New_York:20261206T183000
 SUMMARY:Share It! produce giveaway · Moore Square
@@ -782,8 +803,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC
  27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
+UID:r-produce-giveaway-20261213@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20261213T163000
+DTEND;TZID=America/New_York:20261213T183000
+SUMMARY:Share It! produce giveaway · Moore Square
+LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
+DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
+ ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
+ ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
+ ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
+ and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
+ 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
+ for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
+ g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
+URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
+ 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
+END:VEVENT
+BEGIN:VEVENT
 UID:r-cafe-shift-20261203@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261203T110000
 DTEND;TZID=America/New_York:20261203T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -802,7 +842,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261205@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -821,7 +861,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261215@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261215T110000
 DTEND;TZID=America/New_York:20261215T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -840,7 +880,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261216@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -859,7 +899,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261229@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -878,7 +918,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261230@same-time-next-week
-DTSTAMP:20261202T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T140000
 SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
@@ -897,7 +937,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20261212@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
 SUMMARY:Wildflower garden workday · Margaret Reid Garden
@@ -919,7 +959,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20270109@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:Wildflower garden workday · Margaret Reid Garden
@@ -940,29 +980,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
  )":geo:35.807476,-78.678361
 END:VEVENT
 BEGIN:VEVENT
-UID:r-shepherds-table-20261130@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261130T090000
-DTEND;TZID=America/New_York:20261130T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
-END:VEVENT
-BEGIN:VEVENT
 UID:r-shepherds-table-20261201@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261201T090000
 DTEND;TZID=America/New_York:20261201T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -983,7 +1002,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261202@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261202T090000
 DTEND;TZID=America/New_York:20261202T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1004,7 +1023,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261203@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261203T090000
 DTEND;TZID=America/New_York:20261203T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1025,7 +1044,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261204@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261204T090000
 DTEND;TZID=America/New_York:20261204T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1046,7 +1065,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261207@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1067,7 +1086,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261208@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T090000
 DTEND;TZID=America/New_York:20261208T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1088,7 +1107,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261209@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261209T090000
 DTEND;TZID=America/New_York:20261209T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1109,7 +1128,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261210@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1130,7 +1149,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261211@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T090000
 DTEND;TZID=America/New_York:20261211T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1151,7 +1170,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261214@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T090000
 DTEND;TZID=America/New_York:20261214T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1172,7 +1191,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261215@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261215T090000
 DTEND;TZID=America/New_York:20261215T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1193,7 +1212,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261216@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1214,7 +1233,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261217@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261217T090000
 DTEND;TZID=America/New_York:20261217T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1235,7 +1254,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261218@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261218T090000
 DTEND;TZID=America/New_York:20261218T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1256,7 +1275,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261221@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261221T090000
 DTEND;TZID=America/New_York:20261221T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1277,7 +1296,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261222@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261222T090000
 DTEND;TZID=America/New_York:20261222T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1298,7 +1317,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261223@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261223T090000
 DTEND;TZID=America/New_York:20261223T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1319,7 +1338,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261228@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1340,7 +1359,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261229@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1361,7 +1380,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261230@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1382,7 +1401,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270104@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270104T090000
 DTEND;TZID=America/New_York:20270104T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1403,7 +1422,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270105@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1424,7 +1443,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270106@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1445,7 +1464,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270107@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1466,7 +1485,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270108@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1487,7 +1506,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270111@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270111T090000
 DTEND;TZID=America/New_York:20270111T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1508,7 +1527,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270112@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1529,7 +1548,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270113@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T090000
 DTEND;TZID=America/New_York:20270113T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1550,7 +1569,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270114@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270114T090000
 DTEND;TZID=America/New_York:20270114T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1571,7 +1590,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270115@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270115T090000
 DTEND;TZID=America/New_York:20270115T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
@@ -1592,9 +1611,30 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh,
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20270118@same-time-next-week
-DTSTAMP:20261201T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270119@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270119T090000
+DTEND;TZID=America/New_York:20270119T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603
