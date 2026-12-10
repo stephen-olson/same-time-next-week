@@ -386,24 +386,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
  -78.927537
 END:VEVENT
 BEGIN:VEVENT
-UID:d-craft-and-draft-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T183000
-DTEND;TZID=America/New_York:20261201T203000
-SUMMARY:Craft & Draft · Crank Arm Brewing
-LOCATION:Crank Arm Brewing - Durham (Beckon Building)\, 620 Fernway Ave\, D
- urham\, NC 27701
-DESCRIPTION:Weekly social crafting night for knitters\, crocheters\, cross-
- stitchers and paper crafters at a downtown brewery.\n\nBring a work in pro
- gress\n\nHow to join: Just show up\n\nBefore you go: Meets every Tuesday. 
- Check holiday weeks.\n\nhttps://crankarmbrewing.com/events/\n\nListed on S
- ame Time Next Week.
-URL:https://crankarmbrewing.com/events/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
- C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham (Beckon Bui
- lding)":geo:35.999817,-78.904662
-END:VEVENT
-BEGIN:VEVENT
 UID:d-craft-and-draft-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T183000
@@ -654,6 +636,26 @@ UID:d-bull-city-run-club-20270113@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
+SUMMARY:Bull City Run Club · Bull City Running Co.
+LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
+ urham\, NC 27701
+DESCRIPTION:Durham's big weekly social run (Season 16) from the downtown ru
+ nning store\; all paces and lots of regulars.\n\nCheck-in 5:30-6:30pm\; ra
+ in or shine\; cup-free (bring a bottle)\n\nHow to join: Just show up and c
+ heck in\n\nBefore you go: The club's attendance-tracking season runs March
+  to November. Ask at check-in whether the winter runs keep the same time.\
+ n\nhttps://bullcityrunning.com/events/runclub/\n\nListed on Same Time Next
+  Week.
+URL:https://bullcityrunning.com/events/runclub/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
+ ntown":geo:36.002168,-78.903493
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bull-city-run-club-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T200000
 SUMMARY:Bull City Run Club · Bull City Running Co.
 LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
  urham\, NC 27701
@@ -1068,6 +1070,23 @@ UID:d-trivia-bull-mccabe-s-20270113@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T200000
 DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Trivia · Bull McCabe's
+LOCATION:Bull McCabe's Irish Pub\, 427 W Main St\, Durham\, NC 27701
+DESCRIPTION:Weekly downtown pub trivia run by Arturo Sanchez (Quiz From Hom
+ e)\; classic way to build a regular team.\n\nThree rounds\; also livestrea
+ med\n\nHow to join: Just show up\n\nBefore you go: Meets Wednesdays. Check
+  the start time on the Quiz From Home website before you go.\n\nhttps://qu
+ izfromhome.com/\n\nListed on Same Time Next Week.
+URL:https://quizfromhome.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC 
+ 27701";X-APPLE-RADIUS=70;X-TITLE="Bull McCabe's Irish Pub":geo:35.997132,-
+ 78.904534
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trivia-bull-mccabe-s-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T200000
+DTEND;TZID=America/New_York:20270120T220000
 SUMMARY:Trivia · Bull McCabe's
 LOCATION:Bull McCabe's Irish Pub\, 427 W Main St\, Durham\, NC 27701
 DESCRIPTION:Weekly downtown pub trivia run by Arturo Sanchez (Quiz From Hom
@@ -1977,6 +1996,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-food-bank-sort-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T090000
+DTEND;TZID=America/New_York:20270120T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-jam-20261203@same-time-next-week
 DTSTAMP:20261202T120000Z
 DTSTART;TZID=America/New_York:20261203T203000
@@ -2520,6 +2560,22 @@ UID:d-sewing-circle-20270106@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T190000
+SUMMARY:Sewing circle · The Scrap Exchange
+LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
+DESCRIPTION:Twice-monthly sewing meetup at the creative reuse center. Work 
+ on your own project with other sewists around.\n\nHow to join: Just show u
+ p\n\nBefore you go: Check holiday weeks.\n\nhttps://www.scrapexchange.org/
+ workshops\n\nListed on Same Time Next Week.
+URL:https://www.scrapexchange.org/workshops
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
+ m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
+ -78.927537
+END:VEVENT
+BEGIN:VEVENT
+UID:d-sewing-circle-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T170000
+DTEND;TZID=America/New_York:20270120T190000
 SUMMARY:Sewing circle · The Scrap Exchange
 LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
 DESCRIPTION:Twice-monthly sewing meetup at the creative reuse center. Work 
@@ -3689,23 +3745,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
-UID:d-morning-crochet-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T103000
-DTEND;TZID=America/New_York:20261201T120000
-SUMMARY:Morning Crochet · North Regional Library
-LOCATION:North Regional Library\, 221 Milton Rd\, Durham\, NC 27712
-DESCRIPTION:Drop-in crochet club at the library. Experienced crocheters and
-  beginners share tips and projects.\n\nEvery Tuesday morning\n\nHow to joi
- n: Just show up with a project\n\nBefore you go: Check holiday schedule\n\
- nhttps://durhamcountylibrary.libcal.com/event/16557108\n\nListed on Same T
- ime Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/16557108
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
- 27712";X-APPLE-RADIUS=70;X-TITLE="North Regional Library":geo:36.089268,-7
- 8.913685
-END:VEVENT
-BEGIN:VEVENT
 UID:d-morning-crochet-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T103000
@@ -3931,6 +3970,23 @@ UID:d-english-country-dance-20270113@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T193000
 DTEND;TZID=America/New_York:20270113T213000
+SUMMARY:English country dance · Reality Center
+LOCATION:The Reality Center\, 916 Lamond Ave\, Durham\, NC 27701
+DESCRIPTION:Weekly English country dancing run by Sun Assembly. All dances 
+ are taught and rotating partners make it easy to meet people.\n\nEvery Wed
+ nesday\; live music on 2nd and 4th Wednesdays\n\nHow to join: Just show up
+ \n\nBefore you go: Calendar lists dances through Dec 23\; check holiday sc
+ hedule\n\nhttps://sunassembly.org/\n\nListed on Same Time Next Week.
+URL:https://sunassembly.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="916 Lamond Ave, Durham, NC
+  27701";X-APPLE-RADIUS=70;X-TITLE="The Reality Center":geo:36.002334,-78.9
+ 08478
+END:VEVENT
+BEGIN:VEVENT
+UID:d-english-country-dance-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T193000
+DTEND;TZID=America/New_York:20270120T213000
 SUMMARY:English country dance · Reality Center
 LOCATION:The Reality Center\, 916 Lamond Ave\, Durham\, NC 27701
 DESCRIPTION:Weekly English country dancing run by Sun Assembly. All dances 
@@ -4272,24 +4328,6 @@ URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
   Pkwy, Suite 400, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Triangle Ro
  ck Club - Durham":geo:35.948871,-78.92482
-END:VEVENT
-BEGIN:VEVENT
-UID:d-glass-jog-run-club-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T180000
-DTEND;TZID=America/New_York:20261201T200000
-SUMMARY:Glass Jog Run Club · Glass Jug Beer Lab
-LOCATION:The Glass Jug Beer Lab (RTP)\, 5410 NC-55\, Suite V\, Durham\, NC 
- 27713
-DESCRIPTION:Weekly 2-mile walk or 5K jog that starts at a ballpark lot and 
- ends in the brewery's beer garden. All paces\, strollers and dogs welcome.
- \n\nWinter series\, Tuesdays\; meet at Parkwood Ballpark lot\n\nHow to joi
- n: Just show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.gl
- ass-jug.com/events\n\nListed on Same Time Next Week.
-URL:https://www.glass-jug.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
- m, NC 27713";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Beer Lab (RTP)":geo:
- 35.890441,-78.896264
 END:VEVENT
 BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261208@same-time-next-week
@@ -4759,22 +4797,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
  893959
 END:VEVENT
 BEGIN:VEVENT
-UID:d-trivia-dssolvr-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T190000
-DTEND;TZID=America/New_York:20261201T210000
-SUMMARY:Trivia · DSSOLVR Durham
-LOCATION:DSSOLVR Durham\, 630 Rigsbee Ave\, Durham\, NC 27701
-DESCRIPTION:Weekly live-hosted trivia at a Durham taproom that is also dog 
- friendly. Free to play.\n\nEvery Tuesday\; hosted by Hammered Trivia\n\nHo
- w to join: Just show up\n\nBefore you go: Check holiday schedule\n\nhttps:
- //dssolvr.com/events\n\nListed on Same Time Next Week.
-URL:https://dssolvr.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
- C 27701";X-APPLE-RADIUS=70;X-TITLE="DSSOLVR Durham":geo:36.001266,-78.8999
- 05
-END:VEVENT
-BEGIN:VEVENT
 UID:d-trivia-dssolvr-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T190000
@@ -4885,25 +4907,6 @@ URL:https://dssolvr.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="630 Rigsbee Ave, Durham, N
  C 27701";X-APPLE-RADIUS=70;X-TITLE="DSSOLVR Durham":geo:36.001266,-78.8999
  05
-END:VEVENT
-BEGIN:VEVENT
-UID:d-trivia-gizmo-durham-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T190000
-DTEND;TZID=America/New_York:20261201T210000
-SUMMARY:Trivia · Gizmo Brew Works Durham
-LOCATION:Gizmo Brew Works Durham Taproom\, 3109 Shannon Rd\, Ste 201\, Durh
- am\, NC 27707
-DESCRIPTION:Weekly live-hosted trivia at the Durham taproom of Gizmo Brew W
- orks. Free to play\, with beer and prizes.\n\nEvery Tuesday\; hosted by Ha
- mmered Trivia\n\nHow to join: Just show up\n\nBefore you go: Check holiday
-  schedule. No dated trivia post seen yet\; confirm the weekly night is sti
- ll running.\n\nhttps://www.gizmobrewworks.com/durham\n\nListed on Same Tim
- e Next Week.
-URL:https://www.gizmobrewworks.com/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3109 Shannon Rd, Ste 201, 
- Durham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Gizmo Brew Works Durham Tapro
- om":geo:35.968048,-78.955001
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trivia-gizmo-durham-20261208@same-time-next-week
@@ -5186,6 +5189,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
  ,-79.019118
 END:VEVENT
 BEGIN:VEVENT
+UID:d-duke-campus-farm-workday-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T090000
+DTEND;TZID=America/New_York:20270120T120000
+SUMMARY:Community work day · Duke Campus Farm
+LOCATION:Duke Campus Farm\, 4934 Friends School Rd\, Durham\, NC 27705
+DESCRIPTION:Hands-on vegetable farm work alongside the farm crew. It's open
+  to the public with no Duke affiliation or farming experience needed.\n\nA
+ lso Fridays 1–4 PM\n\nHow to join: Add your name to the farm's Google Sh
+ eet sign-up (linked on the page). No one is turned away at the gate. Group
+ s larger than 5 should email dukecampusfarm@duke.edu at least 48 hours ahe
+ ad.\n\nBefore you go: The fall season started Sept 4\, 2026 with no end da
+ te given. Confirm December–January sessions are still running.\n\nhttps:
+ //farm.duke.edu/get-involved/community-work-days\n\nListed on Same Time Ne
+ xt Week.
+URL:https://farm.duke.edu/get-involved/community-work-days
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4934 Friends School Rd, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Duke Campus Farm":geo:36.002061
+ ,-79.019118
+END:VEVENT
+BEGIN:VEVENT
 UID:d-kdb-museum-invasives-20261211@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T143000
@@ -5241,26 +5265,6 @@ URL:https://www.keepdurhambeautiful.org/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
   NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
  Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
-END:VEVENT
-BEGIN:VEVENT
-UID:d-crayons2calculators-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T113000
-DTEND;TZID=America/New_York:20261201T133000
-SUMMARY:Teacher warehouse shifts · Crayons2Calculators
-LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
-  St\, Durham\, NC 27703
-DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
- rs and organize donations alongside other volunteers in the warehouse.\n\n
- Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
- a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
-  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
- around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
- ons2calculators\n\nListed on Same Time Next Week.
-URL:https://www.bullcityschools.org/crayons2calculators
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
- 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
- S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crayons2calculators-20261203@same-time-next-week
@@ -5501,25 +5505,6 @@ URL:https://www.bullcityschools.org/crayons2calculators
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
  S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
-UID:d-blues-jam-blue-note-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T190000
-DTEND;TZID=America/New_York:20261201T220000
-SUMMARY:Tuesday night blues jam · The Blue Note Grill
-LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
-DESCRIPTION:Durham's long-running weekly open blues jam hosted with the Tri
- angle Blues Society—bring your instrument to sit in or grab dinner and l
- isten.\n\nSign-ups start around 6pm\; backline amps\, drum kit and PA prov
- ided\n\nHow to join: Just show up and put your name on the jam sign-up lis
- t (or come just to listen).\n\nBefore you go: First-come seating fills up\
- ; check Triangle Blues Society around holiday weeks.\n\nhttps://www.triang
- leblues.com/\n\nListed on Same Time Next Week.
-URL:https://www.triangleblues.com/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
-  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
- 78.903094
 END:VEVENT
 BEGIN:VEVENT
 UID:d-blues-jam-blue-note-20261208@same-time-next-week
@@ -5773,6 +5758,25 @@ UID:d-bretts-open-mic-20270113@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Brett's open mic · The Blue Note Grill
+LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
+DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and
+  variety open mic hosted by Brett Chambers with a warm neighborhood crowd.
+ \n\nHosted by Brett Chambers\; backline provided\, first-come seating\n\nH
+ ow to join: Pay $5 at the door\; sign up when you arrive if you'd like to 
+ play\, or come just to watch.\n\nBefore you go: Check The Blue Note Grill 
+ calendar around holiday weeks.\n\nhttps://www.thebluenotegrill.com/events\
+ n\nListed on Same Time Next Week.
+URL:https://www.thebluenotegrill.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
+  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Blue Note Grill":geo:36.003863,-
+ 78.903094
+END:VEVENT
+BEGIN:VEVENT
+UID:d-bretts-open-mic-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T220000
 SUMMARY:Brett's open mic · The Blue Note Grill
 LOCATION:The Blue Note Grill\, 709 Washington St\, Durham\, NC 27701
 DESCRIPTION:A 25-year Durham institution—weekly acoustic\, soul\, R&B and

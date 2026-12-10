@@ -153,23 +153,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-midday-bagging-20261201@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261201T120000
-DTEND;TZID=America/New_York:20261201T143000
-SUMMARY:Midday fresh food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
- o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
- gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
- .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
- et started.\n\nBefore you go: Check for a holiday break in late December.\
- n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-midday-bagging-20261202@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261202T120000
@@ -480,6 +463,23 @@ UID:c-table-midday-bagging-20270119@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270119T120000
 DTEND;TZID=America/New_York:20270119T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-midday-bagging-20270120@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270120T120000
+DTEND;TZID=America/New_York:20270120T143000
 SUMMARY:Midday fresh food bagging · TABLE
 LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
 DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
