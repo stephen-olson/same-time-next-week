@@ -822,25 +822,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC
  27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
-UID:r-cafe-shift-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T110000
-DTEND;TZID=America/New_York:20261203T140000
-SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
-LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
-DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
- \, run food and drinks\, bus tables and wash dishes alongside regulars and
-  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
- 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
- Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
- lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
- lots/MmelKFTo6h\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
-  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
- -78.643532
-END:VEVENT
-BEGIN:VEVENT
 UID:r-cafe-shift-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
@@ -978,27 +959,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
   NC (corner of Dixie Trail and Lewis Farm Rd)";X-APPLE-RADIUS=70;X-TITLE="
  Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter
  )":geo:35.807476,-78.678361
-END:VEVENT
-BEGIN:VEVENT
-UID:r-shepherds-table-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261204@same-time-next-week
@@ -1635,6 +1595,27 @@ UID:r-shepherds-table-20270121@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270121T090000
 DTEND;TZID=America/New_York:20270121T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

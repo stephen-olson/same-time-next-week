@@ -27,27 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261204@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261204T090000
@@ -535,6 +514,27 @@ UID:d-food-bank-sort-20270121@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270121T090000
 DTEND;TZID=America/New_York:20270121T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
+UID:d-food-bank-sort-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T113000
 SUMMARY:Food Bank sort · Durham branch
 LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
   1607 Hamlin Rd\, Building F\, Durham\, NC 27704
@@ -1385,25 +1385,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC
  27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
-UID:r-cafe-shift-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T110000
-DTEND;TZID=America/New_York:20261203T140000
-SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
-LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
-DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
- \, run food and drinks\, bus tables and wash dishes alongside regulars and
-  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
- 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
- Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
- lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
- lots/MmelKFTo6h\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
-  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
- -78.643532
-END:VEVENT
-BEGIN:VEVENT
 UID:r-cafe-shift-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
@@ -1891,23 +1872,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-midday-bagging-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T120000
-DTEND;TZID=America/New_York:20261203T143000
-SUMMARY:Midday fresh food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
- o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
- gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
- .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
- et started.\n\nBefore you go: Check for a holiday break in late December.\
- n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-midday-bagging-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T120000
@@ -2291,26 +2255,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
  f Chapel Hill)":geo:35.970336,-79.071107
 END:VEVENT
 BEGIN:VEVENT
-UID:d-crayons2calculators-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T113000
-DTEND;TZID=America/New_York:20261203T133000
-SUMMARY:Teacher warehouse shifts · Crayons2Calculators
-LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
-  St\, Durham\, NC 27703
-DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
- rs and organize donations alongside other volunteers in the warehouse.\n\n
- Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
- a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
-  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
- around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
- ons2calculators\n\nListed on Same Time Next Week.
-URL:https://www.bullcityschools.org/crayons2calculators
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
- 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
- S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
 UID:d-crayons2calculators-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T113000
@@ -2549,27 +2493,6 @@ URL:https://www.bullcityschools.org/crayons2calculators
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
  S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
-UID:r-shepherds-table-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261204@same-time-next-week
@@ -3206,6 +3129,27 @@ UID:r-shepherds-table-20270121@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270121T090000
 DTEND;TZID=America/New_York:20270121T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

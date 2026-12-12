@@ -254,24 +254,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="227 S Wilmington St, Ralei
  ":geo:35.777431,-78.638183
 END:VEVENT
 BEGIN:VEVENT
-UID:r-open-mic-rebus-works-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T173000
-DTEND;TZID=America/New_York:20261203T200000
-SUMMARY:Open mic · Rebus Works
-LOCATION:Rebus Works\, 301-2 Kinsey St\, Raleigh\, NC 27603
-DESCRIPTION:First-Thursday open mic for music\, poetry and comedy in a smal
- l Boylan Heights gallery and community space. The crowd is friendly and th
- e regulars return each month.\n\nSign-up starts at 5pm\; the house backing
-  band is available if you want it\n\nHow to join: Sign up in person from 5
- pm\n\nBefore you go: Rebus Works skips January (closed Jan 5–9). Februar
- y's date isn't posted yet.\n\nhttps://www.rebusworks.us/calendar\n\nListed
-  on Same Time Next Week.
-URL:https://www.rebusworks.us/calendar
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="301-2 Kinsey St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Rebus Works":geo:35.776905,-78.649638
-END:VEVENT
-BEGIN:VEVENT
 UID:r-open-mic-rebus-works-20261210@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261210T173000
@@ -656,24 +638,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="319 W Davie St, Raleigh, N
  44275
 END:VEVENT
 BEGIN:VEVENT
-UID:r-stonewall-run-club-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T183000
-DTEND;TZID=America/New_York:20261203T213000
-SUMMARY:Stonewall Run Club · Wolfe & Porter
-LOCATION:Wolfe & Porter\, 905 W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Inclusive social run club for all levels\, explicitly pitched a
- s a way to exercise and meet people. The bar's Tuesday trivia starts right
-  after.\n\n1-5 mile routes\, then drinks and socializing\n\nHow to join: A
- rrive 5-10 minutes early to sign a waiver on your phone\; ask for the dire
- ctors\, Aaron or Tyler\n\nBefore you go: Meets at Wolfe & Porter.\n\nhttps
- ://stonewallraleigh.org/run-club/\n\nListed on Same Time Next Week.
-URL:https://stonewallraleigh.org/run-club/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="905 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Wolfe & Porter":geo:35.781125,-78.655
- 823
-END:VEVENT
-BEGIN:VEVENT
 UID:r-stonewall-run-club-20261208@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261208T183000
@@ -1048,23 +1012,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3709 Neil St, Raleigh, NC
  78.686029
 END:VEVENT
 BEGIN:VEVENT
-UID:r-pony-run-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T180000
-DTEND;TZID=America/New_York:20261203T193000
-SUMMARY:Pony Run · Ponysaurus Brewing
-LOCATION:Ponysaurus Brewing (Raleigh Iron Works)\, 2221 Iron Works Dr\, Ste
-  100\, Raleigh\, NC
-DESCRIPTION:Weekly group run from the Ponysaurus taproom\, part of Fleet Fe
- et Raleigh's run-club lineup\, with a post-run drink.\n\nHow to join: Just
-  show up\n\nBefore you go: Check holiday weeks.\n\nhttps://fleetfeet.com/s
- /raleigh/events/pub-runs-run-clubs\n\nListed on Same Time Next Week.
-URL:https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Ste 10
- 0, Raleigh, NC";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing (Raleigh Iro
- n Works)":geo:35.808721,-78.619484
-END:VEVENT
-BEGIN:VEVENT
 UID:r-pony-run-20261210@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261210T180000
@@ -1379,23 +1326,6 @@ URL:https://www.theraleighbeergarden.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="614 Glenwood Ave, Ste B, R
  aleigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="Raleigh Beer Garden":geo:35.7
  8751,-78.647131
-END:VEVENT
-BEGIN:VEVENT
-UID:r-trivia-raleigh-brewing-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T210000
-SUMMARY:Trivia · Raleigh Brewing
-LOCATION:Raleigh Brewing Company\, 3709 Neil St\, Raleigh\, NC 27607
-DESCRIPTION:Weekly Thursday team trivia at a brewery near NC State. The sam
- e brewery hosts the run club\, bike ride\, craft night and bluegrass jam\,
-  so regulars overlap.\n\nHow to join: Just show up\n\nBefore you go: Check
-  Christmas Eve (Dec 24) and holiday weeks.\n\nhttps://www.raleighbrewing.c
- om/neil-street\n\nListed on Same Time Next Week.
-URL:https://www.raleighbrewing.com/neil-street
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3709 Neil St, Raleigh, NC 
- 27607";X-APPLE-RADIUS=70;X-TITLE="Raleigh Brewing Company":geo:35.793005,-
- 78.686029
 END:VEVENT
 BEGIN:VEVENT
 UID:r-trivia-raleigh-brewing-20261210@same-time-next-week
@@ -1914,27 +1844,6 @@ URL:https://www.raleighrescue.org/volunteer
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1417 Clifton St, Raleigh, 
  NC 27604";X-APPLE-RADIUS=70;X-TITLE="Christ the King Presbyterian Church (
  packing and distribution site)":geo:35.797105,-78.626713
-END:VEVENT
-BEGIN:VEVENT
-UID:r-silent-book-club-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T183000
-DTEND;TZID=America/New_York:20261203T200000
-SUMMARY:Silent Book Club · Oberlin Regional Library
-LOCATION:Oberlin Regional Library (Wake County Public Libraries)\, 1930 Cla
- rk Ave\, Raleigh\, NC 27605
-DESCRIPTION:Official Silent Book Club chapter: bring any book. The intro ro
- und gives a low-pressure way to meet other readers.\n\nOptional round of i
- ntroductions sharing what you're reading\, then quiet reading\n\nHow to jo
- in: Register through the Eventbrite link on the Wake County event page\n\n
- Before you go: Dec 3 is on. The club may skip Jan 7 and restart in Februar
- y.\n\nhttps://www.wake.gov/events/silent-book-club-oberlin-regional-librar
- y-19\n\nListed on Same Time Next Week.
-URL:https://www.wake.gov/events/silent-book-club-oberlin-regional-library-1
- 9
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1930 Clark Ave, Raleigh, N
- C 27605";X-APPLE-RADIUS=70;X-TITLE="Oberlin Regional Library (Wake County 
- Public Libraries)":geo:35.789673,-78.657908
 END:VEVENT
 BEGIN:VEVENT
 UID:r-silent-book-club-20270107@same-time-next-week
@@ -2879,6 +2788,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Glen Eden Dr, Raleigh
  er":geo:35.826793,-78.684631
 END:VEVENT
 BEGIN:VEVENT
+UID:r-international-folk-dancing-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T183000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:International folk dancing · Glen Eden Pilot Park
+LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
+ h\, NC 27612
+DESCRIPTION:Circle and line dances from cultures around the world\, with no
+  partner needed. The Raleigh International Folk Dancers have met on Friday
+ s since 1968\, and the early part of the night is for teaching easier danc
+ es.\n\nEasier dances are taught early in the evening. From December it may
+  end at 9pm. On holiday weekends\, check with the group first.\n\nHow to j
+ oin: Just show up\n\nhttps://www.trianglefolkdancers.org/home/rifd\n\nList
+ ed on Same Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/rifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Glen Eden Dr, Raleigh
+ , NC 27612";X-APPLE-RADIUS=70;X-TITLE="Glen Eden Pilot Park Community Cent
+ er":geo:35.826793,-78.684631
+END:VEVENT
+BEGIN:VEVENT
 UID:r-food-bank-sort-3-20261211@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261211T130000
@@ -3530,25 +3459,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC
  27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
-UID:r-cafe-shift-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T110000
-DTEND;TZID=America/New_York:20261203T140000
-SUMMARY:Pay-what-you-can cafe shift · A Place at the Table
-LOCATION:A Place at the Table\, 300 W Hargett St\, Raleigh\, NC 27601
-DESCRIPTION:Help run downtown Raleigh's pay-what-you-can cafe: greet guests
- \, run food and drinks\, bus tables and wash dishes alongside regulars and
-  other volunteers.\n\nShift times vary by day (8–11am\, 11am–2pm\, or 
- 12–3pm)\; pick your slot on Activate Good\n\nHow to join: Sign up for a 
- Sunday timeslot ('Community and Good Food for All!') on Activate Good's vo
- lunteer portal (free account).\n\nhttps://volunteer.activategood.org/times
- lots/MmelKFTo6h\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/timeslots/MmelKFTo6h
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
-  NC 27601";X-APPLE-RADIUS=70;X-TITLE="A Place at the Table":geo:35.778474,
- -78.643532
-END:VEVENT
-BEGIN:VEVENT
 UID:r-cafe-shift-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
@@ -3902,23 +3812,6 @@ URL:https://www.meetup.com/living-poetry/events/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1610 Automotive Way, Ralei
  gh, NC";X-APPLE-RADIUS=70;X-TITLE="Tap Yard Raleigh":geo:35.800288,-78.624
  011
-END:VEVENT
-BEGIN:VEVENT
-UID:r-drop-in-improv-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T210000
-SUMMARY:Drop-in improv class · Leela Improv Theatre
-LOCATION:Leela Improv Theatre\, 309 N Boylan Ave\, Raleigh\, NC 27603
-DESCRIPTION:Weekly drop-in improv class for adults with no experience neede
- d. Games are played in a group\, and the class often goes for a drink afte
- rward.\n\nEvery Thursday\; arrive by 6:55\n\nHow to join: Book a spot onli
- ne for that Thursday\n\nBefore you go: Check holiday schedule\n\nhttps://l
- eela-nc.com/drop-in/\n\nListed on Same Time Next Week.
-URL:https://leela-nc.com/drop-in/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="309 N Boylan Ave, Raleigh,
-  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Leela Improv Theatre":geo:35.784333,
- -78.649091
 END:VEVENT
 BEGIN:VEVENT
 UID:r-drop-in-improv-20261210@same-time-next-week
@@ -4576,27 +4469,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
  )":geo:35.807476,-78.678361
 END:VEVENT
 BEGIN:VEVENT
-UID:r-shepherds-table-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
-END:VEVENT
-BEGIN:VEVENT
 UID:r-shepherds-table-20261204@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261204T090000
@@ -5231,6 +5103,27 @@ UID:r-shepherds-table-20270121@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270121T090000
 DTEND;TZID=America/New_York:20270121T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

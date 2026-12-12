@@ -1044,25 +1044,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="427 W Main St, Durham, NC
  78.904534
 END:VEVENT
 BEGIN:VEVENT
-UID:d-board-game-night-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T230000
-SUMMARY:Board game night · Moon Dog Meadery
-LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
- , NC 27705
-DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
-  newcomers into games\, so it's built for meeting people.\n\nHosted by the
-  Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
- Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
- nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
-  Next Week.
-URL:https://www.meetup.com/durham-geeks
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
- rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
- :geo:36.015476,-78.919191
-END:VEVENT
-BEGIN:VEVENT
 UID:d-board-game-night-20261207@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261207T190000
@@ -1453,27 +1434,6 @@ URL:https://durhamcountylibrary.libcal.com/event/17022971
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham, 
  NC 27701";X-APPLE-RADIUS=70;X-TITLE="Durham County Main Library, Meeting R
  oom #4347":geo:35.994988,-78.89725
-END:VEVENT
-BEGIN:VEVENT
-UID:d-food-bank-sort-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T090000
-DTEND;TZID=America/New_York:20261203T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261204@same-time-next-week
@@ -1980,25 +1940,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
-UID:d-improv-jam-20261203@same-time-next-week
-DTSTAMP:20261202T120000Z
-DTSTART;TZID=America/New_York:20261203T203000
-DTEND;TZID=America/New_York:20261203T213000
-SUMMARY:Free improv jam · Mettlesome
-LOCATION:Mettlesome (Golden Belt)\, 800 Taylor St\, Suite 9-156\, Durham\, 
- NC 27701
-DESCRIPTION:Free weekly improv jam: names go in a bucket and everyone gets 
- on stage\; beginner-friendly on-ramp to Mettlesome's community.\n\nHarold 
- Night show ($8) at 7:30pm\, just before the jam\n\nHow to join: Just show 
- up. Mettlesome's Improv 101 classes start in early January 2027 (registrat
- ion opens in early December).\n\nBefore you go: Dec 3 is a Free Musical Im
- prov Jam\; check Mettlesome's calendar for later dates.\n\nhttps://thisism
- ettlesome.com/live/2026/12/3/musical-improv-jam\n\nListed on Same Time Nex
- t Week.
-URL:https://thisismettlesome.com/live/2026/12/3/musical-improv-jam
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 Taylor St, Suite 9-156
- , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Mettlesome (Golden Belt)":g
- eo:35.991895,-78.889668
+UID:d-food-bank-sort-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T090000
+DTEND;TZID=America/New_York:20270122T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
 UID:d-improv-games-20261212@same-time-next-week
@@ -2359,24 +2319,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
  oom #4347":geo:35.994988,-78.89725
 END:VEVENT
 BEGIN:VEVENT
-UID:d-spanish-conversation-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T173000
-DTEND;TZID=America/New_York:20261203T183000
-SUMMARY:Spanish conversation · Dulce Cafe
-LOCATION:Dulce Cafe\, 5826 Fayetteville Rd\, Ste 106\, Durham\, NC 27713
-DESCRIPTION:Weekly drop-in Spanish conversation group\; same faces every Th
- ursday.\n\nDrop-in\; all levels from advanced beginner to native\n\nHow to
-  join: RSVP on Meetup (Durham Spanish Conversation Cafe) and drop in\n\nBe
- fore you go: Check the library calendar for upcoming dates. About 7 miles 
- south of downtown.\n\nhttps://www.meetup.com/durham-spanish-conversation-c
- afe/\n\nListed on Same Time Next Week.
-URL:https://www.meetup.com/durham-spanish-conversation-cafe/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste 
- 106, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Dulce Cafe":geo:35.92042
- 7,-78.929084
-END:VEVENT
-BEGIN:VEVENT
 UID:d-spanish-conversation-20261210@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261210T173000
@@ -2663,27 +2605,6 @@ DESCRIPTION:An all-paces group trail run that explores a new local trail ea
  ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
  lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
 URL:https://bullcityrunning.com/events/runclub/
-END:VEVENT
-BEGIN:VEVENT
-UID:d-d-and-d-night-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T183000
-DTEND;TZID=America/New_York:20261203T223000
-SUMMARY:D&D Adventurers League · Atomic Empire
-LOCATION:Atomic Empire\, 3400 Westgate Dr\, Durham\, NC 27707
-DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
- lay with whoever else signs up\, so the table is a ready-made social group
- \, and no experience is needed.\n\nBring dice (sold in the store)\, a penc
- il and paper\, and a miniature or marker.\n\nHow to join: Check for open s
- eats on the store's Warhorn page (look for DDEX games)\, then register and
-  pay on the Atomic Empire website. A pre-made character sheet is optional.
- \n\nBefore you go: Jan–Feb 2027 dates aren't posted yet. Dec 24 and Dec 
- 31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
- d on Same Time Next Week.
-URL:https://www.atomicempire.com/Store/Event/313
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
- NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
- 03
 END:VEVENT
 BEGIN:VEVENT
 UID:d-d-and-d-night-20261210@same-time-next-week
@@ -4097,6 +4018,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  388,-78.954678
 END:VEVENT
 BEGIN:VEVENT
+UID:d-social-stitchers-20270122@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270122T140000
+DTEND;TZID=America/New_York:20270122T153000
+SUMMARY:Social Stitchers · Southwest Regional Library
+LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
+DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
+ ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
+ n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
+ iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
+ Listed on Same Time Next Week.
+URL:https://durhamcountylibrary.libcal.com/event/17010290
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
+ C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
+ 388,-78.954678
+END:VEVENT
+BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T110000
@@ -4402,23 +4340,6 @@ URL:https://www.glass-jug.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5410 NC-55, Suite V, Durha
  m, NC 27713";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Beer Lab (RTP)":geo:
  35.890441,-78.896264
-END:VEVENT
-BEGIN:VEVENT
-UID:d-latinos-and-latinas-run-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T183000
-DTEND;TZID=America/New_York:20261203T203000
-SUMMARY:Latinos & Latinas Run Club · Glass Jug Downtown
-LOCATION:The Glass Jug Downtown (Durham Central Park)\, 545 Foster St\, Sui
- te 10\, Durham\, NC 27701
-DESCRIPTION:Weekly downtown run from the Glass Jug taproom at Durham Centra
- l Park\, followed by drinks together.\n\nEvery Thursday\; downtown run the
- n beers\n\nHow to join: Just show up\n\nBefore you go: Check holiday sched
- ule\n\nhttps://www.glass-jug.com/events\n\nListed on Same Time Next Week.
-URL:https://www.glass-jug.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
- urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
-  Central Park)":geo:36.000998,-78.901535
 END:VEVENT
 BEGIN:VEVENT
 UID:d-latinos-and-latinas-run-20261210@same-time-next-week
@@ -5209,26 +5130,6 @@ URL:https://www.keepdurhambeautiful.org/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
   NC 27704";X-APPLE-RADIUS=70;X-TITLE="Museum of Life and Science grounds (
  Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
-END:VEVENT
-BEGIN:VEVENT
-UID:d-crayons2calculators-20261203@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261203T113000
-DTEND;TZID=America/New_York:20261203T133000
-SUMMARY:Teacher warehouse shifts · Crayons2Calculators
-LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
-  St\, Durham\, NC 27703
-DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
- rs and organize donations alongside other volunteers in the warehouse.\n\n
- Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
- a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
-  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
- around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
- ons2calculators\n\nListed on Same Time Next Week.
-URL:https://www.bullcityschools.org/crayons2calculators
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
- 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
- S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 BEGIN:VEVENT
 UID:d-crayons2calculators-20261208@same-time-next-week
