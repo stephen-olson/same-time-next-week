@@ -838,6 +838,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
+UID:d-saturday-group-run-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T080000
+DTEND;TZID=America/New_York:20270123T100000
+SUMMARY:Saturday morning run club · Bull City Running Co.
+LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
+ urham\, NC 27701
+DESCRIPTION:Weekly Saturday morning group run from the downtown shop\; good
+  weekend complement to the Wednesday club.\n\nHow to join: Just show up\n\
+ nBefore you go: Bull City Running also hosts Trail Run Sundays at 8am on r
+ otating local trails.\n\nhttps://bullcityrunning.com/events/runclub/\n\nLi
+ sted on Same Time Next Week.
+URL:https://bullcityrunning.com/events/runclub/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
+ ntown":geo:36.002168,-78.903493
+END:VEVENT
+BEGIN:VEVENT
 UID:d-crunk-run-club-20261207@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
@@ -1515,27 +1533,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
  oom #4347":geo:35.994988,-78.89725
 END:VEVENT
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
@@ -2040,6 +2037,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-food-bank-sort-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-games-20261212@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T130000
@@ -2080,6 +2098,24 @@ UID:d-improv-games-20270109@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
+SUMMARY:Improv jam · Moon Dog Meadery
+LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
+ , NC 27705
+DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
+ or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
+URL:https://www.meetup.com/durham-community-improv-jam/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
+ :geo:36.015476,-78.919191
+END:VEVENT
+BEGIN:VEVENT
+UID:d-improv-games-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T130000
+DTEND;TZID=America/New_York:20270123T150000
 SUMMARY:Improv jam · Moon Dog Meadery
 LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
@@ -2993,27 +3029,6 @@ URL:https://www.carolinadanceclub.com/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
  , NC";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge No. 735":geo:35.855949
  ,-78.671665
-END:VEVENT
-BEGIN:VEVENT
-UID:r-first-friday-art-walk-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T180000
-DTEND;TZID=America/New_York:20261204T210000
-SUMMARY:First Friday art walk · Downtown Raleigh
-LOCATION:Artspace and downtown galleries\, 201 E Davie St\, Raleigh\, NC 27
- 601
-DESCRIPTION:Free self-guided monthly walk through galleries\, studios and a
- lternative art spaces downtown\, with openings\, music and food.\n\nDozens
-  of downtown galleries and studios take part\, each with its own hours. Ar
- tspace is open 4–10pm\, with a sensory-friendly hour from 4–6pm.\n\nHo
- w to join: Just show up\; the venue list is on the Downtown Raleigh Allian
- ce First Friday page\n\nBefore you go: The January 2027 First Friday falls
-  on New Year's Day. Confirm whether it runs.\n\nhttps://downtownraleigh.or
- g/first-friday-raleigh\n\nListed on Same Time Next Week.
-URL:https://downtownraleigh.org/first-friday-raleigh
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="201 E Davie St, Raleigh, N
- C 27601";X-APPLE-RADIUS=70;X-TITLE="Artspace and downtown galleries":geo:3
- 5.775557,-78.63667
 END:VEVENT
 BEGIN:VEVENT
 UID:r-byo-craft-night-20261209@same-time-next-week
@@ -4351,6 +4366,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
+UID:r-food-bank-sort-2-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T113000
+SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
+LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
+ Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
+ lvd)
+DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
+ ng beside the same crews is an easy way to talk to people.\n\nThere's also
+  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
+ ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
+ go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
+ s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
+URL:https://foodbankcenc.org/locations/raleigh/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
+ , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
+ ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
+ 35.803883,-78.618074
+END:VEVENT
+BEGIN:VEVENT
 UID:r-holiday-meal-packing-20261221@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261221
@@ -4638,27 +4674,6 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
  d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
- NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
- 03
-END:VEVENT
-BEGIN:VEVENT
-UID:d-friday-night-magic-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Friday Night Magic · Atomic Empire
-LOCATION:Atomic Empire\, 3400 Westgate Dr\, Durham\, NC 27707
-DESCRIPTION:A weekly in-store Magic: The Gathering night with several forma
- ts\, including a 'Commander Mixer'. Structured games make it easy to meet 
- other players.\n\nEach night has three formats: Star Trek draft\, Pauper a
- nd a Commander Mixer. The store doesn't list the start time\, so call (919
- ) 490-7900.\n\nHow to join: Register through the store's event listings\, 
- or call the store at (919) 490-7900 to ask the start time and fee.\n\nBefo
- re you go: The start time and entry fee aren't posted. Jan-Feb 2027 dates 
- aren't posted yet.\n\nhttps://www.atomicempire.com/Events\n\nListed on Sam
- e Time Next Week.
-URL:https://www.atomicempire.com/Events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
  03
@@ -6174,41 +6189,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
  leigh (Founders Hall)":geo:35.801007,-78.678515
 END:VEVENT
 BEGIN:VEVENT
-UID:r-improv-jam-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T190000
-DTEND;TZID=America/New_York:20261204T210000
-SUMMARY:Community improv jam · Leela Improv Theatre
-LOCATION:Leela Improv Theatre\, 309 N Boylan Ave\, Raleigh\, NC 27603
-DESCRIPTION:A free monthly improv jam: a Leela host leads a warm-up\, then 
- games and scenes anyone can jump into. First-timers and experienced improv
- isers play together.\n\nAlcohol-free and for adults (18+).\n\nHow to join:
-  Register free on Eventbrite (linked from Leela's jams page)\n\nhttps://le
- ela-nc.com/jams/\n\nListed on Same Time Next Week.
-URL:https://leela-nc.com/jams/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="309 N Boylan Ave, Raleigh,
-  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Leela Improv Theatre":geo:35.784333,
- -78.649091
-END:VEVENT
-BEGIN:VEVENT
-UID:r-coffee-outside-ride-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T073000
-DTEND;TZID=America/New_York:20261204T100000
-SUMMARY:Coffee Outside ride · Oak City Cycling
-LOCATION:Oak City Cycling (ride ends at Dix Park)\, 707 N Person St\, Ralei
- gh\, NC 27604
-DESCRIPTION:A short\, social first-Friday ride from Oak City Cycling to Dix
-  Park\, where riders brew or pour coffee outdoors and hang out.\n\nRolls o
- ut at 7:30am. Rain can move it to another morning\, so check the Oaks & Sp
- okes calendar.\n\nHow to join: Just show up with a bike\n\nhttps://oaksand
- spokes.org/events/\n\nListed on Same Time Next Week.
-URL:https://oaksandspokes.org/events/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="707 N Person St, Raleigh, 
- NC 27604";X-APPLE-RADIUS=70;X-TITLE="Oak City Cycling (ride ends at Dix Pa
- rk)":geo:35.789095,-78.634416
-END:VEVENT
-BEGIN:VEVENT
 UID:r-friday-game-night-quest-20261218@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261218T180000
@@ -6225,26 +6205,6 @@ URL:https://www.meetup.com/game-nights-at-quest/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5120 Raynor Rd, Garner, NC
   27529";X-APPLE-RADIUS=70;X-TITLE="Quest Fellowship Church":geo:35.6821,-7
  8.550639
-END:VEVENT
-BEGIN:VEVENT
-UID:r-international-folk-dancing-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T183000
-DTEND;TZID=America/New_York:20261204T220000
-SUMMARY:International folk dancing · Glen Eden Pilot Park
-LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
- h\, NC 27612
-DESCRIPTION:Circle and line dances from cultures around the world\, with no
-  partner needed. The Raleigh International Folk Dancers have met on Friday
- s since 1968\, and the early part of the night is for teaching easier danc
- es.\n\nEasier dances are taught early in the evening. From December it may
-  end at 9pm. On holiday weekends\, check with the group first.\n\nHow to j
- oin: Just show up\n\nhttps://www.trianglefolkdancers.org/home/rifd\n\nList
- ed on Same Time Next Week.
-URL:https://www.trianglefolkdancers.org/home/rifd
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Glen Eden Dr, Raleigh
- , NC 27612";X-APPLE-RADIUS=70;X-TITLE="Glen Eden Pilot Park Community Cent
- er":geo:35.826793,-78.684631
 END:VEVENT
 BEGIN:VEVENT
 UID:r-international-folk-dancing-20261211@same-time-next-week
@@ -7708,23 +7668,6 @@ URL:https://durhamcountylibrary.libcal.com/event/15734606
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
  27712";X-APPLE-RADIUS=70;X-TITLE="North Regional Library":geo:36.089268,-7
  8.913685
-END:VEVENT
-BEGIN:VEVENT
-UID:d-social-stitchers-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T140000
-DTEND;TZID=America/New_York:20261204T153000
-SUMMARY:Social Stitchers · Southwest Regional Library
-LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
-DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
- ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
- iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
- Listed on Same Time Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/17010290
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
- C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
- 388,-78.954678
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20261211@same-time-next-week
@@ -9667,24 +9610,6 @@ URL:https://www.trianglefolkdancers.org/home/dchifd
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
  lassroom 1)":geo:35.963842,-79.040644
-END:VEVENT
-BEGIN:VEVENT
-UID:c-folk-dance-seymour-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T110000
-DTEND;TZID=America/New_York:20261204T130000
-SUMMARY:Daytime folk dancing · Seymour Center
-LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
-  Hill\, NC 27516
-DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
-  all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
- en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
- ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
-URL:https://sites.google.com/view/seymourfolkdance/home
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
- Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
- all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261211@same-time-next-week
@@ -11771,27 +11696,6 @@ URL:https://www.bullcityschools.org/crayons2calculators
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
  S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
-UID:r-shepherds-table-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261207@same-time-next-week

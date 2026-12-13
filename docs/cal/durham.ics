@@ -759,6 +759,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
+UID:d-saturday-group-run-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T080000
+DTEND;TZID=America/New_York:20270123T100000
+SUMMARY:Saturday morning run club · Bull City Running Co.
+LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
+ urham\, NC 27701
+DESCRIPTION:Weekly Saturday morning group run from the downtown shop\; good
+  weekend complement to the Wednesday club.\n\nHow to join: Just show up\n\
+ nBefore you go: Bull City Running also hosts Trail Run Sundays at 8am on r
+ otating local trails.\n\nhttps://bullcityrunning.com/events/runclub/\n\nLi
+ sted on Same Time Next Week.
+URL:https://bullcityrunning.com/events/runclub/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
+ , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
+ ntown":geo:36.002168,-78.903493
+END:VEVENT
+BEGIN:VEVENT
 UID:d-crunk-run-club-20261207@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261207T183000
@@ -1436,27 +1454,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham,
  oom #4347":geo:35.994988,-78.89725
 END:VEVENT
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T090000
-DTEND;TZID=America/New_York:20261204T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261205T090000
@@ -1961,6 +1958,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
+UID:d-food-bank-sort-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T113000
+SUMMARY:Food Bank sort · Durham branch
+LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
+  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
+DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
+  a standing shift puts you alongside the same volunteers.\n\nMorning shift
+  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
+ c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
+ n the Durham branch's volunteer calendar (requests are approved first)\n\n
+ Before you go: About 4 miles north of downtown. The old Angier Ave site is
+  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
+ ek.
+URL:https://foodbankcenc.org/durham
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
+ , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
+ ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
+END:VEVENT
+BEGIN:VEVENT
 UID:d-improv-games-20261212@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T130000
@@ -2001,6 +2019,24 @@ UID:d-improv-games-20270109@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
+SUMMARY:Improv jam · Moon Dog Meadery
+LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
+ , NC 27705
+DESCRIPTION:Casual improv-games meetup twice a month\; all welcome to play 
+ or watch.\n\n2nd and 4th Saturdays\n\nHow to join: Just show up (the group
+  posts dates on Meetup)\n\nBefore you go: 4th Saturday falls on Dec 26 (ho
+ liday weekend)\; check before you go.\n\nhttps://www.meetup.com/durham-com
+ munity-improv-jam/\n\nListed on Same Time Next Week.
+URL:https://www.meetup.com/durham-community-improv-jam/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
+ :geo:36.015476,-78.919191
+END:VEVENT
+BEGIN:VEVENT
+UID:d-improv-games-20270123@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270123T130000
+DTEND;TZID=America/New_York:20270123T150000
 SUMMARY:Improv jam · Moon Dog Meadery
 LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
  , NC 27705
@@ -2644,27 +2680,6 @@ DESCRIPTION:Organized-play D&D tables run by a DM. You reserve a seat and p
  31 aren't listed.\n\nhttps://www.atomicempire.com/Store/Event/313\n\nListe
  d on Same Time Next Week.
 URL:https://www.atomicempire.com/Store/Event/313
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
- NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
- 03
-END:VEVENT
-BEGIN:VEVENT
-UID:d-friday-night-magic-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Friday Night Magic · Atomic Empire
-LOCATION:Atomic Empire\, 3400 Westgate Dr\, Durham\, NC 27707
-DESCRIPTION:A weekly in-store Magic: The Gathering night with several forma
- ts\, including a 'Commander Mixer'. Structured games make it easy to meet 
- other players.\n\nEach night has three formats: Star Trek draft\, Pauper a
- nd a Commander Mixer. The store doesn't list the start time\, so call (919
- ) 490-7900.\n\nHow to join: Register through the store's event listings\, 
- or call the store at (919) 490-7900 to ask the start time and fee.\n\nBefo
- re you go: The start time and entry fee aren't posted. Jan-Feb 2027 dates 
- aren't posted yet.\n\nhttps://www.atomicempire.com/Events\n\nListed on Sam
- e Time Next Week.
-URL:https://www.atomicempire.com/Events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr, Durham, 
  NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78.9611
  03
@@ -3931,23 +3946,6 @@ URL:https://durhamcountylibrary.libcal.com/event/15734606
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
  27712";X-APPLE-RADIUS=70;X-TITLE="North Regional Library":geo:36.089268,-7
  8.913685
-END:VEVENT
-BEGIN:VEVENT
-UID:d-social-stitchers-20261204@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261204T140000
-DTEND;TZID=America/New_York:20261204T153000
-SUMMARY:Social Stitchers · Southwest Regional Library
-LOCATION:Southwest Regional Library\, 3605 Shannon Rd\, Durham\, NC 27707
-DESCRIPTION:Drop-in group for needlework and fiber crafters to work on proj
- ects and share tips. Open to all skill levels.\n\nMost Fridays\; no sessio
- n Dec 25 or Jan 1\n\nHow to join: Just drop in\n\nBefore you go: Check hol
- iday schedule\n\nhttps://durhamcountylibrary.libcal.com/event/17010290\n\n
- Listed on Same Time Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/17010290
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
- C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
- 388,-78.954678
 END:VEVENT
 BEGIN:VEVENT
 UID:d-social-stitchers-20261211@same-time-next-week
