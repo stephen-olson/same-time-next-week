@@ -633,24 +633,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
-UID:d-saturday-group-run-20261205@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261205T080000
-DTEND;TZID=America/New_York:20261205T100000
-SUMMARY:Saturday morning run club · Bull City Running Co.
-LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
- urham\, NC 27701
-DESCRIPTION:Weekly Saturday morning group run from the downtown shop\; good
-  weekend complement to the Wednesday club.\n\nHow to join: Just show up\n\
- nBefore you go: Bull City Running also hosts Trail Run Sundays at 8am on r
- otating local trails.\n\nhttps://bullcityrunning.com/events/runclub/\n\nLi
- sted on Same Time Next Week.
-URL:https://bullcityrunning.com/events/runclub/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
- , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
- ntown":geo:36.002168,-78.903493
-END:VEVENT
-BEGIN:VEVENT
 UID:d-saturday-group-run-20261212@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T080000
@@ -1416,25 +1398,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
  .961103
 END:VEVENT
 BEGIN:VEVENT
-UID:d-chess-club-20261205@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261205T133000
-DTEND;TZID=America/New_York:20261205T173000
-SUMMARY:Chess club · Durham Main Library
-LOCATION:Durham County Main Library\, Meeting Room #4347\, 300 N Roxboro St
- \, Durham\, NC 27701
-DESCRIPTION:Library chess club on selected Saturdays\, all ages and skill l
- evels.\n\nInstruction for beginners\; boards provided\n\nHow to join: Just
-  show up\; questions wynnedavis@dconc.gov\n\nBefore you go: Jan-Feb dates 
- aren't posted yet. It tends to meet on the 1st and 3rd Saturdays.\n\nhttps
- ://durhamcountylibrary.libcal.com/event/17022971\n\nListed on Same Time Ne
- xt Week.
-URL:https://durhamcountylibrary.libcal.com/event/17022971
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham, 
- NC 27701";X-APPLE-RADIUS=70;X-TITLE="Durham County Main Library, Meeting R
- oom #4347":geo:35.994988,-78.89725
-END:VEVENT
-BEGIN:VEVENT
 UID:d-chess-club-20261219@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T133000
@@ -1452,27 +1415,6 @@ URL:https://durhamcountylibrary.libcal.com/event/17022971
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham, 
  NC 27701";X-APPLE-RADIUS=70;X-TITLE="Durham County Main Library, Meeting R
  oom #4347":geo:35.994988,-78.89725
-END:VEVENT
-BEGIN:VEVENT
-UID:d-food-bank-sort-20261205@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261205T090000
-DTEND;TZID=America/New_York:20261205T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261209@same-time-next-week
@@ -2445,26 +2387,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
  7,-78.929084
 END:VEVENT
 BEGIN:VEVENT
-UID:d-trail-crew-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261205T090000
-DTEND;TZID=America/New_York:20261205T140000
-SUMMARY:Trail crew · Eno River (Mountains-to-Sea Trail)
-LOCATION:Eno section of the Mountains-to-Sea Trail\, 317 Omega Rd\, Durham\
- , NC
-DESCRIPTION:Repair trail and clear invasives with the Friends of the Mounta
- ins-to-Sea Trail Eno crew\, a regular group that works this section throug
- h the year.\n\nTrail repair and invasive plant removal\n\nHow to join: Con
- tact the crew leader listed on the Eno River Association events page to si
- gn up\n\nBefore you go: Confirm the meeting spot with the crew leader befo
- re you go.\n\nhttps://www.enoriver.org/events-on-the-eno/\n\nListed on Sam
- e Time Next Week.
-URL:https://www.enoriver.org/events-on-the-eno/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 Omega Rd, Durham, NC";
- X-APPLE-RADIUS=70;X-TITLE="Eno section of the Mountains-to-Sea Trail":geo:
- 36.075543,-78.902535
-END:VEVENT
-BEGIN:VEVENT
 UID:d-litter-cleanup-20261213@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T090000
@@ -2631,6 +2553,22 @@ UID:d-trail-run-20270117@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270117T080000
 DTEND;TZID=America/New_York:20270117T100000
+SUMMARY:Trail run · Bull City Running Co.
+LOCATION:A different local trail each week
+DESCRIPTION:An all-paces group trail run that explores a new local trail ea
+ ch week. A standing weekly run is an easy way to become a familiar face.\n
+ \nEvery Sunday at 8am on a different local trail.\n\nHow to join: Find the
+  week's trail on Bull City Running's Facebook\, Instagram\, X/Twitter or S
+ trava club.\n\nBefore you go: Check Bull City Running's Instagram\, Facebo
+ ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
+ lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
+URL:https://bullcityrunning.com/events/runclub/
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trail-run-20270124@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270124T080000
+DTEND;TZID=America/New_York:20270124T100000
 SUMMARY:Trail run · Bull City Running Co.
 LOCATION:A different local trail each week
 DESCRIPTION:An all-paces group trail run that explores a new local trail ea
@@ -3610,6 +3548,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
  61,-78.842854
 END:VEVENT
 BEGIN:VEVENT
+UID:d-sunday-salsa-social-20270124@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270124T183000
+DTEND;TZID=America/New_York:20270124T213000
+SUMMARY:Sunday salsa social · TDS Space
+LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
+DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
+ basic lesson. Rotating DJs and a mixed crowd make it easy to meet people.\
+ n\nEvery Sunday\; beginner lesson at 6:30\, dancing 7:15 to 9:30\n\nHow to
+  join: Just show up and pay at the door\n\nBefore you go: Check holiday sc
+ hedule\n\nhttps://www.meetup.com/salsaforu/\n\nListed on Same Time Next We
+ ek.
+URL:https://www.meetup.com/salsaforu/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
+  NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
+ 61,-78.842854
+END:VEVENT
+BEGIN:VEVENT
 UID:d-clocktower-game-20261213@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T130000
@@ -4031,22 +3987,6 @@ URL:https://durhamcountylibrary.libcal.com/event/17010290
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3605 Shannon Rd, Durham, N
  C 27707";X-APPLE-RADIUS=70;X-TITLE="Southwest Regional Library":geo:35.959
  388,-78.954678
-END:VEVENT
-BEGIN:VEVENT
-UID:d-spanish-conversation-2-20261205@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261205T110000
-DTEND;TZID=America/New_York:20261205T123000
-SUMMARY:Spanish conversation · South Regional Library
-LOCATION:South Regional Library\, 4505 S Alston Ave\, Durham\, NC 27713
-DESCRIPTION:Coffee and relaxed Spanish conversation at the library\, with a
-  mix of Spanish and English.\n\nSaturday mornings\n\nHow to join: Just sho
- w up\n\nhttps://durhamcountylibrary.libcal.com/event/17296552\n\nListed on
-  Same Time Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/17296552
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
-  NC 27713";X-APPLE-RADIUS=70;X-TITLE="South Regional Library":geo:35.90321
- 6,-78.888852
 END:VEVENT
 BEGIN:VEVENT
 UID:d-spanish-conversation-2-20261212@same-time-next-week
@@ -4531,6 +4471,23 @@ UID:d-brunch-run-20270117@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270117T080000
 DTEND;TZID=America/New_York:20270117T093000
+SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
+LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
+DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
+ t with 3 to 5 mile routes.\n\nEvery Sunday\; 3 to 5 miles\n\nHow to join: 
+ Just show up (free registration link on Fleet Feet's page)\n\nBefore you g
+ o: Check holiday schedule\n\nhttps://www.fleetfeet.com/s/carrboro/happenin
+ gs/the-pub-run\n\nListed on Same Time Next Week.
+URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
+ 05";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Durham (9th Street)":geo:36.0099
+ 81,-78.922105
+END:VEVENT
+BEGIN:VEVENT
+UID:d-brunch-run-20270124@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270124T080000
+DTEND;TZID=America/New_York:20270124T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
 LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
 DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree

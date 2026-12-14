@@ -67,24 +67,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  91036,-79.0722
 END:VEVENT
 BEGIN:VEVENT
-UID:d-contra-carrboro-2-20261205@same-time-next-week
-DTSTAMP:20261201T120000Z
-DTSTART;TZID=America/New_York:20261205T190000
-DTEND;TZID=America/New_York:20261205T223000
-SUMMARY:Contra dance\, Saturday · Carrboro Century Center
-LOCATION:Carrboro Century Center\, 100 N Greensboro St\, Carrboro\, NC 2751
- 0
-DESCRIPTION:Monthly first-Saturday contra (occasionally a big-band 'Rushfes
- t!')\, lesson included\; no partner needed.\n\nBeginner lesson at 7pm\n\nH
- ow to join: Just show up\; pay at the door\n\nBefore you go: Only Dec 5 is
-  posted so far.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same 
- Time Next Week.
-URL:https://www.tcdancers.org/new-events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
- oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
- 91036,-79.0722
-END:VEVENT
-BEGIN:VEVENT
 UID:d-swing-dance-20270116@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270116T190000
@@ -2138,23 +2120,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 Roberson St, Carrboro,
  0122
 END:VEVENT
 BEGIN:VEVENT
-UID:c-saturday-birding-brumley-20261205@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261205T083000
-DTEND;TZID=America/New_York:20261205T110000
-SUMMARY:Saturday birding hike · Brumley North Nature Preserve
-LOCATION:Brumley North Nature Preserve (Triangle Land Conservancy)\, 3620 O
- ld State Hwy 10\, Chapel Hill\, NC 27514
-DESCRIPTION:Free guided morning birding walk at Triangle Land Conservancy's
-  Brumley North Preserve in Chapel Hill.\n\nHow to join: Register free on t
- he Triangle Land Conservancy event page.\n\nhttps://triangleland.org/event
- /saturday-birding-at-brumley-7\n\nListed on Same Time Next Week.
-URL:https://triangleland.org/event/saturday-birding-at-brumley-7
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3620 Old State Hwy 10, Cha
- pel Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Brumley North Nature Preser
- ve (Triangle Land Conservancy)":geo:36.026487,-79.054499
-END:VEVENT
-BEGIN:VEVENT
 UID:c-saturday-birding-brumley-20270102@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270102T083000
@@ -2793,6 +2758,22 @@ UID:c-karaoke-speakeasy-20270121@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270121T210000
 DTEND;TZID=America/New_York:20270121T233000
+SUMMARY:Karaoke night · Speakeasy Carrboro
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
+ s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
+ your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
+ com/live-music/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/live-music/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-karaoke-speakeasy-20270124@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270124T210000
+DTEND;TZID=America/New_York:20270124T233000
 SUMMARY:Karaoke night · Speakeasy Carrboro
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
 DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
