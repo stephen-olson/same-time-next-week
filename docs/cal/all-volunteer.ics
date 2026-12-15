@@ -1053,25 +1053,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh,
  5
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-express-volunteer-2-20261206@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261206T160000
-DTEND;TZID=America/New_York:20261206T214500
-SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
-  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
- mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
- t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
- Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
- y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
- ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261212T160000
@@ -1143,25 +1124,6 @@ DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
  y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
  ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
 URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
-UID:r-sensory-friendly-holiday-express-20261206@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261206T123000
-DTEND;TZID=America/New_York:20261206T163000
-SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help at a calmer\, early-opening version of Pullen Park's Holid
- ay Express for guests with sensory sensitivities\, with crafts\, holiday l
- ights and a visit with Santa and Mrs. Claus.\n\nHow to join: Create a free
-  account in Raleigh Parks' CERVIS volunteer system and pick a Sunday under
-  '2026 Sensory-Friendly Holiday Express Event Volunteers'.\n\nhttps://www.
- cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105\n\nLi
- sted on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&or
  g_id=0105
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
  27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
@@ -1304,25 +1266,6 @@ URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&or
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
  C 27610";X-APPLE-RADIUS=70;X-TITLE="Worthdale Community Center":geo:35.763
  679,-78.58744
-END:VEVENT
-BEGIN:VEVENT
-UID:r-produce-giveaway-20261206@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261206T163000
-DTEND;TZID=America/New_York:20261206T183000
-SUMMARY:Share It! produce giveaway · Moore Square
-LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
-DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
- ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
- ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
- ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
- and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
- 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
- for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
- g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
- 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
 UID:r-produce-giveaway-20261213@same-time-next-week
@@ -1686,24 +1629,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W. Murray Ave, Durham,
  Keep Durham Beautiful with Rewild NC)":geo:36.029422,-78.899344
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-evening-bagging-20261207@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T180000
-DTEND;TZID=America/New_York:20261207T193000
-SUMMARY:Evening food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
- \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
- work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
- ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
- e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
- c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
- tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-evening-bagging-20261214@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
@@ -1798,6 +1723,24 @@ UID:c-table-evening-bagging-20270118@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T180000
 DTEND;TZID=America/New_York:20270118T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T193000
 SUMMARY:Evening food bagging · TABLE
 LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
 DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
@@ -2135,6 +2078,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
+UID:c-table-midday-bagging-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T120000
+DTEND;TZID=America/New_York:20270126T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
 UID:c-town-food-distribution-20261209@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261209T093000
@@ -2435,25 +2395,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 BEGIN:VEVENT
-UID:r-shepherds-table-20261207@same-time-next-week
+UID:d-crayons2calculators-20270126@same-time-next-week
 DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T090000
-DTEND;TZID=America/New_York:20261207T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
+DTSTART;TZID=America/New_York:20270126T113000
+DTEND;TZID=America/New_York:20270126T133000
+SUMMARY:Teacher warehouse shifts · Crayons2Calculators
+LOCATION:Crayons2Calculators Teacher Warehouse (DPS Foundation)\, 808 Bacon
+  St\, Durham\, NC 27703
+DESCRIPTION:Fill Durham Public Schools teachers' free classroom supply orde
+ rs and organize donations alongside other volunteers in the warehouse.\n\n
+ Every Tuesday and Thursday\, 11:30am–1:30pm\n\nHow to join: Sign up for 
+ a Tuesday or Thursday shift through the Crayons2Calculators volunteer link
+  on the DPS Foundation page.\n\nBefore you go: Check the sign-up calendar 
+ around school breaks and holidays.\n\nhttps://www.bullcityschools.org/cray
+ ons2calculators\n\nListed on Same Time Next Week.
+URL:https://www.bullcityschools.org/crayons2calculators
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
+ 7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
+ S Foundation)":geo:35.975768,-78.884914
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261208@same-time-next-week
@@ -3069,6 +3028,48 @@ UID:r-shepherds-table-20270122@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270122T090000
 DTEND;TZID=America/New_York:20270122T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T090000
+DTEND;TZID=America/New_York:20270125T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T090000
+DTEND;TZID=America/New_York:20270126T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

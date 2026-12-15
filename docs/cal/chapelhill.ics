@@ -436,6 +436,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
  o:35.913893,-79.072155
 END:VEVENT
 BEGIN:VEVENT
+UID:c-carrboro-run-club-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T183300
+DTEND;TZID=America/New_York:20270126T193300
+SUMMARY:Carrboro Run Club · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing\, 410 N Greensboro St\, Suite 150\, Carrboro\, N
+ C 27510
+DESCRIPTION:Weekly run or walk from a Carrboro taproom with route options f
+ rom 1.5 to 5 miles. A regular crowd and a post-run pint make it easy to me
+ et people.\n\nEvery Tuesday\; 1.5\, 3\, 4 and 5 mile routes\n\nHow to join
+ : Just show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.din
+ godogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing":ge
+ o:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
 UID:c-run-club-steel-string-20261210@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261210T183000
@@ -705,6 +723,22 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
  C 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-79.079677
 END:VEVENT
 BEGIN:VEVENT
+UID:c-go-night-lanza-s-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T173000
+DTEND;TZID=America/New_York:20270126T200000
+SUMMARY:Go games · Lanza's Cafe
+LOCATION:Lanza's Cafe\, 601 W Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly casual Go games with the Triangle Go Group at a Carrboro
+  cafe. All playing levels are welcome\, so beginners can find a partner.\n
+ \nEvery Tuesday\; all levels\, beginners welcome\n\nHow to join: Just show
+  up\n\nBefore you go: Check holiday schedule\n\nhttps://trianglegoclub.org
+ /games.htm\n\nListed on Same Time Next Week.
+URL:https://trianglegoclub.org/games.htm
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-79.079677
+END:VEVENT
+BEGIN:VEVENT
 UID:c-speed-jigsaw-puzzling-20261217@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261217T190000
@@ -876,24 +910,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  lassroom 2)":geo:35.963842,-79.040644
 END:VEVENT
 BEGIN:VEVENT
-UID:c-intl-folk-dance-mon-20261207@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T190000
-DTEND;TZID=America/New_York:20261207T210000
-SUMMARY:International folk dancing · Carol Woods Fitness Center
-LOCATION:Carol Woods Fitness Center (Classroom 1 or 2)\, 750 Weaver Dairy R
- d\, Chapel Hill\, NC 27514
-DESCRIPTION:Weekly international folk dancing in circles and lines\, with t
- eaching as needed. No partner required.\n\nEvery Monday\; easy to intermed
- iate dances\n\nHow to join: Just show up\n\nBefore you go: Check holiday s
- chedule\n\nhttps://www.trianglefolkdancers.org/home/dchifd\n\nListed on Sa
- me Time Next Week.
-URL:https://www.trianglefolkdancers.org/home/dchifd
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
- l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
- lassroom 1 or 2)":geo:35.963842,-79.040644
-END:VEVENT
-BEGIN:VEVENT
 UID:c-intl-folk-dance-mon-20261214@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T190000
@@ -988,6 +1004,24 @@ UID:c-intl-folk-dance-mon-20270118@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:International folk dancing · Carol Woods Fitness Center
+LOCATION:Carol Woods Fitness Center (Classroom 1 or 2)\, 750 Weaver Dairy R
+ d\, Chapel Hill\, NC 27514
+DESCRIPTION:Weekly international folk dancing in circles and lines\, with t
+ eaching as needed. No partner required.\n\nEvery Monday\; easy to intermed
+ iate dances\n\nHow to join: Just show up\n\nBefore you go: Check holiday s
+ chedule\n\nhttps://www.trianglefolkdancers.org/home/dchifd\n\nListed on Sa
+ me Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/dchifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
+ l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
+ lassroom 1 or 2)":geo:35.963842,-79.040644
+END:VEVENT
+BEGIN:VEVENT
+UID:c-intl-folk-dance-mon-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T210000
 SUMMARY:International folk dancing · Carol Woods Fitness Center
 LOCATION:Carol Woods Fitness Center (Classroom 1 or 2)\, 750 Weaver Dairy R
  d\, Chapel Hill\, NC 27514
@@ -1308,6 +1342,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  eo:35.910212,-79.072342
 END:VEVENT
 BEGIN:VEVENT
+UID:c-trivia-steel-string-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T200000
+DTEND;TZID=America/New_York:20270126T220000
+SUMMARY:Trivia · Steel String Brewery
+LOCATION:Steel String Brewery Taproom\, 106A S Greensboro St\, Carrboro\, N
+ C 27510
+DESCRIPTION:Weekly live-hosted trivia at a Carrboro brewery taproom. Teams 
+ of up to six play for prizes\, including best team name.\n\nEvery Tuesday\
+ ; hosts alternate weeks\n\nHow to join: Just show up\n\nBefore you go: Che
+ ck holiday schedule\n\nhttps://steelstringbrewery.com/events/trivia-night\
+ n\nListed on Same Time Next Week.
+URL:https://steelstringbrewery.com/events/trivia-night
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
+ boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery Taproom":g
+ eo:35.910212,-79.072342
+END:VEVENT
+BEGIN:VEVENT
 UID:c-trivia-haw-river-20261209@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261209T190000
@@ -1441,24 +1493,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 E Main St, Unit C, Car
  910643,-79.06902
 END:VEVENT
 BEGIN:VEVENT
-UID:c-table-evening-bagging-20261207@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T180000
-DTEND;TZID=America/New_York:20261207T193000
-SUMMARY:Evening food bagging · TABLE
-LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
-DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
- \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
- work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
- ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
- e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
- c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
- tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
-URL:https://volunteer.tablenc.org/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
- NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
-END:VEVENT
-BEGIN:VEVENT
 UID:c-table-evening-bagging-20261214@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
@@ -1553,6 +1587,24 @@ UID:c-table-evening-bagging-20270118@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T180000
 DTEND;TZID=America/New_York:20270118T193000
+SUMMARY:Evening food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
+ \, a Carrboro hunger-relief nonprofit. The evening shifts suit people who 
+ work during the day.\n\nAlso Tuesdays 6:15–7:45 PM\n\nHow to join: Regis
+ ter on TABLE's volunteer portal (volunteer.tablenc.org) and sign up for th
+ e bagging shift. Weekly regulars are welcome. Questions: volunteers@tablen
+ c.org.\n\nBefore you go: Check for a holiday break in late December.\n\nht
+ tps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
+UID:c-table-evening-bagging-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T193000
 SUMMARY:Evening food bagging · TABLE
 LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
 DESCRIPTION:Pack weekly bags of non-perishable food for local kids at TABLE
@@ -1890,6 +1942,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro,
  NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
 END:VEVENT
 BEGIN:VEVENT
+UID:c-table-midday-bagging-20270126@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270126T120000
+DTEND;TZID=America/New_York:20270126T143000
+SUMMARY:Midday fresh food bagging · TABLE
+LOCATION:TABLE\, 311 E. Main St\, Carrboro\, NC 27510
+DESCRIPTION:Bag fresh produce and groceries for TABLE's weekly deliveries t
+ o kids and families in Chapel Hill and Carrboro. Most volunteers keep a re
+ gular weekday slot.\n\nHow to join: Create an account on volunteer.tablenc
+ .org and pick a recurring weekday shift. Email volunteers@tablenc.org to g
+ et started.\n\nBefore you go: Check for a holiday break in late December.\
+ n\nhttps://volunteer.tablenc.org/\n\nListed on Same Time Next Week.
+URL:https://volunteer.tablenc.org/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="311 E. Main St, Carrboro, 
+ NC 27510";X-APPLE-RADIUS=70;X-TITLE="TABLE":geo:35.911169,-79.06767
+END:VEVENT
+BEGIN:VEVENT
 UID:c-town-food-distribution-20261209@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261209T093000
@@ -1948,25 +2017,6 @@ URL:https://www.chapelhillnc.gov/Town-Services/Food-Distribution
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Eubanks Rd, Chapel Hi
  ll, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Eubanks Park-and-Ride Lot (Town o
  f Chapel Hill)":geo:35.970336,-79.071107
-END:VEVENT
-BEGIN:VEVENT
-UID:c-open-mic-speakeasy-20261207@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T200000
-DTEND;TZID=America/New_York:20261208T010000
-SUMMARY:Carrboro open mic · Speakeasy
-LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
-DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
- n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
- n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
- il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
- arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
- k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
- o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
-URL:https://www.speakeasycarrboro.com/events/open-mic-night/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
- C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
- 072191
 END:VEVENT
 BEGIN:VEVENT
 UID:c-open-mic-speakeasy-20261214@same-time-next-week
@@ -2068,6 +2118,25 @@ UID:c-open-mic-speakeasy-20270118@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T200000
 DTEND;TZID=America/New_York:20270119T010000
+SUMMARY:Carrboro open mic · Speakeasy
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
+ n Pardue\, welcoming local musicians\, songwriters\, poets and comedians.\
+ n\nSign-ups start at 7:30pm\; music\, poetry\, comedy and storytelling unt
+ il 1am\n\nHow to join: Just show up—put your name on the sign-up list st
+ arting at 7:30pm\, or come grab a drink and listen.\n\nBefore you go: Chec
+ k Speakeasy's calendar on holiday Mondays.\n\nhttps://www.speakeasycarrbor
+ o.com/events/open-mic-night/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/events/open-mic-night/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-open-mic-speakeasy-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T200000
+DTEND;TZID=America/New_York:20270126T010000
 SUMMARY:Carrboro open mic · Speakeasy
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
 DESCRIPTION:Weekly neighborhood open mic in downtown Carrboro hosted by Joh
@@ -2214,23 +2283,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
  g Room A)":geo:35.932099,-79.03575
 END:VEVENT
 BEGIN:VEVENT
-UID:c-dingo-dog-trivia-20261207@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261207T190000
-DTEND;TZID=America/New_York:20261207T210000
-SUMMARY:Trivia · Dingo Dog Brewing
-LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
- boro\, NC 27510
-DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
- izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
-  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
- ingodogbrewing.com/events\n\nListed on Same Time Next Week.
-URL:https://www.dingodogbrewing.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
-  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
- pany":geo:35.913893,-79.072155
-END:VEVENT
-BEGIN:VEVENT
 UID:c-dingo-dog-trivia-20261214@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T190000
@@ -2320,6 +2372,23 @@ UID:c-dingo-dog-trivia-20270118@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:Trivia · Dingo Dog Brewing
+LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
+ boro\, NC 27510
+DESCRIPTION:Weekly Monday night bar trivia with a live trivia master and pr
+ izes at Carrboro's zero-waste farm brewery.\n\nHow to join: Just show up a
+  few minutes before 7pm to grab a table and answer sheet.\n\nhttps://www.d
+ ingodogbrewing.com/events\n\nListed on Same Time Next Week.
+URL:https://www.dingodogbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="410 N Greensboro St, Suite
+  150, Carrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Dingo Dog Brewing Com
+ pany":geo:35.913893,-79.072155
+END:VEVENT
+BEGIN:VEVENT
+UID:c-dingo-dog-trivia-20270125@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T210000
 SUMMARY:Trivia · Dingo Dog Brewing
 LOCATION:Dingo Dog Brewing Company\, 410 N Greensboro St\, Suite 150\, Carr
  boro\, NC 27510
@@ -2578,16 +2647,17 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
  072191
 END:VEVENT
 BEGIN:VEVENT
-UID:c-karaoke-speakeasy-20261206@same-time-next-week
+UID:c-beer-and-banjos-speakeasy-20270126@same-time-next-week
 DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261206T210000
-DTEND;TZID=America/New_York:20261206T233000
-SUMMARY:Karaoke night · Speakeasy Carrboro
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T220000
+SUMMARY:Beer & Banjos acoustic series · Speakeasy Carrboro
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
-DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
- s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
- your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
- com/live-music/\n\nListed on Same Time Next Week.
+DESCRIPTION:Long-running weekly acoustic roots\, bluegrass\, and folk music
+  night featuring rotating North Carolina musicians in downtown Carrboro.\n
+ \nHow to join: Just show up—no cover charge and no tickets needed.\n\nht
+ tps://www.speakeasycarrboro.com/live-music/\n\nListed on Same Time Next We
+ ek.
 URL:https://www.speakeasycarrboro.com/live-music/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
  C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
