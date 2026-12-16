@@ -1,0 +1,536 @@
+# Weekly Listing Check Briefing (2026-12-15)
+
+- **Snapshot:** `2026-12-16T01:18:11Z` — **258/268** pages saved (17 via headless browser, 10 errors / 1 dead 404s).
+- **Compared against last week:** `2026-12-08T16:49:20Z` — **100** changed, **121** unchanged OK, **7** need web search.
+- **Catalog:** 183 active events, 45 programs, 49 held. **Action queue:** 42 expiring confirmed, 20 red flags, 0 held 8+ wk (delete), 26 possible restores, 27 lint warnings.
+
+## 1. Expiring `confirmed` Events (<= 14 days left) — 42
+- **`c-chpl-storytime-adults`** (chapelhill) — Storytime for Adults · Chapel Hill Public Library | last date: **EXPIRED** | snap: `pages/cbc01d560aee.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-17, 2026-12-30`
+  - Matching hub leads: 2026-12-17 Pop Up Library @ The Seymour Senior Center; 2026-12-19 Volunteer Workday in Pritchard Park; 2026-12-29 Community Blood Drive; 2026-12-31 Family Noon Year's Eve Party; 2027-01-02 Bird Watch
+  - URL: https://chapelhillpubliclibrary.org/event/byobook-club-21629
+- **`d-contra-carrboro-2`** (chapelhill) — Contra dance, Saturday · Carrboro Century Center | last date: **EXPIRED** | snap: `pages/6e0561040db5.txt`
+  - Future dates spotted on page: `2026-12-18, 2026-12-31, 2027-01-02, 2027-01-08, 2027-01-10, 2027-01-11, 2027-01-16, 2027-01-22`
+  - Matching hub leads: 2026-12-18 TMC Open Contra; 2026-12-31 New Year's Eve Dance; 2027-01-02 First Saturday Contra; 2027-01-08 Second Friday Contra; 2027-01-10 Member Appreciation Dance (MAD) 2027
+  - URL: https://www.tcdancers.org/new-events
+- **`d-freemans-craft-club`** (durham) — Craft Club · Freeman's Creative | last date: **EXPIRED** | snap: `pages/5923135da5da.txt`
+  - Matching hub leads: 2026-12-16 Sewing Skills: Quick Market Bag IN PERSON CLA; 2026-12-16 Staff Holiday Market; 2026-12-18 Works in Progress (Knit + Crochet Help) IN PE; 2026-12-19 Craft Break: Block Print Carving; 2026-12-20 Craft Club OUTING
+  - URL: https://www.freemanscreative.com/calendar
+- **`d-improv-jam`** (durham) — Free improv jam · Mettlesome | last date: **EXPIRED** | snap: `pages/a570c1d4e430.txt`
+  - Matching hub leads: 2026-12-17 Bring Your Own Sketch: Holiday Sketch Edition; 2026-12-17 I Want to Believe: A Special Mettlesome Holid; 2026-12-18 Broken Records: Musical Improv; 2026-12-18 I Want to Believe: A Special Mettlesome Holid; 2026-12-19 Golden Age Presents: Home for the Holidays
+  - URL: https://thisismettlesome.com/live/2026/12/3/musical-improv-jam
+- **`d-kdb-panther-creek-workday`** (durham) — Tree nursery workday · Panther Creek Forest Farm | last date: **EXPIRED** | snap: `pages/a71171495640.txt`
+  - Matching hub leads: 2026-12-18 Invasive Plant Removal at Forest Hills Park; 2027-01-12 2027 Winter Litter Leaders Training; 2027-01-15 Invasive Plant Removal at Old Chapel Hill Rd ; 2027-01-16 Invasive Plant Removal at Old Chapel Hill Rd ; 2027-01-17 Martin Luther King Jr Parkway Cleanup
+  - URL: https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec
+- **`d-litter-cleanup`** (durham) — MLK Jr Parkway cleanup · Lowe's on Fayetteville St | last date: **EXPIRED** | snap: `pages/3d8294dd6b1d.txt`
+  - Future dates spotted on page: `2027-01-17`
+  - URL: https://keepdurhambeautiful.squarespace.com/events
+- **`d-trail-crew`** (durham) — Trail crew · Eno River (Mountains-to-Sea Trail) | last date: **EXPIRED** | snap: `pages/7e0bd03c37c3.txt`
+  - Future dates spotted on page: `2026-12-17, 2026-12-18, 2026-12-31, 2027-01-06`
+  - URL: https://www.enoriver.org/events-on-the-eno/
+- **`r-bike-library-book-club`** (raleigh) — Second Thursday Book Club · The Bike Library | last date: **EXPIRED** | snap: `pages/a5455ad0ddff.txt`
+  - Future dates spotted on page: `2026-12-15, 2026-12-18, 2026-12-20, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-27`
+  - Matching hub leads: 2026-12-18 Jubala Road Ride; 2026-12-18 Open Mic Night!; 2026-12-20 Java Jog; 2026-12-22 Espresso Express; 2026-12-23 TBL Closing Early at 1pm 12/23
+  - URL: https://thebikelibrary.com/events
+- **`r-holiday-open-house`** (raleigh) — Holiday Open House volunteer · Mordecai Historic Park | last date: **EXPIRED** | snap: `pages/65a5acece070.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105
+- **`r-invasive-plant-removal`** (raleigh) — Invasive plant removal · Fallon Park | last date: **EXPIRED** | snap: `pages/35b97b384f83.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105
+- **`r-ornament-making-night`** (raleigh) — Ornament making night · Kiwanis Community Center | last date: **EXPIRED** | snap: `pages/7d0e1219adc0.txt`
+  - URL: https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774
+- **`r-produce-giveaway`** (raleigh) — Share It! produce giveaway · Moore Square | last date: **EXPIRED** | snap: `pages/d893a5228639.txt`
+  - Future dates spotted on page: `2026-12-27`
+  - URL: https://volunteer.activategood.org/timeslots/uHy4omHr2n
+- **`r-screen-printing-workshop`** (raleigh) — Screen printing workshop · Pullen Arts Center | last date: **EXPIRED** | snap: `HTTP 403`
+  - URL: https://raleighnc.gov/arts/take-class-pullen-arts-center
+- **`r-sensory-friendly-holiday-express`** (raleigh) — Sensory-friendly Holiday Express volunteer · Pullen Park | last date: **EXPIRED** | snap: `pages/91da4a174ed4.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105
+- **`r-skip-the-small-talk`** (raleigh) — Skip the Small Talk · Crank Arm Brewing | last date: **EXPIRED** | snap: `pages/cb6cdec947ea.txt`
+  - Future dates spotted on page: `2027-01-30`
+  - URL: https://www.meetup.com/skip-the-small-talk-raleigh/
+- **`r-spanish-night`** (raleigh) — Spanish night · The Bike Library | last date: **EXPIRED** | snap: `pages/a5455ad0ddff.txt`
+  - Future dates spotted on page: `2026-12-15, 2026-12-18, 2026-12-20, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-27`
+  - Matching hub leads: 2026-12-18 Jubala Road Ride; 2026-12-18 Open Mic Night!; 2026-12-20 Java Jog; 2026-12-22 Espresso Express; 2026-12-23 TBL Closing Early at 1pm 12/23
+  - URL: https://thebikelibrary.com/events
+- **`r-track-night`** (raleigh) — Track night · Urban Run Club Raleigh | last date: **EXPIRED** | snap: `pages/ad7b106393f8.txt`
+  - Future dates spotted on page: `2026-12-17, 2026-12-19, 2026-12-20`
+  - URL: https://heylo.com/invite/HJ50UTSh
+- **`r-trail-work`** (raleigh) — Trail work · Annie Louise Wilkerson Nature Preserve | last date: **EXPIRED** | snap: `pages/18134eb909ea.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105
+- **`r-wheel-throwing-class`** (raleigh) — Beginner wheel throwing · Klaystation | last date: **EXPIRED** | snap: `pages/a76776fb0635.txt`
+  - URL: https://app.getoccasion.com/p/n/5cjnvvSL
+- **`r-wheel-throwing-class-2`** (raleigh) — Beginner wheel throwing, Saturday · Klaystation | last date: **EXPIRED** | snap: `pages/a76776fb0635.txt`
+  - URL: https://app.getoccasion.com/p/n/5cjnvvSL
+- **`r-winterfaire-volunteer`** (raleigh) — Winterfaire volunteer · Moore Square | last date: **EXPIRED** | snap: `pages/b5b7297a5aa9.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105
+- **`r-winterfaire-volunteer-2`** (raleigh) — Winterfaire volunteer, Saturday · Moore Square | last date: **EXPIRED** | snap: `pages/b5b7297a5aa9.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105
+- **`r-winterfaire-volunteer-3`** (raleigh) — Winterfaire volunteer, Sunday · Moore Square | last date: **EXPIRED** | snap: `pages/b5b7297a5aa9.txt`
+  - Future dates spotted on page: `2026-12-16, 2026-12-19, 2026-12-20, 2026-12-21, 2027-01-08, 2027-01-18, 2027-01-20, 2027-01-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105
+- **`c-chpl-upcycled-gift-wrap`** (chapelhill) — Upcycled gift wrapping party · Chapel Hill Public Library | last date: **in 1d (2026-12-16)** | snap: `pages/4bfda20625d8.txt`
+  - Future dates spotted on page: `2026-12-17, 2026-12-30`
+  - Matching hub leads: 2026-12-17 Pop Up Library @ The Seymour Senior Center; 2026-12-19 Volunteer Workday in Pritchard Park; 2026-12-29 Community Blood Drive; 2026-12-31 Family Noon Year's Eve Party; 2027-01-02 Bird Watch
+  - URL: https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-38380
+- **`d-modern-dance-class`** (durham) — Modern dance, back to basics · ADF Studios | last date: **in 1d (2026-12-16)** | snap: `pages/72e3f43da57c.txt`
+  - Future dates spotted on page: `2026-12-19, 2027-01-04, 2027-01-07, 2027-01-21, 2027-01-30, 2027-02-04, 2027-02-18, 2027-03-04`
+  - URL: https://americandancefestival.org/adult-classes/
+- **`d-d-and-d-night`** (durham) — D&D Adventurers League · Atomic Empire | last date: **in 2d (2026-12-17)** | snap: `pages/2253d5570610.txt`
+  - Future dates spotted on page: `2027-01-07, 2027-01-14, 2027-01-21, 2027-01-28`
+  - URL: https://www.atomicempire.com/Store/Event/313
+- **`r-open-mic-rebus-works`** (raleigh) — Open mic · Rebus Works | last date: **in 2d (2026-12-17)** | snap: `pages/949b4f3ae104.txt`
+  - Future dates spotted on page: `2026-12-25, 2027-01-01, 2027-01-05, 2027-01-09`
+  - URL: https://www.rebusworks.us/calendar
+- **`d-contra-dance`** (durham) — Contra dance · Reality Ministries | last date: **in 3d (2026-12-18)** | snap: `pages/6e0561040db5.txt`
+  - Future dates spotted on page: `2026-12-31, 2027-01-02, 2027-01-08, 2027-01-10, 2027-01-11, 2027-01-16, 2027-01-22, 2027-01-25`
+  - Matching hub leads: 2026-12-31 New Year's Eve Dance; 2027-01-02 First Saturday Contra; 2027-01-08 Second Friday Contra; 2027-01-10 Member Appreciation Dance (MAD) 2027; 2027-01-11 Dancing Folk Necktie Dance
+  - URL: https://www.tcdancers.org/new-events
+- **`d-friday-night-magic`** (durham) — Friday Night Magic · Atomic Empire | last date: **in 3d (2026-12-18)** | snap: `pages/ffd4a60b7d2b.txt`
+  - Future dates spotted on page: `2026-12-19, 2026-12-20, 2026-12-21, 2026-12-23, 2026-12-26, 2026-12-27, 2026-12-30, 2027-01-01`
+  - URL: https://www.atomicempire.com/Events
+- **`r-climbing-meetup`** (raleigh) — Climbing meetup · Triangle Rock Club (Salvage Yard) | last date: **in 3d (2026-12-18)** | snap: `pages/aa20072adc14.txt`
+  - Future dates spotted on page: `2027-01-01, 2027-01-08, 2027-01-15`
+  - URL: https://www.meetup.com/raleighrockclimbing/
+- **`r-food-bank-sort-3`** (raleigh) — Food Bank sort, Friday afternoon · Raleigh branch | last date: **in 3d (2026-12-18)** | snap: `pages/ddd8354172de.txt`
+  - Future dates spotted on page: `2026-12-19, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29, 2026-12-30`
+  - URL: https://foodbankcenc.org/locations/raleigh/
+- **`r-friday-game-night-quest`** (raleigh) — Friday game night · Quest (Garner) | last date: **in 3d (2026-12-18)** | snap: `pages/3a32c83cfca0.txt`
+  - URL: https://www.meetup.com/game-nights-at-quest/
+- **`r-holiday-express-volunteer`** (raleigh) — Holiday Express volunteer · Pullen Park | last date: **in 3d (2026-12-18)** | snap: `pages/2939cc68e6fa.txt`
+  - Future dates spotted on page: `2026-12-19, 2026-12-20, 2026-12-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105
+- **`d-chess-club`** (durham) — Chess club · Durham Main Library | last date: **in 4d (2026-12-19)** | snap: `pages/e65f10461e1a.txt`
+  - URL: https://durhamcountylibrary.libcal.com/event/17022971
+- **`d-kdb-forest-hills-invasives`** (durham) — Invasive plant removal · Forest Hills Park | last date: **in 4d (2026-12-19)** | snap: `pages/c751035bfe5c.txt`
+  - Future dates spotted on page: `2027-01-12, 2027-01-15, 2027-01-16, 2027-01-17, 2027-01-29`
+  - Matching hub leads: 2027-01-12 2027 Winter Litter Leaders Training; 2027-01-15 Invasive Plant Removal at Old Chapel Hill Rd ; 2027-01-16 Invasive Plant Removal at Old Chapel Hill Rd ; 2027-01-17 Martin Luther King Jr Parkway Cleanup
+  - URL: https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
+- **`d-make-your-own-linocut-stamp`** (durham) — Linocut stamp making · The Scrap Exchange | last date: **in 4d (2026-12-19)** | snap: `pages/f2d450e65454.txt`
+  - URL: https://thescrapexchange.as.me/Stamp
+- **`d-sips-and-scribbles-adult-jour`** (durham) — Adult journaling party · The Scrap Exchange | last date: **in 4d (2026-12-19)** | snap: `pages/12f9fbc83a20.txt`
+  - URL: https://thescrapexchange.as.me/Party
+- **`d-spanish-conversation-2`** (durham) — Spanish conversation · South Regional Library | last date: **in 4d (2026-12-19)** | snap: `pages/7ea65b438233.txt`
+  - URL: https://durhamcountylibrary.libcal.com/event/17296552
+- **`r-holiday-express-volunteer-2`** (raleigh) — Holiday Express volunteer, weekend · Pullen Park | last date: **in 5d (2026-12-20)** | snap: `pages/2939cc68e6fa.txt`
+  - Future dates spotted on page: `2026-12-21`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105
+- **`r-holiday-party-volunteer`** (raleigh) — Holiday party volunteer · Worthdale Community Center | last date: **in 5d (2026-12-20)** | snap: `pages/2181170982a3.txt`
+  - URL: https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&org_id=0105
+- **`r-holiday-meal-packing`** (raleigh) — Holiday meal packing · Christ the King Presbyterian | last date: **in 8d (2026-12-23)** | snap: `pages/47d40ab89f24.txt`
+  - Future dates spotted on page: `2027-04-03`
+  - URL: https://www.raleighrescue.org/volunteer
+- **`r-craft-night`** (raleigh) — Craft night · The Bike Library | last date: **in 13d (2026-12-28)** | snap: `pages/a5455ad0ddff.txt`
+  - Future dates spotted on page: `2026-12-29, 2027-01-01, 2027-01-03, 2027-01-05, 2027-01-08, 2027-01-10, 2027-01-12, 2027-01-14`
+  - Matching hub leads: 2026-12-29 Espresso Express; 2027-01-01 Jubala Road Ride; 2027-01-03 Java Jog; 2027-01-05 Espresso Express; 2027-01-08 Jubala Road Ride
+  - URL: https://thebikelibrary.com/events
+
+## 2. Red-Flag Alerts (404s, Cancellations, Sold Out, Stale Check) — 20
+- **`c-improv-level-1`** (chapelhill) — Improv Level 1 · My Muses (7 weeks) [STATUS SIGNAL] | snap: `pages/ad35fd81722a.txt`
+  - `SOLD OUT • Join Waiting List (×10)`
+- **`c-sketch-level-1`** (chapelhill) — Sketch comedy writing Level 1 · The ArtsCenter (7 weeks) [STATUS SIGNAL] | snap: `pages/ad35fd81722a.txt`
+  - `SOLD OUT • Join Waiting List (×10)`
+- **`d-craft-night`** (durham) — Community craft night · The Scrap Exchange [STATUS SIGNAL] | snap: `pages/92d596eebf93.txt`
+  - [NEW] `Canceled`
+- **`d-mettlesome-improv-101`** (durham) — Mettlesome Improv 101 [STATUS SIGNAL] | snap: `pages/c204fc769490.txt`
+  - [NEW] `[SOLD OUT] Improv 101: Intro to Improv [MONDAYS]`
+  - [NEW] `[SOLD OUT] Improv 201: Game of the Scene [TUESDAYS]`
+- **`d-sewing-circle`** (durham) — Sewing circle · The Scrap Exchange [STATUS SIGNAL] | snap: `pages/92d596eebf93.txt`
+  - [NEW] `Canceled`
+- **`r-cafe-shift`** (raleigh) — Pay-what-you-can cafe shift · A Place at the Table [STATUS SIGNAL] | snap: `pages/c46a6c363af5.txt`
+  - [NEW] `1 time slot selected (1 waitlist)|Clear selection`
+  - [NEW] `Join waitlist`
+- **`r-drop-in-improv`** (raleigh) — Drop-in improv class · Leela Improv Theatre [STATUS SIGNAL] | snap: `pages/ca691404d847.txt`
+  - `Our drop-in improv class often sells out. Don’t wait and risk the dreaded “Sold Out” sign! Click the “Sign Up Now” button (or head to our Eventbrite page) and grab your spot for th`
+- **`r-holiday-express-volunteer`** (raleigh) — Holiday Express volunteer · Pullen Park [STATUS SIGNAL] | snap: `pages/2939cc68e6fa.txt`
+  - [NEW] `Canceled (×2)`
+- **`r-holiday-express-volunteer-2`** (raleigh) — Holiday Express volunteer, weekend · Pullen Park [STATUS SIGNAL] | snap: `pages/2939cc68e6fa.txt`
+  - [NEW] `Canceled`
+- **`r-invasive-plant-removal`** (raleigh) — Invasive plant removal · Fallon Park [STATUS SIGNAL] | snap: `pages/35b97b384f83.txt`
+  - [NEW] `Waitlist (×2)`
+- **`r-tri-sports-leagues`** (raleigh) — TRI Sports co-ed social leagues [STATUS SIGNAL] | snap: `pages/43983b081a11.txt`
+  - [NEW] `(Waitlist for males) (×2)`
+- **`d-contra-carrboro-2`** (chapelhill) — Contra dance, Saturday · Carrboro Century Center [STALE (14d since lastChecked)] | snap: `pages/6e0561040db5.txt`
+- **`d-improv-jam`** (durham) — Free improv jam · Mettlesome [STALE (13d since lastChecked)] | snap: `pages/a570c1d4e430.txt`
+- **`d-toastmasters`** (durham) — Durham Toastmasters Club [STALE (13d since lastChecked)]
+- **`d-trail-crew`** (durham) — Trail crew · Eno River (Mountains-to-Sea Trail) [STALE (14d since lastChecked)] | snap: `pages/7e0bd03c37c3.txt`
+- **`r-fred-fletcher-garden`** (raleigh) — Garden crew · Fred Fletcher Park [STALE (14d since lastChecked)]
+- **`r-joslin-garden`** (raleigh) — Garden crew · Joslin Garden [STALE (14d since lastChecked)]
+- **`r-screen-printing-workshop`** (raleigh) — Screen printing workshop · Pullen Arts Center [STALE (21d since lastChecked)]
+- **`r-skip-the-small-talk`** (raleigh) — Skip the Small Talk · Crank Arm Brewing [STALE (14d since lastChecked)] | snap: `pages/cb6cdec947ea.txt`
+- **`r-toastmasters`** (raleigh) — Toastmasters - Raleigh Club [STALE (13d since lastChecked)]
+
+## 3. Week-over-Week Page Changes (100) & Blocked Pages (7)
+### Changed active pages (100 — 121 other active pages were unchanged HTTP 200)
+- **`d-community-band`** (durham) — Durham Community Concert Band rehearsals (`pages/b7a779a3a786.txt`)
+  - `- Concert Programs`
+- **`d-contra-dance`** (durham) — Contra dance · Reality Ministries (`pages/6e0561040db5.txt`)
+  - `+ First Saturday Contra`
+  - `+ Sponsored by First Saturday Contra`
+  - `+ Second Friday Contra`
+  - `+ Fourth Friday Contra`
+  - `+ Fifth Friday Challenging Contras`
+  - `+ While all of TCD’s dances are open to anyone, several times a year when there is a 5th Friday we host dances that are more difficult and advanced. There will no`
+- **`d-contra-carrboro`** (chapelhill) — Contra dance · Carrboro Century Center (`pages/6e0561040db5.txt`)
+  - `+ First Saturday Contra`
+  - `+ Sponsored by First Saturday Contra`
+  - `+ Second Friday Contra`
+  - `+ Fourth Friday Contra`
+  - `+ Fifth Friday Challenging Contras`
+  - `+ While all of TCD’s dances are open to anyone, several times a year when there is a 5th Friday we host dances that are more difficult and advanced. There will no`
+- **`d-contra-carrboro-2`** (chapelhill) — Contra dance, Saturday · Carrboro Century Center (`pages/6e0561040db5.txt`)
+  - `+ First Saturday Contra`
+  - `+ Saturday, January 2, 2027`
+  - `+ Sponsored by First Saturday Contra`
+  - `+ Second Friday Contra`
+  - `+ Saturday, January 16, 2027`
+  - `+ Fourth Friday Contra`
+- **`d-swing-dance`** (chapelhill) — Swing dance party · Carrboro Century Center (`pages/f2d6e6de8742.txt`)
+  - `+ 7pm - 8pm - Introductory Lesson at the Carborro Century Center – no partner or experience required.`
+  - `+ 8pm - 11pm - Open dance floor with live music at the Carborro Century Center`
+  - `- 7pm - 8pm - Introductory Lesson at the Carborro Century Center – no partner or experience required.`
+  - `- 8pm - 11pm - Open dance floor with live music at the Carborro Century Center`
+  - `+ Saturday, January 16, 2027`
+  - `+ 7:00 PM`
+- **`d-modern-dance-class`** (durham) — Modern dance, back to basics · ADF Studios (`pages/72e3f43da57c.txt`)
+  - `+ January 4–May 23`
+  - `+ No class March 22–28`
+  - `+ September 14–December 19`
+  - `+ Tuesdays at 10:30 am–12:00 pm`
+  - `+ Tuesdays at 6:00–7:30 pm`
+  - `+ Wednesdays 6:00–7:30 pm`
+- **`d-third-friday-art-walk`** (durham) — Third Friday art walk · Downtown Durham (`pages/ed5d72aa163c.txt`)
+  - `+ A MERRY AND BRIGHT HOLIDAY RECEPTION AT 5 POINTS GALLERY - Celebrating Featured Artist King Nobuyoshi Godwin - Third Friday Reception`
+  - `+ December 18 @ 6:00 pm - 9:00 pm`
+  - `+ Golden Belt Artist Studios Main Gallery`
+  - `+ 25 Open Art Studios and Two Galleries +`
+  - `+ Phelps Phine Art`
+- **`d-craft-night`** (durham) — Community craft night · The Scrap Exchange (`pages/92d596eebf93.txt`)
+  - `+ Canceled`
+  - `+ 2nd Thursdays from 5-7pm come craft with your community! Participate in the provided craft which will rotate monthly or bring a project of your own.`
+  - `- 2nd Thursdays from 5-7pm come craft with your community! Participate in the provided craft which will rotate monthly or bring a project of your own.`
+  - `- In this workshop we will take fabric scraps and use cordage techniques to turn scraps into usable twine! All scraps will be provided (though feel free to bring `
+  - `+ 3:00 PM`
+  - `+ 5:00 PM`
+- **`d-crunk-run-club`** (durham) — cRUNk Run Club · Crank Arm Brewing (`pages/6ef6c5aa40b3.txt`)
+  - `+ Page title: cRUNk Run Club`
+  - `+ Description: The official website of the cRUNk Run Club (Crank Arm). Join us for a group run with the cRUNk crew in Raleigh and Durham, and hang out after for b`
+  - `- Page title: Crank Arm Run Club`
+  - `- Description: The official website of the Crank Arm Run Club. Join us for a group run with the cRUNk crew in Raleigh and Durham, and hang out after for beers!`
+- **`d-pride-climbing-night`** (durham) — Pride climbing night · The Boulder Garden (`pages/4b8f5d9d4341.txt`)
+  - `- December 10, 2026 at 7:00 PM`
+  - `- The Boulder Garden`
+- **`d-board-game-night`** (durham) — Board game night · Moon Dog Meadery (`pages/1deaf897cc4b.txt`)
+  - `+ - Thursday Community Board Game night at Moondog Meadery | 2026-12-18T00:00:00.000Z | 2026-12-18T04:30:00.000Z | Moon Dog Meadery and Bottle Shop | EventSchedul`
+  - `+ - Sunday Community Game Day at The Can Opener | 2026-12-20T17:00:00.000Z | 2026-12-20T21:00:00.000Z | The can opener | EventScheduled`
+  - `+ - Weekly Game Night! | 2026-12-22T00:00:00.000Z | 2026-12-22T04:00:00.000Z | Moon Dog Meadery and Bottle Shop | EventScheduled`
+  - `- - Thursday Community Board Game night at Moondog Meadery | 2026-12-11T00:00:00.000Z | 2026-12-11T04:30:00.000Z | Moon Dog Meadery and Bottle Shop | EventSchedul`
+  - `- - Sunday Community Game Day at The Can Opener | 2026-12-13T17:00:00.000Z | 2026-12-13T21:00:00.000Z | The can opener | EventScheduled`
+  - `- - Weekly Game Night! | 2026-12-15T00:00:00.000Z | 2026-12-15T04:00:00.000Z | Moon Dog Meadery and Bottle Shop | EventScheduled`
+- **`d-book-harvest`** (durham) — Book sorting · Book Harvest (`pages/82f16b209edf.txt`)
+  - `+ Wed, Dec 16 + more`
+  - `- Thu, Dec 10 + more`
+- **`d-improv-games`** (durham) — Improv jam · Moon Dog Meadery (`pages/124b1fd04573.txt`)
+  - `+ Sat, Dec 26 · 1:00 PM EST`
+  - `+ Sat, Dec 12 · 1:00 PM EST`
+  - `- Sat, Dec 12 · 1:00 PM EST`
+  - `- Sat, Nov 14 · 1:00 PM EST`
+  - `+ - Improv Jam at Moon Dog Meadery | 2026-12-26T18:00:29.000Z | 2026-12-26T20:00:29.000Z | Moondog Meadery | EventScheduled`
+  - `+ Improv Jam at Moon Dog Meadery`
+- **`d-spanish-conversation`** (durham) — Spanish conversation · Dulce Cafe (`pages/222fb0475b3a.txt`)
+  - `+ We range from advanced beginners to native speakers and the conversation is always lively, fun, and interesting. This is a drop-in event and occurs weekly. We h`
+  - `+ Thu, Dec 17 · 5:30 PM EST`
+  - `+ Thu, Jan 7, 2027 · 5:30 PM EST`
+  - `+ Thu, Jan 14, 2027 · 5:30 PM EST`
+  - `+ Thu, Jan 21, 2027 · 5:30 PM EST`
+  - `+ Thu, Dec 10 · 5:30 PM EST`
+- **`d-bike-co-op-repair-nights`** (durham) — Durham Bike Co-op Thursday DIY Night (`pages/c081a6ae0df3.txt`)
+  - `+ Claim a Sunday Bike Co-op Training Spot`
+  - `+ Tue, Dec 8, 2026, 4:00 – 5:00 PM EST`
+  - `+ Sun, Dec 13, 2026, 1:00 – 3:00 PM EST`
+  - `+ Monthly Meeting`
+  - `+ Wed, Dec 16, 2026, 1:00 – 5:00 PM EST`
+  - `+ Sat, Dec 19, 2026, 9:00 AM – 12:00 PM EST`
+- **`d-litter-cleanup`** (durham) — MLK Jr Parkway cleanup · Lowe's on Fayetteville St (`pages/3d8294dd6b1d.txt`)
+  - `- Join Rewild NC on Saturday, Nov 7 from 1-3PM for an Invasive Plant Removal Workday at Third Fork Creek. Park at The Woodcroft School: 1307 W Woodcroft Parkway.`
+  - `+ 9:00 AM09:00`
+  - `+ Sunday, January 17, 2027`
+  - `+ 9:00 AM`
+  - `+ 11:00 AM`
+  - `+ When: Sunday, November 8th, 9AM-1PM (rain or shine, come and go as suits you!)`
+- **`d-sewing-circle`** (durham) — Sewing circle · The Scrap Exchange (`pages/92d596eebf93.txt`)
+  - `+ Canceled`
+  - `+ Sewing Circle is hosted on the 1st and 3rd Wednesday of each month, come start a new project with Nicole of Ghost Kitty Designs or bring one you're already work`
+  - `- In this workshop we will take fabric scraps and use cordage techniques to turn scraps into usable twine! All scraps will be provided (though feel free to bring `
+  - `+ 3:00 PM`
+  - `+ 5:00 PM`
+  - `+ Wednesday, January 6, 2027`
+- **`d-bird-club-meeting`** (chapelhill) — Bird club meeting · NC Botanical Garden (`pages/cae372d2ce03.txt`)
+  - `+ Wednesday, 16 December`
+  - `+ Saturday, 19 December`
+  - `+ 8:00 am to 11:00 am`
+  - `- Wednesday, 09 December`
+  - `- 8:00 am to 11:00 am`
+  - `- Please wear long pants, socks, and sturdy shoes (ticks and chiggers may be present). Sun and bug protection are also recommended. Bring snacks and water if you `
+- **`r-beginner-bluegrass-jam`** (raleigh) — PineCone beginner bluegrass jam · Harry's Guitar Shop (`pages/215d9596a1c7.txt`)
+  - `+ Monday, January 25, 2027 @ 7:00 pm - 9:00 pm`
+  - `- Thursday, December 10 @ 7:00 pm - 9:00 pm`
+  - `+ PineCone Open Bluegrass Jam`
+  - `- PineCone Old Time Jam at Riparian`
+- **`r-open-bluegrass-jam`** (raleigh) — PineCone open bluegrass jam · Raleigh Brewing (`pages/732cef319d31.txt`)
+  - `+ Monday, January 25, 2027 @ 7:00 pm - 9:00 pm`
+  - `- Thursday, December 10 @ 7:00 pm - 9:00 pm`
+  - `+ PineCone Open Bluegrass Jam`
+  - `- PineCone Old Time Jam at Riparian`
+- **`r-open-mic-slim-s`** (raleigh) — Open mic with live band · Slim's Downtown (`pages/f5baa6a0f5c8.txt`)
+  - `+ Karaoke every Wednesday at Slims! Sign ups start a`
+  - `- First Friday Dec 4th at Slim’s December 4th🔥! MALÖ`
+- **`r-swing-dance`** (raleigh) — Sunday night swing · Raleigh Elks Lodge (`pages/5d74f28d9d8f.txt`)
+  - `+ SUNDAY NIGHT SWING DANCING`
+  - `- SUNDAY NIGHT SWING DANCING​​​​​​`
+  - `+ ​No Swing Dance December 20th​​​​​​`
+- **`r-byo-craft-night`** (raleigh) — BYO craft night · Raleigh Brewing (`pages/4c463bc442e5.txt`)
+  - `- About Raleigh Brewing`
+- **`r-crank-arm-run-club`** (raleigh) — Crank Arm Run Club · Crank Arm Brewing (`pages/383592ce3b7d.txt`)
+  - `+ Tuesday, Mar 2, 2027 6:30pm`
+  - `- Tuesday, Dec 8, 2026 6:30pm`
+- **`r-run-walk-club`** (raleigh) — Run/walk club · Raleigh Brewing (`pages/60c96fddc5f4.txt`)
+  - `+ - RBC Taco Tuesday Bike/Cycle Night | 2026-12-15T23:00:00.000Z | 2026-12-16T01:00:00.000Z | 3709 Neil St | EventScheduled`
+  - `+ Tue, Dec 15 · 6:00 PM EST`
+  - `+ Wed, Dec 16 · 6:30 PM EST`
+  - `+ Mon, Dec 14 · 6:30 PM EST`
+  - `+ Sat, Dec 12 · 7:00 PM EST`
+  - `- - RBC Taco Tuesday Bike/Cycle Night | 2026-12-08T23:00:00.000Z | 2026-12-09T01:00:00.000Z | 3709 Neil St | EventScheduled`
+- **`r-taco-tuesday-ride`** (raleigh) — Taco Tuesday bike ride · Raleigh Brewing (`pages/60c96fddc5f4.txt`)
+  - `+ - RBC Taco Tuesday Bike/Cycle Night | 2026-12-15T23:00:00.000Z | 2026-12-16T01:00:00.000Z | 3709 Neil St | EventScheduled`
+  - `- - RBC Taco Tuesday Bike/Cycle Night | 2026-12-08T23:00:00.000Z | 2026-12-09T01:00:00.000Z | 3709 Neil St | EventScheduled`
+  - `+ Tue, Dec 15 · 6:00 PM EST`
+  - `+ Wed, Dec 16 · 6:30 PM EST`
+  - `+ Mon, Dec 14 · 6:30 PM EST`
+  - `+ Sat, Dec 12 · 7:00 PM EST`
+- **`r-pony-run`** (raleigh) — Pony Run · Ponysaurus Brewing (`pages/fa242ff65b0e.txt`)
+  - `+ 12/15`
+  - `+ 12/16`
+  - `- 12/8`
+  - `- 12/9`
+- **`r-latinos-run-raleigh`** (raleigh) — Latinos Run Raleigh · Fleet Feet Ridgewood (`pages/fa242ff65b0e.txt`)
+  - `+ 12/15`
+  - `+ 12/16`
+  - `- 12/8`
+  - `- 12/9`
+- **`r-climbing-meetup`** (raleigh) — Climbing meetup · Triangle Rock Club (Salvage Yard) (`pages/aa20072adc14.txt`)
+  - `+ Your first meetup visit to any TRC location is $15, rental harness and rental shoes included. Come find us first and we may be able to save you the cost of your`
+  - `- Your first meetup visit to any TRC location is $15, rental harness and rental shoes included. Come find us first and we may be able to save you the cost of your`
+  - `+ Fri, Jan 15, 2027 · 6:30 PM EST`
+  - `+ We'll leave for dinner (optional) typically about 8:45pm - venue to be chosen by the organizer and those who wish to join. Feel free to make a suggestion that i`
+  - `+ Fri, Dec 11 · 6:30 PM EST`
+  - `- Fri, Dec 11 · 6:30 PM EST`
+- **`r-trivia-raleigh-brewing`** (raleigh) — Trivia · Raleigh Brewing (`pages/888909192708.txt`)
+  - `+ Thu, Dec 17`
+  - `+ Dec 17, 2026, 7:00 PM – 9:00 PM`
+  - `- Thu, Dec 10`
+  - `- Dec 10, 2026, 7:00 PM – 9:00 PM`
+  - `- Fri, Dec 11`
+  - `- Dec 11, 2026, 8:00 PM – 11:00 PM`
+- **`r-silent-book-club`** (raleigh) — Silent Book Club · Oberlin Regional Library (`pages/ccb497608632.txt`)
+  - `+ Wednesday, December 16, 2026`
+  - `+ 10:00 am - 11:00 am`
+  - `+ 11:00 am - 12:00 pm`
+  - `- Tuesday, December 8, 2026`
+  - `- 9:30 am - 12:30 pm`
+  - `- 11:00 am - 12:30 pm`
+- **`r-skip-the-small-talk`** (raleigh) — Skip the Small Talk · Crank Arm Brewing (`pages/cb6cdec947ea.txt`)
+  - `+ ###PLEASE NOTE: Even if you RSVP on Meetup, you will need to grab a ticket here https://www.skipthesmalltalk.com/store/skip-the-small-talk-night-at-crank-arm-br`
+  - `+ Sat, Jan 30, 2027 · 7:00 PM EST`
+  - `+ You’ll pair up with the other nice people who showed up, and you’ll switch off partners every so often (kinda like speed-dating, but without the speed and witho`
+  - `+ Feel free to come alone (most people do-- we promise we won't make it weird for you) or bring a friend!`
+  - `+ Check-in for this event will begin around 6:45 pm. Please do your best to arrive before 7:00 pm so we can begin as close to on time as possible.`
+  - `- Sun, Nov 8 · 7:00 PM EST`
+- **`r-tri-sports-leagues`** (raleigh) — TRI Sports co-ed social leagues (`pages/43983b081a11.txt`)
+  - `+ (Waitlist for males)`
+  - `+ 🍺 Drink at Tap Yard provided by TRI SPORTS every week of league play (rules apply)`
+  - `+ 🌳 Games will be scheduled at Pleasant Park or Hunter St Park in Apex or another Triangle Area venue after 12/2 and start later than 6:30pm`
+  - `- 🏟️ Games will be played at parks in Apex after 12/1`
+  - `- 🍺 Drink at Tap Yard provided by TRI SPORTS every week of league play (rules apply)`
+  - `+ • Started: Tuesday, December 1`
+- **`d-d-and-d-night`** (durham) — D&D Adventurers League · Atomic Empire (`pages/2253d5570610.txt`)
+  - `- 12/10/26 - D&D Adventurer's League Single Session`
+  - `- December 10:`
+- **`d-friday-night-magic`** (durham) — Friday Night Magic · Atomic Empire (`pages/ffd4a60b7d2b.txt`)
+  - `+ Friday, December 18th`
+  - `- Friday, December 11th`
+  - `- Friday, December 18th`
+  - `+ Monday, December 14th through Monday, February 8th`
+  - `+ Thursday, January 21st through Sunday, March 28th`
+  - `+ Wednesday, December 16th`
+- **`d-eno-river-singers`** (durham) — Eno River Singers (community chorus, no audition) (`pages/e53367844b6a.txt`)
+  - `+ Saturday, Saturday, December 19, 2026: Saturday Evening (in person only) 5:00pm`
+  - `- Wednesday, Wednesday, December 9, 2026: 7:00 pm (online and in person)`
+- **`d-mettlesome-improv-101`** (durham) — Mettlesome Improv 101 (`pages/c204fc769490.txt`)
+  - `+ [SOLD OUT] Improv 101: Intro to Improv [MONDAYS]`
+  - `+ [SOLD OUT] Improv 201: Game of the Scene [TUESDAYS]`
+  - `- Improv 101: Intro to Improv [MONDAYS]`
+  - `- Improv 201: Game of the Scene [TUESDAYS]`
+- **`r-french-language-exchange`** (raleigh) — French Speed Language Exchange (French/English) (`pages/88be111955f5.txt`)
+  - `+ Wed, Dec 9 · 7:00 PM EST`
+  - `- Wed, Dec 9 · 7:00 PM EST`
+  - `- Wed, Nov 4 · 7:00 PM EST`
+  - `+ DURHAM French and English Speed Language Exchange at Motorco`
+  - `- - DURHAM French and English Speed Language Exchange at Motorco | 2026-12-10T00:00:00.000Z | 2026-12-10T02:00:00.000Z | Motorco Music Hall | EventScheduled`
+  - `- DURHAM French and English Speed Language Exchange at Motorco`
+- **`d-make-your-own-linocut-stamp`** (durham) — Linocut stamp making · The Scrap Exchange (`pages/f2d450e65454.txt`)
+  - `+ (19Dec2026, 11am-1pm) Workshop: Make Your Own Linocut Stamp - Holiday Edition! with TSE Workshops`
+  - `- Workshop: Make Your Own Linocut Stamp - Holiday Edition! (19Dec2026, 11am-1pm) with TSE Workshops`
+- **`d-sips-and-scribbles-adult-jour`** (durham) — Adult journaling party · The Scrap Exchange (`pages/12f9fbc83a20.txt`)
+  - `+ (19Dec2026, 2-4pm) Workshop: Sips and Scribbles: Adult Journaling Party! with TSE Workshops`
+  - `- Workshop: Sips and Scribbles: Adult Journaling Party! (19Dec2026, 2-4pm) with TSE Workshops`
+- _...and 60 more changed listings (see `triage.json`)._
+
+### Blocked / empty pages needing web search (7)
+- **`d-toastmasters`** (durham) — Durham Toastmasters Club | URLError: <urlopen error timed out> | https://1203.toastmastersclubs.org/
+- **`r-toastmasters`** (raleigh) — Toastmasters - Raleigh Club | URLError: <urlopen error timed out> | https://843.toastmastersclubs.org/
+- **`r-screen-printing-workshop`** (raleigh) — Screen printing workshop · Pullen Arts Center | HTTP 403 | https://raleighnc.gov/arts/take-class-pullen-arts-center
+- **`r-ornament-making-night`** (raleigh) — Ornament making night · Kiwanis Community Center | empty (0 chars) | https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774
+- **`r-fred-fletcher-garden`** (raleigh) — Garden crew · Fred Fletcher Park | HTTP 403 | https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs
+- **`r-joslin-garden`** (raleigh) — Garden crew · Joslin Garden | HTTP 403 | https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs
+- **`d-bretts-open-mic`** (durham) — Brett's open mic · The Blue Note Grill | HTTP 403 | https://www.thebluenotegrill.com/events
+
+## 4. Held Listings Watch (49 total)
+### Possible restore signals — future dates & title keywords found (26)
+- **`d-intro-to-pottery-wheel`** (durham) — Intro to wheel, one day · Claymakers | future dates: `2026-12-27, 2027-01-03, 2027-02-20` | snap: `pages/c59a77194873.txt`
+- **`d-bird-walk`** (chapelhill) — Bird walk · Mason Farm Preserve | future dates: `2027-01-07, 2027-01-16` | snap: `pages/cae372d2ce03.txt`
+- **`d-eno-river-workday`** (durham) — Invasive plant workday · Rocky Branch | future dates: `2026-12-17, 2026-12-18, 2026-12-31, 2027-01-06` | snap: `pages/7e0bd03c37c3.txt`
+- **`d-litter-cleanup-2`** (durham) — MLK Jr Parkway cleanup · Lowe's parking lot | future dates: `2027-01-17` | snap: `pages/3d8294dd6b1d.txt`
+- **`d-fiber-arts-meetup`** (durham) — Stitch N Bitch · The Scrap Exchange | future dates: `2026-12-16, 2026-12-18, 2026-12-19, 2027-01-05, 2027-01-06, 2027-01-13` | snap: `pages/92d596eebf93.txt`
+- **`d-bird-walk-2`** (chapelhill) — Bird walk · Brumley Forest | future dates: `2027-01-07, 2027-01-16` | snap: `pages/cae372d2ce03.txt`
+- **`r-line-dancing-transfer-co`** (raleigh) — Line dancing · Transfer Co. Ballroom | future dates: `2026-12-20` | snap: `pages/96c28f1b099e.txt`
+- **`r-breakfast-club-run`** (raleigh) — Breakfast Club long run · Jubala Coffee | future dates: `2026-12-16, 2026-12-17, 2026-12-19` | snap: `pages/44a83f5a4f03.txt`
+- **`r-trivia-wolfe-and-porter`** (raleigh) — Trivia · Wolfe & Porter | future dates: `2026-12-29` | snap: `pages/2c2ccd88d9fa.txt`
+- **`d-bike-co-op-volunteering`** (durham) — Beginner volunteer session · Durham Bike Co-op | future dates: `2026-12-16, 2026-12-17, 2026-12-19, 2026-12-20, 2026-12-22, 2026-12-24` | snap: `pages/c081a6ae0df3.txt`
+- **`d-climbing-meetup`** (durham) — Climbing meetup · Triangle Rock Club Durham | future dates: `2026-12-18, 2027-01-01, 2027-01-08, 2027-01-15` | snap: `pages/aa20072adc14.txt`
+- **`r-snowman-hat-workshop`** (raleigh) — Snowman hat pottery · Pullen Arts Center (2 sessions) | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-drawing-discovery`** (raleigh) — Drawing discovery · Pullen Arts Center (3 sessions) | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-screen-printing-with-waterco`** (raleigh) — Screen printing with watercolors · Pullen Arts Center | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-chunky-knit-scarves`** (raleigh) — Chunky knit scarves, Saturday · Pullen Arts Center | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-chunky-knit-scarves-2`** (raleigh) — Chunky knit scarves, Tuesday · Pullen Arts Center | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-introduction-to-japanese-shi`** (raleigh) — Japanese shibori · Pullen Arts Center | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-drawer-box-with-partitions`** (raleigh) — Drawer box · Pullen Arts Center (3 sessions) | future dates: `2026-12-21, 2027-01-04, 2027-01-09, 2027-01-19, 2027-01-31, 2027-02-22` | snap: `pages/9134562a337d.txt`
+- **`r-critical-mass-ride`** (raleigh) — Critical Mass group ride · NC State Memorial Belltower | future dates: `2026-12-21, 2026-12-25, 2027-03-06, 2027-03-08, 2027-03-14` | snap: `pages/b17d343d5d61.txt`
+- **`r-christmas-store-volunteer`** (raleigh) — Christmas store volunteer · Loaves & Fishes Ministry | future dates: `2026-12-17` | snap: `pages/bac1170364b3.txt`
+- **`r-christmas-store-volunteer-2`** (raleigh) — Christmas store, Saturday · Loaves & Fishes Ministry | future dates: `2026-12-17` | snap: `pages/bac1170364b3.txt`
+- **`r-yoga-in-the-park`** (raleigh) — Yoga in the Park · Dix Park | future dates: `2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-27, 2027-01-03` | snap: `pages/d50fd90e1683.txt`
+- **`d-invasive-removal-fri`** (durham) — Invasive plant removal · Old Chapel Hill Rd Park | future dates: `2027-01-17` | snap: `pages/fec82dd23aef.txt`
+- **`d-invasive-removal-sat`** (durham) — Invasive plant removal, Saturday · Old Chapel Hill Rd Park | future dates: `2027-01-17` | snap: `pages/f29b08be88b0.txt`
+- **`d-boardwalk-workday`** (durham) — Boardwalk restoration · Sandy Creek Park | future dates: `2027-01-17` | snap: `pages/5d08dc5be689.txt`
+- _...and 1 more in `triage.json`._
+_(23 other held listings are under 8 weeks old with no new dates.)_
+
+## 5. Build Lint (27 warnings) & Thin-Topic Radar
+- no upcoming dates: d-contra-carrboro-2 (Contra dance, Saturday · Carrboro Century Center)
+- no upcoming dates: d-improv-jam (Free improv jam · Mettlesome)
+- no upcoming dates: d-trail-crew (Trail crew · Eno River (Mountains-to-Sea Trail))
+- no upcoming dates: d-litter-cleanup (MLK Jr Parkway cleanup · Lowe's on Fayetteville St)
+- no upcoming dates: r-first-friday-art-walk (First Friday art walk · Downtown Raleigh)
+- no upcoming dates: r-skip-the-small-talk (Skip the Small Talk · Crank Arm Brewing)
+- stale lastChecked (21d): r-screen-printing-workshop (2026-11-24)
+- no upcoming dates: r-screen-printing-workshop (Screen printing workshop · Pullen Arts Center)
+- no upcoming dates: r-spanish-night (Spanish night · The Bike Library)
+- no upcoming dates: r-improv-jam (Community improv jam · Leela Improv Theatre)
+- no upcoming dates: r-coffee-outside-ride (Coffee Outside ride · Oak City Cycling)
+- no upcoming dates: r-winterfaire-volunteer (Winterfaire volunteer · Moore Square)
+- no upcoming dates: r-ornament-making-night (Ornament making night · Kiwanis Community Center)
+- no upcoming dates: r-wheel-throwing-class (Beginner wheel throwing · Klaystation)
+- no upcoming dates: r-wheel-throwing-class-2 (Beginner wheel throwing, Saturday · Klaystation)
+- no upcoming dates: r-sensory-friendly-holiday-express (Sensory-friendly Holiday Express volunteer · Pullen Park)
+- no upcoming dates: r-invasive-plant-removal (Invasive plant removal · Fallon Park)
+- no upcoming dates: r-holiday-open-house (Holiday Open House volunteer · Mordecai Historic Park)
+- no upcoming dates: r-winterfaire-volunteer-2 (Winterfaire volunteer, Saturday · Moore Square)
+- no upcoming dates: r-trail-work (Trail work · Annie Louise Wilkerson Nature Preserve)
+- no upcoming dates: r-winterfaire-volunteer-3 (Winterfaire volunteer, Sunday · Moore Square)
+- no upcoming dates: r-produce-giveaway (Share It! produce giveaway · Moore Square)
+- no upcoming dates: r-track-night (Track night · Urban Run Club Raleigh)
+- no upcoming dates: d-kdb-panther-creek-workday (Tree nursery workday · Panther Creek Forest Farm)
+- no upcoming dates: d-freemans-craft-club (Craft Club · Freeman's Creative)
+- _...and 2 more (run `python3 -I build.py --lint`)._
+
+| City | music | dance | art | classes | fitness | comedy | trivia | games | books | volunteer |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Durham | **2** | 4 | 36 | 28 | 9 | **1** | 4 | 7 | 4 | 6 |
+| Raleigh | 9 | 6 | 3 | **1** | 13 | **2** | 3 | 4 | **2** | 11 |
+| Chapel Hill | 3 | 8 | **2** | **2** | 4 | **2** | 3 | 3 | 3 | 3 |
+
+_Thin cells (<=2 active listings): Durham music (2), Durham comedy (1), Raleigh classes (1), Raleigh comedy (2), Raleigh books (2), Chapel Hill art (2), Chapel Hill classes (2), Chapel Hill comedy (2)_
+
+## 6. Fresh Triangle Discovery Leads (`discover.json` — 124 leads)
+- Hub errors: Triangle Land Conservancy: HTTP 504
+### Durham (38 dated leads)
+- **2026-12-16 11:00** · Sewing Skills: Quick Market Bag IN PERSON CLASS (Freeman's Creative @ Freeman's Creative LLC) — https://www.freemanscreative.com/calendar/2026/11/8/sew-your-own-collage-top-in-person-class-8smsh-96ymr-gka9j-kfn7g-wrhsk
+- **2026-12-17 21:00** · Bring Your Own Sketch: Holiday Sketch Edition! (Mettlesome Theater @ Mettlesome) — https://thisismettlesome.com/live/2026/12/17/bring-your-own-sketch-holiday-edition
+- **2026-12-17 19:30** · I Want to Believe: A Special Mettlesome Holiday Sketch Comedy Event (Mettlesome Theater @ Mettlesome) — https://thisismettlesome.com/live/2026/12/17/i-want-to-believe
+- **2026-12-18 21:00** · Broken Records: Musical Improv (Mettlesome Theater @ Mettlesome Theater) — https://thisismettlesome.com/live/2026/12/18/broken-records
+- **2026-12-18 19:30** · I Want to Believe: A Special Mettlesome Holiday Sketch Comedy Event (Mettlesome Theater @ Mettlesome) — https://thisismettlesome.com/live/2026/12/18/i-want-to-believe
+- **2026-12-18 15:00** · Invasive Plant Removal at Forest Hills Park (Keep Durham Beautiful @ Forest Hills Park) — https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec18
+- **2026-12-18 18:00** · Potluck & Studio Assistant Market! (Claymakers @ Claymakers) — https://www.claymakers.org/events/potluck2026
+- **2026-12-18 19:30** · TMC Open Contra (Triangle Country Dancers @ The Murphy School) — https://www.tcdancers.org/new-events/2026/12/18/tmc-open-contra
+- **2026-12-18 13:00** · Works in Progress (Knit + Crochet Help) IN PERSON (Freeman's Creative @ Freeman's Creative LLC) — https://www.freemanscreative.com/calendar/4z9kpt77nc9pjnz-6w4bc
+- **2026-12-19 15:00** · Craft Break: Block Print Carving (Freeman's Creative @ Freeman's Creative LLC) — https://www.freemanscreative.com/calendar/2026/12/2/craft-break-cyanotype-on-fabric-83csk-a39bf
+- **2026-12-19 19:30** · I Want to Believe: A Special Mettlesome Holiday Sketch Comedy Event (Mettlesome Theater @ Mettlesome) — https://thisismettlesome.com/live/2026/12/19/i-want-to-believe
+- **2026-12-20 15:00** · Craft Club OUTING (Freeman's Creative @ Freeman's Creative LLC) — https://www.freemanscreative.com/calendar/35jk4g4wzh9m8s4-gtwp7-2yhh7-p85dd-s9dzf-4dlpm-hxfr4-nmt3j-63pca-zf2jb-aljn2-6wz4l-8s8tg-56g2e-h98lb-922lc-bkgac-lhkx5-p9znk-p3hxn-7pftm-zndzt-gfjkk-jglkd
+- **2027-01-10 13:00** · Second Sundays: Open Studio (Nasher Museum of Art @ The Nasher Museum of Art at Duke University) — https://nasher.duke.edu/event/open-studio-jan-10/
+- **2027-01-15 15:00** · Invasive Plant Removal at Old Chapel Hill Rd Park (Keep Durham Beautiful @ Old Chapel Hill Road Park) — https://www.keepdurhambeautiful.org/events/2027/chapel-hill-rd-jan1
+- **2027-01-16 10:00** · Invasive Plant Removal at Old Chapel Hill Rd Park (Keep Durham Beautiful @ Old Chapel Hill Road Park) — https://www.keepdurhambeautiful.org/events/2027/chapel-hill-rd-jan2
+- **2027-01-17 09:00** · Martin Luther King Jr Parkway Cleanup (Keep Durham Beautiful @ Durham Board of Elections) — https://www.keepdurhambeautiful.org/events/2027/mlk-pkwy-jan
+- **2027-01-22 19:30** · Fourth Friday Contra (Triangle Country Dancers @ Reality Ministries) — https://www.tcdancers.org/new-events/fourth-friday-b835n-wakxk-jkwm8-z3f6r-hxbxx-7hl3g-mag5k-r2x26-eaeyh-6g8dp-h496f-mrs3f-p88fj-b62s9-8x525-sejdj-s2abm-nlts7-sebd2-a7m8j-z2997-2tkh3-klfpr-h2rna-d7dzd-rfw48-2npza-2nep8-dwm43-5fpp4-htwj6
+- **2027-02-14 13:00** · Second Sundays: Open Studio (Nasher Museum of Art @ The Nasher Museum of Art at Duke University) — https://nasher.duke.edu/event/open-studio-feb-14/
+- _...and 20 more in `discover.json`._
+### Raleigh (49 dated leads)
+- **2026-12-18 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-lky36
+- **2026-12-18 19:00** · Open Mic Night! (The Bike Library @ The Bike Library) — https://thebikelibrary.com/events/open-mic-night-9e6a8-ptxhb-2rdz9-pb7sf-9dsxp-xxd3d
+- **2026-12-21 19:00** · PineCone Beginners’ Bluegrass Jam (PineCone @ Harry’s Guitar Shop) — https://pinecone.org/event/pinecone-beginners-bluegrass-jam-7/
+- **2026-12-25 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-lky36-spedy
+- **2027-01-01 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-nfel9-zxx5w
+- **2027-01-08 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-nfel9-zxx5w-7rbk6
+- **2027-01-09 08:00** · Birding with Wake Audubon Society (NC Museum of Art @ Museum Park) — https://ncartmuseum.org/event/birding-with-wake-audubon-society-7/
+- **2027-01-14 18:00** · 2nd Thursday Book Club at TBL Cafe (The Bike Library @ The Bike Library) — https://thebikelibrary.com/events/2nd-thursday-book-club-at-tbl-cafe-zatkp-ntsf9
+- **2027-01-15 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-nfel9-zxx5w-7rbk6-chj37
+- **2027-01-15 19:00** · Open Mic Night! (The Bike Library @ The Bike Library) — https://thebikelibrary.com/events/open-mic-night-9e6a8-ptxhb-2rdz9-pb7sf-9dsxp-xxd3d-sxmwa
+- **2027-01-22 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-nfel9-zxx5w-7rbk6-chj37-ndljb
+- **2027-01-29 06:15** · Jubala Road Ride (The Bike Library @ Harris Teeter) — https://thebikelibrary.com/events/event-two-w7zrh-s4xbg-nypkl-6ppps-nyaw5-kt34l-cspf4-erjfb-fg3f3-td9br-5h782-7kthx-wljnc-h4gp3-j588r-2zbk6-jltdy-wyll3-khryd-f6wgp-mhpb6-9zhe8-nfel9-zxx5w-7rbk6-chj37-ndljb-nks7e
+- **2027-02-21 18:30** · NCSU Contra Dance (Triangle Country Dancers @ Talley Student Union, NCSU, Coastal Ballroom) — https://www.tcdancers.org/new-events/2027/02/21/ncsu-contra-dance
+- **2026-12-16 18:00** · Mindful Museum: Seasonal Restorative Art-Making Circles (NC Museum of Art @ West Building) — https://ncartmuseum.org/event/mindful-museum-seasonal-restorative-art-making-circles-2/
+- **2026-12-16 19:00** · The Jewish Sound of Christmas (NC Museum of Art @ East Building, SECU Auditorium) — https://ncartmuseum.org/event/sleigh-bells-and-dreidels-a-few-of-our-favorite-songs/
+- **2026-12-17 17:30** · After Hours (NC Museum of Art @ West Building) — https://ncartmuseum.org/event/after-hours/
+- **2026-12-19 14:00** · NCMA Loves Anime Winter Bazaar: Beyblade Tournament (NC Museum of Art @ East Building, SECU Auditorium) — https://ncartmuseum.org/event/ncma-loves-anime-winter-bazaar-beyblade-tournament/
+- **2026-12-19 12:30** · NCMA Loves Anime Winter Bazaar: Cottonbook Designer Talk: Seeking Magic in Daily Wear (NC Museum of Art @ East Building, SECU Auditorium) — https://ncartmuseum.org/event/ncma-loves-anime-winter-bazaar-cottonbook-designer-talk-seeking-magic-in-daily-wear/
+- _...and 31 more in `discover.json`._
+### Chapel Hill (32 dated leads)
+- **2026-12-18 13:00** · Repurposed Gift Making Workshop (Durham Art Guild) — https://www.durhamartguild.org/events/repurposed-gift-making-workshop-zjj96-a9jan-6w8ch
+- **2026-12-19 13:00** · Repurposed Gift Making Workshop (Durham Art Guild) — https://www.durhamartguild.org/events/repurposed-gift-making-workshop-zjj96-a9jan-6w8ch-ndh52
+- **2026-12-19 09:30** · Volunteer Workday in Pritchard Park (Chapel Hill Public Library @ Chapel Hill Public Library · Free) — https://chapelhillpubliclibrary.org/event/volunteer-workday-pritchard-park-35479
+- **2026-12-20 13:00** · Repurposed Gift Making Workshop (Durham Art Guild) — https://www.durhamartguild.org/events/repurposed-gift-making-workshop-zjj96-a9jan-6w8ch-5nz5r
+- **2026-12-31 19:30** · New Year's Eve Dance (Triangle Country Dancers @ Carrboro Century Center) — https://www.tcdancers.org/new-events/2026/12/31/new-years-eve-dance
+- **2027-01-02 19:00** · First Saturday Contra (Triangle Country Dancers @ Carrboro Century Center) — https://www.tcdancers.org/new-events/first-saturday-contra-cgk4m-9mfcm-bf3br-8pd4g-k9zgy-hj377-ckztr-xky7k-kyazl-7xkw5-khr8s-4rf8p-3h5c4-ekr83-z4sne-pxerl-mtlej-9ab7h-h543x-rebld
+- **2027-01-06 18:00** · PAPERMAKING WORKSHOP WITH BECCA IBARRA (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/papermaking-workshop-m6xnj-8bsmm
+- **2027-01-08 10:30** · INTRO TO ART SHOWS: A WORKSHOP (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/intro-to-art-shows-a-workshop
+- **2027-01-08 19:30** · Second Friday Contra (Triangle Country Dancers @ Carrboro Century Center) — https://www.tcdancers.org/new-events/2027-01-08/second-friday-contra
+- **2027-01-09 15:00** · SHARE Thinking Studio (Chapel Hill Public Library @ Chapel Hill Public Library · Free) — https://chapelhillpubliclibrary.org/event/share-thinking-studio-40376
+- **2027-01-10 11:00** · CYANOTYPE WORKSHOP (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/cyanotype-workshop-1
+- **2027-01-10 15:00** · Member Appreciation Dance (MAD) 2027 (Triangle Country Dancers @ Carrboro Century Center) — https://www.tcdancers.org/new-events/2026/1/11/member-appreciation-dance-mad-2026-w65ba
+- **2027-01-11 17:30** · Dancing Folk Necktie Dance (Triangle Country Dancers @ Jubilee Baptist Church) — https://www.tcdancers.org/new-events/laj8srcjhyd5awf-2swyp-gs3nl-ffgr2-dn5lm-fz797-ws653-7kl4j-4xlyd-gd5pw-b44lr-8tseh-exxre-8x3cb-wxkt5-9zf85-dzfsh-dx4aa-ettx2-l8pl4-takzt-2sepn-b3azn
+- **2027-01-13 18:00** · RISOGRAPH CALENDAR WORKSHOP (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/risograph-poster-workshop-lwahj-4zb7w-fnawp-7yx29-t6zct
+- **2027-01-25 17:30** · Dancing Folk Hat Dance (Triangle Country Dancers @ Jubilee Baptist Church) — https://www.tcdancers.org/new-events/laj8srcjhyd5awf-2swyp-gs3nl-ffgr2-dn5lm-fz797-ws653-7kl4j-4xlyd-gd5pw-b44lr-8tseh-exxre-8x3cb-wxkt5-9zf85-dzfsh-dx4aa-gmryd-gzd4r-2a8ld-fc3g5-wmpl7
+- **2027-02-03 18:00** · POLAROID TRANSFER WORKSHOP WITH LINDSAY METIVIER (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/polaroid-transfer-workshop-xckfe
+- **2027-02-06 19:00** · First Saturday Contra (Triangle Country Dancers @ Carrboro Century Center) — https://www.tcdancers.org/new-events/first-saturday-contra-cgk4m-9mfcm-bf3br-8pd4g-k9zgy-hj377-ckztr-xky7k-kyazl-7xkw5-khr8s-4rf8p-3h5c4-ekr83-z4sne-pxerl-mtlej-9ab7h-h543x-fmyl2
+- **2027-02-07 10:30** · RISOGRAPH GREETING CARDS WORKSHOP (Peel Gallery @ Peel Gallery) — https://www.peel.gallery/events/risograph-greeting-cards-workshop
+- _...and 14 more in `discover.json`._
+### HTML hub highlights
+- **Black Sheep Comedy** (chapelhill): $75 / January 9, 2027 / Saturday — https://www.blacksheepcomedy.com/classes
+- **Speakeasy Carrboro** (chapelhill): Discover live music at Speakeasy Carrboro, just minutes from Chapel Hill, featuring intimate performances from talented local and touring artists. Every show is always free to attend. There is no cover charge, and there never will be. / Fre — https://www.speakeasycarrboro.com/live-music/
+- **Triangle Blues Society** (durham): Weekly Tuesday Night Blues Jam at Blue Note Grill / Tue, Dec 15 / Wed, Dec 16 — https://www.triangleblues.com/
+- **Dix Park Conservancy** (raleigh): December 15, 2026 / 9:00 AM - 10:30 AM / December 16, 2026 — https://dixpark.org/events
+- **Oaks & Spokes** (raleigh): Coffee Outside - Every First Friday Morning. / Coffee Outside - Every First Friday Morning. / December 4, 2026 7:30 AM - 10:00 AM — https://oaksandspokes.org/events/
