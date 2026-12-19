@@ -27,26 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d-contra-carrboro-20261211@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261211T193000
-DTEND;TZID=America/New_York:20261211T230000
-SUMMARY:Contra dance · Carrboro Century Center
-LOCATION:Carrboro Century Center\, 100 N Greensboro St\, Carrboro\, NC 2751
- 0
-DESCRIPTION:Triangle Country Dancers' flagship monthly contra with live mus
- ic and a beginner lesson\; friendly\, all-ages crowd that welcomes newcome
- rs.\n\nBeginner lesson at 7:30. The New Year's Eve dance (Contrazz!\, call
- er Barbara Groh) runs 8pm to midnight\, $18–40.\n\nHow to join: Just sho
- w up\; pay at the door\n\nBefore you go: January and February dates aren't
-  posted yet.\n\nhttps://www.tcdancers.org/new-events\n\nListed on Same Tim
- e Next Week.
-URL:https://www.tcdancers.org/new-events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
- oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
- 91036,-79.0722
-END:VEVENT
-BEGIN:VEVENT
 UID:d-contra-carrboro-20261231@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261231T193000
@@ -257,23 +237,6 @@ URL:https://steelstringbrewery.com/calendar/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="106A S Greensboro St, Carr
  boro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Steel String Brewery":geo:35.91
  0212,-79.072342
-END:VEVENT
-BEGIN:VEVENT
-UID:c-chime-in-open-mic-20261211@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261211T190000
-DTEND;TZID=America/New_York:20261211T210000
-SUMMARY:The Chime In poetry open mic · Lanza's Cafe
-LOCATION:Lanza's Cafe\, 601 W Main St\, Suite C\, Carrboro\, NC 27510
-DESCRIPTION:Twice-monthly open mic for poetry\, stories\, songs and spoken 
- word at a Carrboro cafe. Readers and listeners both welcome.\n\n2nd and 4t
- h Fridays\, 7 to 9pm\n\nHow to join: Just show up\n\nBefore you go: Check 
- holiday schedule\n\nhttps://lanzascafe.com/events\n\nListed on Same Time N
- ext Week.
-URL:https://lanzascafe.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
- rrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-
- 79.079677
 END:VEVENT
 BEGIN:VEVENT
 UID:c-chime-in-open-mic-20270108@same-time-next-week
@@ -1090,24 +1053,6 @@ URL:https://www.trianglefolkdancers.org/home/dchifd
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="750 Weaver Dairy Rd, Chape
  l Hill, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Carol Woods Fitness Center (C
  lassroom 1)":geo:35.963842,-79.040644
-END:VEVENT
-BEGIN:VEVENT
-UID:c-folk-dance-seymour-20261211@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261211T110000
-DTEND;TZID=America/New_York:20261211T130000
-SUMMARY:Daytime folk dancing · Seymour Center
-LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
-  Hill\, NC 27516
-DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
-  all ages. You can follow along behind the line or just watch.\n\nFridays\
- ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
- en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
- ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
-URL:https://sites.google.com/view/seymourfolkdance/home
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
- Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
- all 2":geo:35.950989,-79.062099
 END:VEVENT
 BEGIN:VEVENT
 UID:c-folk-dance-seymour-20261218@same-time-next-week
