@@ -27,27 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261216@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261216T090000
@@ -724,27 +703,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-food-bank-sort-2-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T113000
-SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
-LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
- Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
- lvd)
-DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
- ng beside the same crews is an easy way to talk to people.\n\nThere's also
-  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
- ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
- go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
- s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
-URL:https://foodbankcenc.org/locations/raleigh/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
- , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
- ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
- 35.803883,-78.618074
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261219@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T090000
@@ -1032,25 +990,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
  27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-express-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T160000
-DTEND;TZID=America/New_York:20261212T214500
-SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
-  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
- mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
- t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
- Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
- y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
- ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261213T160000
@@ -1125,86 +1064,6 @@ URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&or
  g_id=0105
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
  27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
-UID:r-invasive-plant-removal-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:Invasive plant removal · Fallon Park
-LOCATION:Fallon Park\, 2601 Oxford Rd\, Raleigh\, NC 27608
-DESCRIPTION:Work with park staff to cut and pull invasive\, non-native plan
- ts out of the woods at Fallon Park\, and learn to identify them along the 
- way.\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volunt
- eer system and sign up for '2026 Fallon Park Invasive Removal'.\n\nhttps:/
- /www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105\
- n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2601 Oxford Rd, Raleigh, N
- C 27608";X-APPLE-RADIUS=70;X-TITLE="Fallon Park":geo:35.817119,-78.635825
-END:VEVENT
-BEGIN:VEVENT
-UID:r-holiday-open-house-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T093000
-DTEND;TZID=America/New_York:20261212T123000
-SUMMARY:Holiday Open House volunteer · Mordecai Historic Park
-LOCATION:Mordecai Historic Park\, 1 Mimosa St\, Raleigh\, NC 27604
-DESCRIPTION:Help host the annual Holiday Open House at Mordecai Historic Pa
- rk. Volunteers might staff the info table\, help with crafts\, greet visit
- ors in the decorated Mordecai House\, or help with other activities around
-  the park.\n\nTwo Saturday shifts: 9:30am–12:30pm and 12:30–2:30pm.\n\
- nHow to join: Create a free account in Raleigh Parks' CERVIS volunteer sys
- tem and pick a Dec 12 shift under 'Holiday Open House'.\n\nhttps://www.cer
- vistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105\n\nListe
- d on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Mimosa St, Raleigh, NC 2
- 7604";X-APPLE-RADIUS=70;X-TITLE="Mordecai Historic Park":geo:35.792578,-78
- .634065
-END:VEVENT
-BEGIN:VEVENT
-UID:r-winterfaire-volunteer-2-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T140000
-DTEND;TZID=America/New_York:20261212T180000
-SUMMARY:Winterfaire volunteer\, Saturday · Moore Square
-LOCATION:Moore Square\, 226 E Martin St\, Raleigh\, NC 27601
-DESCRIPTION:Help run crafts\, lawn games\, Santa activities and the Saturda
- y-only s'mores station at Moore Square Winterfaire\, a free downtown holid
- ay festival with local vendors.\n\nThree Saturday shifts: 10:30am–2:25pm
-  (setup and activities)\, 2–6pm (activities) and 5:30–9:30pm (activiti
- es and breakdown).\n\nHow to join: Create a free account in Raleigh Parks'
-  CERVIS volunteer system and pick a Saturday shift under '2026 Moore Squar
- e Winterfaire Event Support'.\n\nhttps://www.cervistech.com/acts/webreg/ev
- entdetail.php?event_id=3397&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh, 
- NC 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.63564
- 5
-END:VEVENT
-BEGIN:VEVENT
-UID:r-trail-work-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T133000
-DTEND;TZID=America/New_York:20261212T150000
-SUMMARY:Trail work · Annie Louise Wilkerson Nature Preserve
-LOCATION:Annie Louise Wilkerson Nature Preserve\, 5229 Awls Haven Dr\, Rale
- igh\, NC 27614
-DESCRIPTION:Help park staff line the preserve's trails with logs and spread
-  mulch to protect the soil and keep hikers on the official paths.\n\nHow t
- o join: Create a free account in Raleigh Parks' CERVIS volunteer system an
- d sign up for the Dec 12 slot of 'Wilkerson Trail Improvements'.\n\nhttps:
- //www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105
- \n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5229 Awls Haven Dr, Raleig
- h, NC 27614";X-APPLE-RADIUS=70;X-TITLE="Annie Louise Wilkerson Nature Pres
- erve":geo:35.920299,-78.599009
 END:VEVENT
 BEGIN:VEVENT
 UID:r-winterfaire-volunteer-3-20261213@same-time-next-week
@@ -1358,28 +1217,6 @@ URL:https://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1209 S Briggs Ave, Durham,
   NC 27703";X-APPLE-RADIUS=70;X-TITLE="Briggs Ave Community Garden + Preser
  ve":geo:35.968624,-78.877829
-END:VEVENT
-BEGIN:VEVENT
-UID:r-reid-wildflower-workday-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T100000
-DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:Wildflower garden workday · Margaret Reid Garden
-LOCATION:Margaret Reid Wildflower Garden (NC Native Plant Society\, Triangl
- e Chapter)\, 1439 Dixie Trail\, Raleigh\, NC (corner of Dixie Trail and Le
- wis Farm Rd)
-DESCRIPTION:Native-plant enthusiasts meet once a month to weed\, plant and 
- tidy a small public wildflower garden in west Raleigh. You can learn nativ
- e plants while you work.\n\n10 AM–noon December–February\; 9 AM–noon
-  March–June and September–November\n\nHow to join: No formal signup is
-  listed. Email the chapter at ReidChapter@gmail.com to confirm\, then show
-  up.\n\nBefore you go: No workdays are listed for July and August.\n\nhttp
- s://ncwildflower.org/triangle\n\nListed on Same Time Next Week.
-URL:https://ncwildflower.org/triangle
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
-  NC (corner of Dixie Trail and Lewis Farm Rd)";X-APPLE-RADIUS=70;X-TITLE="
- Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter
- )":geo:35.807476,-78.678361
 END:VEVENT
 BEGIN:VEVENT
 UID:r-reid-wildflower-workday-20270109@same-time-next-week

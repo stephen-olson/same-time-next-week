@@ -520,24 +520,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2713 Mt Sinai Rd, Chapel H
  rance":geo:35.996076,-79.053874
 END:VEVENT
 BEGIN:VEVENT
-UID:c-stardusters-ballroom-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T190000
-DTEND;TZID=America/New_York:20261212T223000
-SUMMARY:Ballroom dance with lesson · Carrboro Century Center
-LOCATION:Carrboro Century Center\, 100 N Greensboro St\, Carrboro\, NC 2751
- 0
-DESCRIPTION:Monthly ballroom and social dance with a one-hour lesson from a
-  pro instructor\, then over two hours of dancing. No partner needed.\n\n2n
- d Saturdays\; doors 7pm\, one-hour lesson then dancing\n\nHow to join: Pay
-  at the door or register online\n\nBefore you go: Check holiday schedule\n
- \nhttps://trianglestardusters.org\n\nListed on Same Time Next Week.
-URL:https://trianglestardusters.org
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
- oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
- 91036,-79.0722
-END:VEVENT
-BEGIN:VEVENT
 UID:c-stardusters-ballroom-20270109@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T190000
@@ -2119,26 +2101,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
  g Room B)":geo:35.932099,-79.03575
 END:VEVENT
 BEGIN:VEVENT
-UID:c-chpl-trails-and-tales-20261212@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261212T100000
-DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Trails & Tales audiobook walk · Chapel Hill Public Library
-LOCATION:Chapel Hill Public Library\, 100 Library Dr\, Chapel Hill\, NC 275
- 14
-DESCRIPTION:Monthly adult walking and book-talk club combining an easy grou
- p walk around Pritchard Park with casual conversation about what everyone 
- is listening to or reading.\n\nSecond Saturday of the month\n\nHow to join
- : Register free on the Chapel Hill Public Library event page before 10am.\
- n\nhttps://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
- g-group-36284\n\nListed on Same Time Next Week.
-URL:https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walkin
- g-group-36284
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Library Dr, Chapel Hil
- l, NC 27514";X-APPLE-RADIUS=70;X-TITLE="Chapel Hill Public Library":geo:35
- .932099,-79.03575
-END:VEVENT
-BEGIN:VEVENT
 UID:c-chpl-trails-and-tales-20270109@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270109T100000
@@ -2703,6 +2665,22 @@ UID:c-karaoke-speakeasy-20270128@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270128T210000
 DTEND;TZID=America/New_York:20270128T233000
+SUMMARY:Karaoke night · Speakeasy Carrboro
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
+ s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
+ your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
+ com/live-music/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/live-music/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-karaoke-speakeasy-20270131@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270131T210000
+DTEND;TZID=America/New_York:20270131T233000
 SUMMARY:Karaoke night · Speakeasy Carrboro
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
 DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
