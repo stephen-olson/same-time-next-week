@@ -142,6 +142,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="305 S Dillard St, Durham,
  NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Fruit":geo:35.99099,-78.896611
 END:VEVENT
 BEGIN:VEVENT
+UID:d-figure-drawing-draw-y-all-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T210000
+SUMMARY:Figure drawing (Draw Y'all) · The Fruit
+LOCATION:The Fruit\, 305 S Dillard St\, Durham\, NC 27701
+DESCRIPTION:Monthly uninstructed live-model drawing session from the Draw Y
+ 'all group\, built to make figure drawing accessible\; beginners and retur
+ ning artists welcome.\n\nDoors 6:30\n\nHow to join: Get a $10 ticket via t
+ he Draw Y'all Meetup\; bring your own supplies (no messy media)\; 18+\n\nB
+ efore you go: Meets the first Monday of the month. Dec 7\, Jan 4 and Feb 1
+  aren't posted yet.\n\nhttps://www.meetup.com/drawyall/events/316966625/\n
+ \nListed on Same Time Next Week.
+URL:https://www.meetup.com/drawyall/events/316966625/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="305 S Dillard St, Durham, 
+ NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Fruit":geo:35.99099,-78.896611
+END:VEVENT
+BEGIN:VEVENT
 UID:d-figure-drawing-dac-20270110@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270110T131500
@@ -831,6 +849,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
  817,-78.904662
 END:VEVENT
 BEGIN:VEVENT
+UID:d-crunk-run-club-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
+SUMMARY:cRUNk Run Club · Crank Arm Brewing
+LOCATION:Crank Arm Brewing - Durham\, 620 Fernway Ave\, Durham\, NC 27701
+DESCRIPTION:Free weekly downtown group run for all paces that ends back at 
+ the brewery for social time.\n\n2-\, 3- or 5-mile routes\, then beer/socia
+ l at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check the 
+ day with the brewery before you go: it's usually listed on Mondays\, but s
+ ome listings say Tuesdays.\n\nhttps://crunkrunclub.com/\n\nListed on Same 
+ Time Next Week.
+URL:https://crunkrunclub.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Fernway Ave, Durham, N
+ C 27701";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing - Durham":geo:35.999
+ 817,-78.904662
+END:VEVENT
+BEGIN:VEVENT
 UID:d-pride-climbing-night-20270114@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270114T190000
@@ -1198,6 +1234,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
  :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
+UID:d-board-game-night-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T230000
+SUMMARY:Board game night · Moon Dog Meadery
+LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
+ , NC 27705
+DESCRIPTION:Twice-weekly open board game night with 350+ games\; hosts seat
+  newcomers into games\, so it's built for meeting people.\n\nHosted by the
+  Durham Geeks Meetup\n\nHow to join: Just show up\; Durham Geeks Meetup / 
+ Facebook group / Discord\n\nBefore you go: Check the store's calendar arou
+ nd holidays.\n\nhttps://www.meetup.com/durham-geeks\n\nListed on Same Time
+  Next Week.
+URL:https://www.meetup.com/durham-geeks
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
+ rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
+ :geo:36.015476,-78.919191
+END:VEVENT
+BEGIN:VEVENT
 UID:d-board-games-atomic-20261214@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261214T180000
@@ -1310,6 +1365,24 @@ UID:d-board-games-atomic-20270125@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T223000
+SUMMARY:Board game night · Atomic Empire
+LOCATION:Atomic Empire\, 3400 Westgate Dr #14B\, Durham\, NC 27707
+DESCRIPTION:Weekly open board gaming at Durham's big game store.\n\nBring a
+  game or borrow from the demo shelf\n\nHow to join: Just show up\; check t
+ he store Discord #weekly-events-digest\n\nBefore you go: Space can be limi
+ ted when other events are on. About 4 miles southwest of downtown.\n\nhttp
+ s://www.atomicempire.com/Store/Event/2664\n\nListed on Same Time Next Week
+ .
+URL:https://www.atomicempire.com/Store/Event/2664
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
+ ham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78
+ .961103
+END:VEVENT
+BEGIN:VEVENT
+UID:d-board-games-atomic-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T180000
+DTEND;TZID=America/New_York:20270201T223000
 SUMMARY:Board game night · Atomic Empire
 LOCATION:Atomic Empire\, 3400 Westgate Dr #14B\, Durham\, NC 27707
 DESCRIPTION:Weekly open board gaming at Durham's big game store.\n\nBring a
@@ -2295,24 +2368,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5826 Fayetteville Rd, Ste
  7,-78.929084
 END:VEVENT
 BEGIN:VEVENT
-UID:d-litter-cleanup-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T110000
-SUMMARY:MLK Jr Parkway cleanup · Lowe's on Fayetteville St
-LOCATION:Lowe's Home Improvement\, 4402 Fayetteville St\, Durham\, NC 27713
-DESCRIPTION:A two-hour litter cleanup along MLK Jr Parkway with Keep Durham
-  Beautiful. A good way to meet civic-minded neighbors.\n\nMeet at Lowe's a
- t MLK Pkwy and Fayetteville St\n\nHow to join: Sign up through the form on
-  the Keep Durham Beautiful event page\n\nBefore you go: Dates are posted o
- nly through Dec 13. January and February aren't posted yet.\n\nhttps://kee
- pdurhambeautiful.squarespace.com/events\n\nListed on Same Time Next Week.
-URL:https://keepdurhambeautiful.squarespace.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
- am, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Lowe's Home Improvement":geo:35.9
- 41682,-78.906178
-END:VEVENT
-BEGIN:VEVENT
 UID:d-sewing-circle-20261216@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261216T170000
@@ -2359,22 +2414,6 @@ URL:https://www.scrapexchange.org/workshops
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
  m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
  -78.927537
-END:VEVENT
-BEGIN:VEVENT
-UID:d-trail-run-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T080000
-DTEND;TZID=America/New_York:20261213T100000
-SUMMARY:Trail run · Bull City Running Co.
-LOCATION:A different local trail each week
-DESCRIPTION:An all-paces group trail run that explores a new local trail ea
- ch week. A standing weekly run is an easy way to become a familiar face.\n
- \nEvery Sunday at 8am on a different local trail.\n\nHow to join: Find the
-  week's trail on Bull City Running's Facebook\, Instagram\, X/Twitter or S
- trava club.\n\nBefore you go: Check Bull City Running's Instagram\, Facebo
- ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
- lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
-URL:https://bullcityrunning.com/events/runclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:d-trail-run-20261220@same-time-next-week
@@ -3288,22 +3327,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC
   Library (North Meeting Room)":geo:36.089268,-78.913685
 END:VEVENT
 BEGIN:VEVENT
-UID:d-sunday-salsa-social-20261213@same-time-next-week
+UID:d-morning-knitting-20270201@same-time-next-week
 DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T183000
-DTEND;TZID=America/New_York:20261213T213000
-SUMMARY:Sunday salsa social · TDS Space
-LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
-DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
- basic lesson. Rotating DJs and a mixed crowd make it easy to meet people.\
- n\nEvery Sunday\; beginner lesson at 6:30\, dancing 7:15 to 9:30\n\nHow to
-  join: Just show up and pay at the door\n\nBefore you go: Check holiday sc
- hedule\n\nhttps://www.meetup.com/salsaforu/\n\nListed on Same Time Next We
- ek.
-URL:https://www.meetup.com/salsaforu/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
-  NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
- 61,-78.842854
+DTSTART;TZID=America/New_York:20270201T093000
+DTEND;TZID=America/New_York:20270201T113000
+SUMMARY:Morning knitting · North Regional Library
+LOCATION:Durham County Library – North Regional Library (North Meeting Ro
+ om)\, 221 Milton Rd\, Durham\, NC 27712
+DESCRIPTION:A Monday-morning social group for knitters\, crocheters and any
+ one doing other handwork. Bring a project and chat while you work\; beginn
+ ers can get tips from experienced crafters.\n\nHow to join: Drop in with w
+ hatever project you're working on.\n\nBefore you go: On holiday weeks\, ch
+ eck the library calendar to confirm it's meeting.\n\nhttps://durhamcountyl
+ ibrary.libcal.com/event/15792181\n\nListed on Same Time Next Week.
+URL:https://durhamcountylibrary.libcal.com/event/15792181
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="221 Milton Rd, Durham, NC 
+ 27712";X-APPLE-RADIUS=70;X-TITLE="Durham County Library – North Regional
+  Library (North Meeting Room)":geo:36.089268,-78.913685
 END:VEVENT
 BEGIN:VEVENT
 UID:d-sunday-salsa-social-20261220@same-time-next-week
@@ -3430,24 +3470,6 @@ URL:https://www.meetup.com/salsaforu/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
   NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
  61,-78.842854
-END:VEVENT
-BEGIN:VEVENT
-UID:d-clocktower-game-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T130000
-DTEND;TZID=America/New_York:20261213T160000
-SUMMARY:Blood on the Clocktower · Moon Dog Meadery
-LOCATION:Moon Dog Meadery & Bottle Shop\, 1104 Broad St\, Suite C\, Durham\
- , NC 27705
-DESCRIPTION:Monthly group game of the social deduction game Blood on the Cl
- ocktower\, run by a storyteller. Big groups and new players are welcome.\n
- \n2nd Sundays\; starts at 1pm\n\nHow to join: Just show up\n\nBefore you g
- o: End time is approximate\; check holiday schedule\n\nhttps://www.meetup.
- com/triangle-clocktower/\n\nListed on Same Time Next Week.
-URL:https://www.meetup.com/triangle-clocktower/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1104 Broad St, Suite C, Du
- rham, NC 27705";X-APPLE-RADIUS=70;X-TITLE="Moon Dog Meadery & Bottle Shop"
- :geo:36.015476,-78.919191
 END:VEVENT
 BEGIN:VEVENT
 UID:d-clocktower-game-20270110@same-time-next-week
@@ -3988,6 +4010,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
  ck Club - Durham":geo:35.948871,-78.92482
 END:VEVENT
 BEGIN:VEVENT
+UID:d-run-club-trc-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
+SUMMARY:Run club · Triangle Rock Club Durham
+LOCATION:Triangle Rock Club - Durham\, 1010 Martin Luther King Jr Pkwy\, Su
+ ite 400\, Durham\, NC 27713
+DESCRIPTION:Weekly group run from a climbing gym out to the Third Fork Cree
+ k greenways\, hosted by Fleet Feet. Runners of all paces\, and a chance to
+  stay and climb afterward.\n\nEvery Monday\, 3 or 5 mile routes\; optional
+  climbing after\n\nHow to join: Register free on Fleet Feet's page\, then 
+ show up\n\nBefore you go: Check holiday schedule\n\nhttps://www.fleetfeet.
+ com/s/carrboro/happenings/the-pub-run\n\nListed on Same Time Next Week.
+URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1010 Martin Luther King Jr
+  Pkwy, Suite 400, Durham, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Triangle Ro
+ ck Club - Durham":geo:35.948871,-78.92482
+END:VEVENT
+BEGIN:VEVENT
 UID:d-glass-jog-run-club-20261215@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261215T180000
@@ -4197,23 +4238,6 @@ URL:https://www.glass-jug.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="545 Foster St, Suite 10, D
  urham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="The Glass Jug Downtown (Durham
   Central Park)":geo:36.000998,-78.901535
-END:VEVENT
-BEGIN:VEVENT
-UID:d-brunch-run-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T080000
-DTEND;TZID=America/New_York:20261213T093000
-SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
-LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
-DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
- t with 3 to 5 mile routes.\n\nEvery Sunday\; 3 to 5 miles\n\nHow to join: 
- Just show up (free registration link on Fleet Feet's page)\n\nBefore you g
- o: Check holiday schedule\n\nhttps://www.fleetfeet.com/s/carrboro/happenin
- gs/the-pub-run\n\nListed on Same Time Next Week.
-URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
- 05";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Durham (9th Street)":geo:36.0099
- 81,-78.922105
 END:VEVENT
 BEGIN:VEVENT
 UID:d-brunch-run-20261220@same-time-next-week
@@ -4459,6 +4483,23 @@ UID:d-trivia-ponysaurus-20270125@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270125T183000
 DTEND;TZID=America/New_York:20270125T203000
+SUMMARY:Trivia · Ponysaurus Brewing
+LOCATION:Ponysaurus Brewing Co.\, 219 Hood St\, Durham\, NC 27701
+DESCRIPTION:Weekly live-hosted trivia at a Durham pizzeria and beer garden.
+  Teams answer on their phones and play for beer prizes.\n\nEvery Monday\; 
+ hosted by Geeks Who Drink\n\nHow to join: Just show up\n\nBefore you go: C
+ heck holiday schedule\n\nhttps://ponysaurusbrewing.com/events\n\nListed on
+  Same Time Next Week.
+URL:https://ponysaurusbrewing.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="219 Hood St, Durham, NC 27
+ 701";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing Co.":geo:35.990123,-78.
+ 893959
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trivia-ponysaurus-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
 SUMMARY:Trivia · Ponysaurus Brewing
 LOCATION:Ponysaurus Brewing Co.\, 219 Hood St\, Durham\, NC 27701
 DESCRIPTION:Weekly live-hosted trivia at a Durham pizzeria and beer garden.
@@ -5408,24 +5449,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="709 Washington St, Durham,
  78.903094
 END:VEVENT
 BEGIN:VEVENT
-UID:d-kdb-panther-creek-workday-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T130000
-SUMMARY:Tree nursery workday · Panther Creek Forest Farm
-LOCATION:Panther Creek Forest Farm (Keep Durham Beautiful & Project Pando)\
- , 4305 Redwood Rd\, Durham\, NC 27704
-DESCRIPTION:Hands-on group workday potting up one-year-old native tree seed
- lings and rebuilding shade structures at a community tree nursery that giv
- es away free trees across Durham.\n\nHow to join: Register on the Keep Dur
- ham Beautiful event page.\n\nhttps://www.keepdurhambeautiful.org/events/pa
- nther-creek-workday-dec\n\nListed on Same Time Next Week.
-URL:https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4305 Redwood Rd, Durham, N
- C 27704";X-APPLE-RADIUS=70;X-TITLE="Panther Creek Forest Farm (Keep Durham
-  Beautiful & Project Pando)":geo:36.046234,-78.773406
-END:VEVENT
-BEGIN:VEVENT
 UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T090000
@@ -5442,23 +5465,5 @@ URL:https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1639 University Dr, Durham
  , NC 27707";X-APPLE-RADIUS=70;X-TITLE="Forest Hills Park (Keep Durham Beau
  tiful)":geo:35.981841,-78.912955
-END:VEVENT
-BEGIN:VEVENT
-UID:d-freemans-craft-club-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T150000
-DTEND;TZID=America/New_York:20261213T170000
-SUMMARY:Craft Club · Freeman's Creative
-LOCATION:Freeman's Creative\, 2020 Chapel Hill Rd #25\, Durham\, NC 27707
-DESCRIPTION:Casual Sunday afternoon social crafting circle in the shop's cl
- assroom. Bring knitting\, crochet\, mending\, embroidery\, or any portable
-  project and chat with other makers.\n\nMeets most Sundays\; check the cal
- endar around holidays\n\nHow to join: Just show up with whatever you're wo
- rking on.\n\nhttps://www.freemanscreative.com/calendar\n\nListed on Same T
- ime Next Week.
-URL:https://www.freemanscreative.com/calendar
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2020 Chapel Hill Rd #25, D
- urham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Freeman's Creative":geo:35.988
- 854,-78.92787
 END:VEVENT
 END:VCALENDAR

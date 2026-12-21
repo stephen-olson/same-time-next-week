@@ -468,25 +468,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
  27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-express-volunteer-2-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T160000
-DTEND;TZID=America/New_York:20261213T214500
-SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
-  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
- mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
- t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
- Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
- y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
- ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261219@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261219T160000
@@ -525,46 +506,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC
  27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
 END:VEVENT
 BEGIN:VEVENT
-UID:r-sensory-friendly-holiday-express-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T123000
-DTEND;TZID=America/New_York:20261213T163000
-SUMMARY:Sensory-friendly Holiday Express volunteer · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help at a calmer\, early-opening version of Pullen Park's Holid
- ay Express for guests with sensory sensitivities\, with crafts\, holiday l
- ights and a visit with Santa and Mrs. Claus.\n\nHow to join: Create a free
-  account in Raleigh Parks' CERVIS volunteer system and pick a Sunday under
-  '2026 Sensory-Friendly Holiday Express Event Volunteers'.\n\nhttps://www.
- cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105\n\nLi
- sted on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
-UID:r-winterfaire-volunteer-3-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T130000
-DTEND;TZID=America/New_York:20261213T170000
-SUMMARY:Winterfaire volunteer\, Sunday · Moore Square
-LOCATION:Moore Square\, 226 E Martin St\, Raleigh\, NC 27601
-DESCRIPTION:Help run crafts\, lawn games and Santa activities on the last d
- ay of Moore Square Winterfaire\, a free downtown holiday festival with loc
- al vendors\, or help pack it all up.\n\nThree Sunday shifts: 9:30am–1:30
- pm (setup and activities)\, 1–5pm (activities) and 4:30–8:30pm (breakd
- own).\n\nHow to join: Create a free account in Raleigh Parks' CERVIS volun
- teer system and pick a Sunday shift under '2026 Moore Square Winterfaire E
- vent Support'.\n\nhttps://www.cervistech.com/acts/webreg/eventdetail.php?e
- vent_id=3397&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="226 E Martin St, Raleigh, 
- NC 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.63564
- 5
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-party-volunteer-20261220@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261220T150000
@@ -582,25 +523,6 @@ URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&or
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Cooper Rd, Raleigh, N
  C 27610";X-APPLE-RADIUS=70;X-TITLE="Worthdale Community Center":geo:35.763
  679,-78.58744
-END:VEVENT
-BEGIN:VEVENT
-UID:r-produce-giveaway-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T163000
-DTEND;TZID=America/New_York:20261213T183000
-SUMMARY:Share It! produce giveaway · Moore Square
-LOCATION:Moore Square\, Moore Square\, Raleigh\, NC 27601
-DESCRIPTION:Help Food 4 Thought load sorted produce\, set up the produce li
- ne in Moore Square and hand out fresh food to downtown neighbors\, then pa
- ck up what's left.\n\nEvening distribution shift that follows Food 4 Thoug
- ht's afternoon 'Sort it!' shift\; ages 18+.\n\nHow to join: Pick a Sunday 
- and sign up on Food 4 Thought's 'Share it!' timeslot through Activate Good
- 's volunteer portal (free account).\n\nBefore you go: Check Activate Good 
- for additional December Sunday slots.\n\nhttps://volunteer.activategood.or
- g/timeslots/uHy4omHr2n\n\nListed on Same Time Next Week.
-URL:https://volunteer.activategood.org/timeslots/uHy4omHr2n
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Square, Raleigh, NC 
- 27601";X-APPLE-RADIUS=70;X-TITLE="Moore Square":geo:35.776735,-78.635645
 END:VEVENT
 BEGIN:VEVENT
 UID:r-cafe-shift-20261215@same-time-next-week
@@ -1335,6 +1257,27 @@ UID:r-shepherds-table-20270129@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270129T090000
 DTEND;TZID=America/New_York:20270129T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270201@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270201T090000
+DTEND;TZID=America/New_York:20270201T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603

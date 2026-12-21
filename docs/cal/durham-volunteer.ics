@@ -531,24 +531,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
  ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
-UID:d-litter-cleanup-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T110000
-SUMMARY:MLK Jr Parkway cleanup · Lowe's on Fayetteville St
-LOCATION:Lowe's Home Improvement\, 4402 Fayetteville St\, Durham\, NC 27713
-DESCRIPTION:A two-hour litter cleanup along MLK Jr Parkway with Keep Durham
-  Beautiful. A good way to meet civic-minded neighbors.\n\nMeet at Lowe's a
- t MLK Pkwy and Fayetteville St\n\nHow to join: Sign up through the form on
-  the Keep Durham Beautiful event page\n\nBefore you go: Dates are posted o
- nly through Dec 13. January and February aren't posted yet.\n\nhttps://kee
- pdurhambeautiful.squarespace.com/events\n\nListed on Same Time Next Week.
-URL:https://keepdurhambeautiful.squarespace.com/events
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4402 Fayetteville St, Durh
- am, NC 27713";X-APPLE-RADIUS=70;X-TITLE="Lowe's Home Improvement":geo:35.9
- 41682,-78.906178
-END:VEVENT
-BEGIN:VEVENT
 UID:d-invasive-plant-removal-20270129@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270129T100000
@@ -990,24 +972,6 @@ URL:https://www.bullcityschools.org/crayons2calculators
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="808 Bacon St, Durham, NC 2
  7703";X-APPLE-RADIUS=70;X-TITLE="Crayons2Calculators Teacher Warehouse (DP
  S Foundation)":geo:35.975768,-78.884914
-END:VEVENT
-BEGIN:VEVENT
-UID:d-kdb-panther-creek-workday-20261213@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261213T090000
-DTEND;TZID=America/New_York:20261213T130000
-SUMMARY:Tree nursery workday · Panther Creek Forest Farm
-LOCATION:Panther Creek Forest Farm (Keep Durham Beautiful & Project Pando)\
- , 4305 Redwood Rd\, Durham\, NC 27704
-DESCRIPTION:Hands-on group workday potting up one-year-old native tree seed
- lings and rebuilding shade structures at a community tree nursery that giv
- es away free trees across Durham.\n\nHow to join: Register on the Keep Dur
- ham Beautiful event page.\n\nhttps://www.keepdurhambeautiful.org/events/pa
- nther-creek-workday-dec\n\nListed on Same Time Next Week.
-URL:https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4305 Redwood Rd, Durham, N
- C 27704";X-APPLE-RADIUS=70;X-TITLE="Panther Creek Forest Farm (Keep Durham
-  Beautiful & Project Pando)":geo:36.046234,-78.773406
 END:VEVENT
 BEGIN:VEVENT
 UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
