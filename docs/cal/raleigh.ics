@@ -250,6 +250,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="227 S Wilmington St, Ralei
  ":geo:35.777431,-78.638183
 END:VEVENT
 BEGIN:VEVENT
+UID:r-open-mic-slim-s-20270202@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270202T210000
+DTEND;TZID=America/New_York:20270203T000000
+SUMMARY:Open mic with live band · Slim's Downtown
+LOCATION:Slim's Downtown (Slim's Dive Bar)\, 227 S Wilmington St\, Raleigh\
+ , NC 27601
+DESCRIPTION:Singers\, players\, poets and emcees take turns backed by a hou
+ se band. It's a long-running downtown open mic with a regular crowd.\n\nEn
+ ds at midnight\n\nHow to join: Sign up at the bar on the night\n\nBefore y
+ ou go: Check the start time with the venue before you go.\n\nhttps://slims
+ divebar.com/\n\nListed on Same Time Next Week.
+URL:https://slimsdivebar.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="227 S Wilmington St, Ralei
+ gh, NC 27601";X-APPLE-RADIUS=70;X-TITLE="Slim's Downtown (Slim's Dive Bar)
+ ":geo:35.777431,-78.638183
+END:VEVENT
+BEGIN:VEVENT
 UID:r-open-mic-rebus-works-20261217@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261217T173000
@@ -565,6 +583,23 @@ UID:r-crank-arm-run-club-20270126@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270126T183000
 DTEND;TZID=America/New_York:20270126T203000
+SUMMARY:Crank Arm Run Club · Crank Arm Brewing
+LOCATION:Crank Arm Brewing\, 319 W Davie St\, Raleigh\, NC 27601
+DESCRIPTION:Weekly all-paces downtown run with beers and socializing afterw
+ ard.\n\nArrive about 15 minutes early\; 2-\, 3- or 5-mile routes\, then ha
+ ng out at the brewery\n\nHow to join: Just show up\n\nBefore you go: Check
+  holiday weeks.\n\nhttps://downtownraleigh.org/do/crank-arm-run-club\n\nLi
+ sted on Same Time Next Week.
+URL:https://downtownraleigh.org/do/crank-arm-run-club
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="319 W Davie St, Raleigh, N
+ C 27601";X-APPLE-RADIUS=70;X-TITLE="Crank Arm Brewing":geo:35.775704,-78.6
+ 44275
+END:VEVENT
+BEGIN:VEVENT
+UID:r-crank-arm-run-club-20270202@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270202T183000
+DTEND;TZID=America/New_York:20270202T203000
 SUMMARY:Crank Arm Run Club · Crank Arm Brewing
 LOCATION:Crank Arm Brewing\, 319 W Davie St\, Raleigh\, NC 27601
 DESCRIPTION:Weekly all-paces downtown run with beers and socializing afterw
@@ -916,6 +951,25 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3709 Neil St, Raleigh, NC
  78.686029
 END:VEVENT
 BEGIN:VEVENT
+UID:r-taco-tuesday-ride-20270202@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T200000
+SUMMARY:Taco Tuesday bike ride · Raleigh Brewing
+LOCATION:Raleigh Brewing Company\, 3709 Neil St\, Raleigh\, NC 27607
+DESCRIPTION:Weekly group road ride in three pace groups\, then tacos and be
+ er at the brewery.\n\nCheck-in and rollout at 6pm. Pace groups: A about 20
+  mph\, B social 13-15 mph\, C beginner-friendly 12-13 mph.\n\nHow to join:
+  Just show up\; RSVP on Meetup is optional\n\nBefore you go: Check that ri
+ des continue through the winter. It's dark at rollout\, so bring front and
+  rear lights.\n\nhttps://www.meetup.com/raleigh-brewing-walk-cycle-run-tri
+ via-fun/\n\nListed on Same Time Next Week.
+URL:https://www.meetup.com/raleigh-brewing-walk-cycle-run-trivia-fun/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3709 Neil St, Raleigh, NC 
+ 27607";X-APPLE-RADIUS=70;X-TITLE="Raleigh Brewing Company":geo:35.793005,-
+ 78.686029
+END:VEVENT
+BEGIN:VEVENT
 UID:r-pony-run-20261217@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261217T180000
@@ -999,23 +1053,6 @@ URL:https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Ste 10
  0, Raleigh, NC";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing (Raleigh Iro
  n Works)":geo:35.808721,-78.619484
-END:VEVENT
-BEGIN:VEVENT
-UID:r-latinos-run-raleigh-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T183000
-DTEND;TZID=America/New_York:20261214T203000
-SUMMARY:Latinos Run Raleigh · Fleet Feet Ridgewood
-LOCATION:Fleet Feet Ridgewood\, 3524 Wade Ave\, Raleigh\, NC
-DESCRIPTION:Weekly community run club that starts from Fleet Feet's Ridgewo
- od store on Wade Ave. One of the few Monday options.\n\nHow to join: Just 
- show up\n\nBefore you go: Check with the group about routes and paces befo
- re your first run.\n\nhttps://fleetfeet.com/s/raleigh/events/pub-runs-run-
- clubs\n\nListed on Same Time Next Week.
-URL:https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3524 Wade Ave, Raleigh, NC
- ";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Ridgewood":geo:35.801245,-78.68471
- 6
 END:VEVENT
 BEGIN:VEVENT
 UID:r-latinos-run-raleigh-20261221@same-time-next-week
@@ -2095,6 +2132,27 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St, Raleigh
  rtments (The Bike Library)":geo:35.774565,-78.653018
 END:VEVENT
 BEGIN:VEVENT
+UID:r-espresso-express-ride-20270202@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270202T070000
+DTEND;TZID=America/New_York:20270202T083000
+SUMMARY:Espresso Express morning ride · The Bike Library
+LOCATION:DuPont Circle\, Platform Raleigh Apartments (The Bike Library)\, 6
+ 00 W Cabarrus St\, Raleigh\, NC 27603
+DESCRIPTION:A casual\, no-drop ride of 5–8 miles with a coffee stop\, hos
+ ted by The Bike Library and billed as good for beginners. The coffee stop 
+ gives the group time to talk.\n\nHow to join: Bring a bike and a helmet an
+ d meet at DuPont Circle at Platform Raleigh Apartments by 7am.\n\nBefore y
+ ou go: The ride starts and ends at DuPont Circle in the Platform Raleigh a
+ partments\, where The Bike Library is. Check the events page if the weathe
+ r looks doubtful.\n\nhttps://thebikelibrary.com/events\n\nListed on Same T
+ ime Next Week.
+URL:https://thebikelibrary.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St, Raleigh
+ , NC 27603";X-APPLE-RADIUS=70;X-TITLE="DuPont Circle, Platform Raleigh Apa
+ rtments (The Bike Library)":geo:35.774565,-78.653018
+END:VEVENT
+BEGIN:VEVENT
 UID:r-craft-night-20261228@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261228T183000
@@ -2109,26 +2167,6 @@ URL:https://thebikelibrary.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
  leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library":geo:35.77456
  5,-78.653018
-END:VEVENT
-BEGIN:VEVENT
-UID:r-fpc-pickleball-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T130000
-DTEND;TZID=America/New_York:20261214T150000
-SUMMARY:Pickleball · First Presbyterian Church
-LOCATION:First Presbyterian Church\, 112 S Salisbury St\, Raleigh\, NC 2760
- 1
-DESCRIPTION:Weekday-afternoon pickleball hosted by a downtown church\; no e
- xperience is required. It's a low-pressure way to meet people while learni
- ng the game.\n\nHow to join: Show up at 1pm on a Monday or Wednesday. To c
- onfirm where to go first\, call the church office at (919) 821-5750.\n\nBe
- fore you go: Call the church office at (919) 821-5750 to ask where to ente
- r and whether loaner paddles are available.\n\nhttps://fpcraleigh.org/even
- ts/\n\nListed on Same Time Next Week.
-URL:https://fpcraleigh.org/events/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="112 S Salisbury St, Raleig
- h, NC 27601";X-APPLE-RADIUS=70;X-TITLE="First Presbyterian Church":geo:35.
- 779405,-78.640189
 END:VEVENT
 BEGIN:VEVENT
 UID:r-fpc-pickleball-20261216@same-time-next-week
@@ -2906,24 +2944,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 W Hargett St, Raleigh,
  -78.643532
 END:VEVENT
 BEGIN:VEVENT
-UID:r-go-club-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T220000
-SUMMARY:Go club · Side Quest Game Lounge
-LOCATION:Side Quest Game Lounge + Bar\, 317 W Morgan St\, Suite 113\, Ralei
- gh\, NC 27601
-DESCRIPTION:Weekly casual Go games at a downtown game bar\, with players of
-  all levels. Boards and stones are provided and the hosts are used to teac
- hing beginners.\n\nEvery Monday\; come any time between 6 and 10\n\nHow to
-  join: Just show up\n\nhttps://www.trianglegoclub.org/games.htm\n\nListed 
- on Same Time Next Week.
-URL:https://www.trianglegoclub.org/games.htm
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="317 W Morgan St, Suite 113
- , Raleigh, NC 27601";X-APPLE-RADIUS=70;X-TITLE="Side Quest Game Lounge + B
- ar":geo:35.779689,-78.643706
-END:VEVENT
-BEGIN:VEVENT
 UID:r-go-club-20261221@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261221T180000
@@ -3457,26 +3477,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="908 7th Ave, Garner, NC 27
  -78.621844
 END:VEVENT
 BEGIN:VEVENT
-UID:r-nog-monday-run-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T180000
-DTEND;TZID=America/New_York:20261214T193000
-SUMMARY:Monday run club · The Bend Bar (nOG)
-LOCATION:The Bend Bar and State of Beer\, 849 W Morgan St\, Raleigh\, NC 27
- 603
-DESCRIPTION:Raleigh's long-running charity run club meets weekly\, with wal
- kers and runners of all abilities and beer\, food and trivia afterward.\n\
- nEvery Monday\; 3\, 4 or 5 mile routes\; arrive 15 min early on your first
-  night\n\nHow to join: Just show up\; sign a waiver on arrival\n\nBefore y
- ou go: Check Instagram or the website for holiday schedule updates.\n\nhtt
- ps://nogrunclub.com/morgan-street-run-club/\n\nListed on Same Time Next We
- ek.
-URL:https://nogrunclub.com/morgan-street-run-club/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bend Bar and State of Beer":geo:3
- 5.779847,-78.654724
-END:VEVENT
-BEGIN:VEVENT
 UID:r-nog-monday-run-20261221@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261221T180000
@@ -3615,24 +3615,6 @@ URL:https://nogrunclub.com/morgan-street-run-club/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="849 W Morgan St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bend Bar and State of Beer":geo:3
  5.779847,-78.654724
-END:VEVENT
-BEGIN:VEVENT
-UID:r-trivia-ponysaurus-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T190000
-DTEND;TZID=America/New_York:20261214T210000
-SUMMARY:Trivia night · Ponysaurus Raleigh
-LOCATION:Ponysaurus Brewing Co. Raleigh (Raleigh Iron Works)\, 2221 Iron Wo
- rks Dr\, Suite 100\, Raleigh\, NC 27604
-DESCRIPTION:Weekly live-hosted pub trivia at the brewery's Raleigh Iron Wor
- ks taproom. Teams answer on their phones and winners get beer prizes.\n\nE
- very Monday\, hosted by Geeks Who Drink\n\nHow to join: Just show up\n\nBe
- fore you go: Check holiday schedule\n\nhttps://ponysaurusbrewing.com/ralei
- gh\n\nListed on Same Time Next Week.
-URL:https://ponysaurusbrewing.com/raleigh
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2221 Iron Works Dr, Suite 
- 100, Raleigh, NC 27604";X-APPLE-RADIUS=70;X-TITLE="Ponysaurus Brewing Co. 
- Raleigh (Raleigh Iron Works)":geo:35.808721,-78.619484
 END:VEVENT
 BEGIN:VEVENT
 UID:r-trivia-ponysaurus-20261221@same-time-next-week
@@ -3781,27 +3763,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1439 Dixie Trail, Raleigh,
   NC (corner of Dixie Trail and Lewis Farm Rd)";X-APPLE-RADIUS=70;X-TITLE="
  Margaret Reid Wildflower Garden (NC Native Plant Society, Triangle Chapter
  )":geo:35.807476,-78.678361
-END:VEVENT
-BEGIN:VEVENT
-UID:r-shepherds-table-20261214@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261214T090000
-DTEND;TZID=America/New_York:20261214T123000
-SUMMARY:Soup kitchen shifts · Shepherd's Table
-LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
- W Morgan St\, Raleigh\, NC 27603
-DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
- ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
- y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
- )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
- e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
- e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
- ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
- e Time Next Week.
-URL:https://shepherds-table.org/volunteer/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
- NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
-  of the Good Shepherd)":geo:35.779565,-78.640486
 END:VEVENT
 BEGIN:VEVENT
 UID:r-shepherds-table-20261215@same-time-next-week
@@ -4438,6 +4399,27 @@ UID:r-shepherds-table-20270201@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270201T090000
 DTEND;TZID=America/New_York:20270201T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270202@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270202T090000
+DTEND;TZID=America/New_York:20270202T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603
