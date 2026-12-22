@@ -1,0 +1,5300 @@
+{
+  "today": "2026-12-22",
+  "fetchedAt": "2026-12-22T12:46:16Z",
+  "prevFetchedAt": "2026-12-16T01:18:11Z",
+  "counts": {
+    "activeEvents": 183,
+    "activePrograms": 45,
+    "held": 49,
+    "pagesTotal": 268,
+    "pagesSaved": 257,
+    "pagesBrowser": 16,
+    "pagesErrors": 11,
+    "pages404": 2,
+    "expiring": 52,
+    "redFlags": 228,
+    "changed": 106,
+    "blocked": 8,
+    "unchangedOk": 114,
+    "heldPrune": 0,
+    "heldRestore": 24,
+    "lintWarnings": 52,
+    "discoverLeads": 122
+  },
+  "expiring": [
+    {
+      "id": "c-chpl-storytime-adults",
+      "city": "chapelhill",
+      "title": "Storytime for Adults · Chapel Hill Public Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://chapelhillpubliclibrary.org/event/byobook-club-21629",
+      "snapshot": "pages/cbc01d560aee.txt",
+      "spottedDates": [
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-30"
+      ],
+      "hubMatches": [
+        "2026-12-29 Community Blood Drive",
+        "2026-12-31 Family Noon Year's Eve Party",
+        "2027-01-02 Bird Watch",
+        "2027-01-06 Movie Night for Adults",
+        "2027-01-09 SHARE Thinking Studio"
+      ]
+    },
+    {
+      "id": "c-chpl-upcycled-gift-wrap",
+      "city": "chapelhill",
+      "title": "Upcycled gift wrapping party · Chapel Hill Public Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-38380",
+      "snapshot": "pages/4bfda20625d8.txt",
+      "spottedDates": [
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-30"
+      ],
+      "hubMatches": [
+        "2026-12-29 Community Blood Drive",
+        "2026-12-31 Family Noon Year's Eve Party",
+        "2027-01-02 Bird Watch",
+        "2027-01-06 Movie Night for Adults",
+        "2027-01-09 SHARE Thinking Studio"
+      ]
+    },
+    {
+      "id": "d-chess-club",
+      "city": "durham",
+      "title": "Chess club · Durham Main Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://durhamcountylibrary.libcal.com/event/17022971",
+      "snapshot": "pages/e65f10461e1a.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-contra-carrboro-2",
+      "city": "chapelhill",
+      "title": "Contra dance, Saturday · Carrboro Century Center",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.tcdancers.org/new-events",
+      "snapshot": "pages/6e0561040db5.txt",
+      "spottedDates": [
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-16",
+        "2027-01-22",
+        "2027-01-25"
+      ],
+      "hubMatches": [
+        "2026-12-31 New Year's Eve Dance",
+        "2027-01-02 First Saturday Contra",
+        "2027-01-08 Second Friday Contra",
+        "2027-01-10 Member Appreciation Dance (MAD) 2027",
+        "2027-01-11 Dancing Folk Necktie Dance"
+      ]
+    },
+    {
+      "id": "d-contra-dance",
+      "city": "durham",
+      "title": "Contra dance · Reality Ministries",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.tcdancers.org/new-events",
+      "snapshot": "pages/6e0561040db5.txt",
+      "spottedDates": [
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-16",
+        "2027-01-22",
+        "2027-01-25"
+      ],
+      "hubMatches": [
+        "2026-12-31 New Year's Eve Dance",
+        "2027-01-02 First Saturday Contra",
+        "2027-01-08 Second Friday Contra",
+        "2027-01-10 Member Appreciation Dance (MAD) 2027",
+        "2027-01-11 Dancing Folk Necktie Dance"
+      ]
+    },
+    {
+      "id": "d-d-and-d-night",
+      "city": "durham",
+      "title": "D&D Adventurers League · Atomic Empire",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.atomicempire.com/Store/Event/313",
+      "snapshot": "pages/2253d5570610.txt",
+      "spottedDates": [
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-freemans-craft-club",
+      "city": "durham",
+      "title": "Craft Club · Freeman's Creative",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.freemanscreative.com/calendar",
+      "snapshot": "pages/5923135da5da.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-friday-night-magic",
+      "city": "durham",
+      "title": "Friday Night Magic · Atomic Empire",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.atomicempire.com/Events",
+      "snapshot": "pages/ffd4a60b7d2b.txt",
+      "spottedDates": [
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-improv-jam",
+      "city": "durham",
+      "title": "Free improv jam · Mettlesome",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://thisismettlesome.com/live/2026/12/3/musical-improv-jam",
+      "snapshot": "pages/a570c1d4e430.txt",
+      "spottedDates": [],
+      "hubMatches": [
+        "2027-01-02 Parkinson’s Players Performance",
+        "2027-01-03 GIANT ROBOT FIGHT CLUB",
+        "2027-02-07 GIANT ROBOT FIGHT CLUB"
+      ]
+    },
+    {
+      "id": "d-kdb-forest-hills-invasives",
+      "city": "durham",
+      "title": "Invasive plant removal · Forest Hills Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19",
+      "snapshot": "pages/c751035bfe5c.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-29"
+      ],
+      "hubMatches": [
+        "2027-01-08 Invasive Plant Removal at Museum of Life & Sc",
+        "2027-01-10 Workday At Panther Creek Forest Farm",
+        "2027-01-12 2027 Winter Litter Leaders Training",
+        "2027-01-15 Dr. Martin Luther King Jr Day of Service 2027",
+        "2027-01-15 Invasive Plant Removal at Old Chapel Hill Rd "
+      ]
+    },
+    {
+      "id": "d-kdb-panther-creek-workday",
+      "city": "durham",
+      "title": "Tree nursery workday · Panther Creek Forest Farm",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec",
+      "snapshot": "pages/a71171495640.txt",
+      "spottedDates": [],
+      "hubMatches": [
+        "2027-01-08 Invasive Plant Removal at Museum of Life & Sc",
+        "2027-01-10 Workday At Panther Creek Forest Farm",
+        "2027-01-12 2027 Winter Litter Leaders Training",
+        "2027-01-15 Dr. Martin Luther King Jr Day of Service 2027",
+        "2027-01-15 Invasive Plant Removal at Old Chapel Hill Rd "
+      ]
+    },
+    {
+      "id": "d-litter-cleanup",
+      "city": "durham",
+      "title": "MLK Jr Parkway cleanup · Lowe's on Fayetteville St",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://keepdurhambeautiful.squarespace.com/events",
+      "snapshot": "pages/3d8294dd6b1d.txt",
+      "spottedDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-make-your-own-linocut-stamp",
+      "city": "durham",
+      "title": "Linocut stamp making · The Scrap Exchange",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://thescrapexchange.as.me/Stamp",
+      "snapshot": "pages/f2d450e65454.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-modern-dance-class",
+      "city": "durham",
+      "title": "Modern dance, back to basics · ADF Studios",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://americandancefestival.org/adult-classes/",
+      "snapshot": "pages/72e3f43da57c.txt",
+      "spottedDates": [
+        "2027-01-04",
+        "2027-01-07",
+        "2027-01-17",
+        "2027-01-21",
+        "2027-01-30",
+        "2027-02-04",
+        "2027-02-18",
+        "2027-03-04"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-sips-and-scribbles-adult-jour",
+      "city": "durham",
+      "title": "Adult journaling party · The Scrap Exchange",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://thescrapexchange.as.me/Party",
+      "snapshot": "pages/12f9fbc83a20.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-spanish-conversation-2",
+      "city": "durham",
+      "title": "Spanish conversation · South Regional Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://durhamcountylibrary.libcal.com/event/17296552",
+      "snapshot": "pages/7ea65b438233.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-trail-crew",
+      "city": "durham",
+      "title": "Trail crew · Eno River (Mountains-to-Sea Trail)",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.enoriver.org/events-on-the-eno/",
+      "snapshot": "pages/7e0bd03c37c3.txt",
+      "spottedDates": [
+        "2026-12-31",
+        "2027-01-06"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-bike-library-book-club",
+      "city": "raleigh",
+      "title": "Second Thursday Book Club · The Bike Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://thebikelibrary.com/events",
+      "snapshot": "pages/a5455ad0ddff.txt",
+      "spottedDates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "hubMatches": [
+        "2026-12-22 Espresso Express",
+        "2026-12-23 TBL Closing Early at 1pm 12/23",
+        "2026-12-24 TBL Closed Christmas Eve and Christmas Day",
+        "2026-12-25 Critical Mass",
+        "2026-12-25 Jubala Road Ride"
+      ]
+    },
+    {
+      "id": "r-climbing-meetup",
+      "city": "raleigh",
+      "title": "Climbing meetup · Triangle Rock Club (Salvage Yard)",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.meetup.com/raleighrockclimbing/",
+      "snapshot": "pages/aa20072adc14.txt",
+      "spottedDates": [
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-food-bank-sort-3",
+      "city": "raleigh",
+      "title": "Food Bank sort, Friday afternoon · Raleigh branch",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://foodbankcenc.org/locations/raleigh/",
+      "snapshot": "pages/ddd8354172de.txt",
+      "spottedDates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-friday-game-night-quest",
+      "city": "raleigh",
+      "title": "Friday game night · Quest (Garner)",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.meetup.com/game-nights-at-quest/",
+      "snapshot": "pages/3a32c83cfca0.txt",
+      "spottedDates": [
+        "2027-01-02"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-holiday-express-volunteer",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer · Pullen Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "snapshot": "pages/2939cc68e6fa.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-holiday-express-volunteer-2",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer, weekend · Pullen Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "snapshot": "pages/2939cc68e6fa.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-holiday-open-house",
+      "city": "raleigh",
+      "title": "Holiday Open House volunteer · Mordecai Historic Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105",
+      "snapshot": "pages/65a5acece070.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-holiday-party-volunteer",
+      "city": "raleigh",
+      "title": "Holiday party volunteer · Worthdale Community Center",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&org_id=0105",
+      "snapshot": "pages/2181170982a3.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-invasive-plant-removal",
+      "city": "raleigh",
+      "title": "Invasive plant removal · Fallon Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105",
+      "snapshot": "pages/35b97b384f83.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-open-mic-rebus-works",
+      "city": "raleigh",
+      "title": "Open mic · Rebus Works",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.rebusworks.us/calendar",
+      "snapshot": "pages/949b4f3ae104.txt",
+      "spottedDates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-04",
+        "2027-01-08"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-ornament-making-night",
+      "city": "raleigh",
+      "title": "Ornament making night · Kiwanis Community Center",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774",
+      "snapshot": "pages/7d0e1219adc0.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "r-produce-giveaway",
+      "city": "raleigh",
+      "title": "Share It! produce giveaway · Moore Square",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://volunteer.activategood.org/timeslots/uHy4omHr2n",
+      "snapshot": "pages/d893a5228639.txt",
+      "spottedDates": [
+        "2026-12-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-screen-printing-workshop",
+      "city": "raleigh",
+      "title": "Screen printing workshop · Pullen Arts Center",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://raleighnc.gov/arts/take-class-pullen-arts-center",
+      "snapshot": "pages/5b4aebcf25e2.txt",
+      "spottedDates": [
+        "2026-12-24",
+        "2026-12-28",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-13",
+        "2027-01-26",
+        "2027-01-30"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-sensory-friendly-holiday-express",
+      "city": "raleigh",
+      "title": "Sensory-friendly Holiday Express volunteer · Pullen Park",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105",
+      "snapshot": "pages/91da4a174ed4.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-skip-the-small-talk",
+      "city": "raleigh",
+      "title": "Skip the Small Talk · Crank Arm Brewing",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.meetup.com/skip-the-small-talk-raleigh/",
+      "snapshot": "pages/cb6cdec947ea.txt",
+      "spottedDates": [
+        "2027-01-30"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-spanish-night",
+      "city": "raleigh",
+      "title": "Spanish night · The Bike Library",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://thebikelibrary.com/events",
+      "snapshot": "pages/a5455ad0ddff.txt",
+      "spottedDates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "hubMatches": [
+        "2026-12-22 Espresso Express",
+        "2026-12-23 TBL Closing Early at 1pm 12/23",
+        "2026-12-24 TBL Closed Christmas Eve and Christmas Day",
+        "2026-12-25 Critical Mass",
+        "2026-12-25 Jubala Road Ride"
+      ]
+    },
+    {
+      "id": "r-track-night",
+      "city": "raleigh",
+      "title": "Track night · Urban Run Club Raleigh",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://heylo.com/invite/HJ50UTSh",
+      "snapshot": "pages/ad7b106393f8.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "r-trail-work",
+      "city": "raleigh",
+      "title": "Trail work · Annie Louise Wilkerson Nature Preserve",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105",
+      "snapshot": "pages/18134eb909ea.txt",
+      "spottedDates": [
+        "2027-01-23"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-wheel-throwing-class",
+      "city": "raleigh",
+      "title": "Beginner wheel throwing · Klaystation",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://app.getoccasion.com/p/n/5cjnvvSL",
+      "snapshot": "pages/a76776fb0635.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "r-wheel-throwing-class-2",
+      "city": "raleigh",
+      "title": "Beginner wheel throwing, Saturday · Klaystation",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://app.getoccasion.com/p/n/5cjnvvSL",
+      "snapshot": "pages/a76776fb0635.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "r-winterfaire-volunteer",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer · Moore Square",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "snapshot": "pages/b5b7297a5aa9.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-winterfaire-volunteer-2",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Saturday · Moore Square",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "snapshot": "pages/b5b7297a5aa9.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-winterfaire-volunteer-3",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Sunday · Moore Square",
+      "daysLeft": -1,
+      "lastDate": null,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "snapshot": "pages/b5b7297a5aa9.txt",
+      "spottedDates": [
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-23",
+        "2027-01-27"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-holiday-meal-packing",
+      "city": "raleigh",
+      "title": "Holiday meal packing · Christ the King Presbyterian",
+      "daysLeft": 1,
+      "lastDate": "2026-12-23",
+      "url": "https://www.raleighrescue.org/volunteer",
+      "snapshot": "pages/47d40ab89f24.txt",
+      "spottedDates": [
+        "2027-04-03"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "r-craft-night",
+      "city": "raleigh",
+      "title": "Craft night · The Bike Library",
+      "daysLeft": 6,
+      "lastDate": "2026-12-28",
+      "url": "https://thebikelibrary.com/events",
+      "snapshot": "pages/a5455ad0ddff.txt",
+      "spottedDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03",
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-12"
+      ],
+      "hubMatches": [
+        "2026-12-29 Espresso Express",
+        "2026-12-31 TBL Closing Early at 1pm 12/31",
+        "2027-01-01 Jubala Road Ride",
+        "2027-01-03 Java Jog",
+        "2027-01-05 Espresso Express"
+      ]
+    },
+    {
+      "id": "d-mahjong-north-regional",
+      "city": "durham",
+      "title": "Learn to play mahjong · North Regional Library",
+      "daysLeft": 8,
+      "lastDate": "2026-12-30",
+      "url": "https://durhamcountylibrary.libcal.com/event/15734606",
+      "snapshot": "pages/2706e4bd488a.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "r-cafe-shift",
+      "city": "raleigh",
+      "title": "Pay-what-you-can cafe shift · A Place at the Table",
+      "daysLeft": 8,
+      "lastDate": "2026-12-30",
+      "url": "https://volunteer.activategood.org/timeslots/MmelKFTo6h",
+      "snapshot": "pages/c46a6c363af5.txt",
+      "spottedDates": [
+        "2027-01-03",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-12"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-contra-carrboro",
+      "city": "chapelhill",
+      "title": "Contra dance · Carrboro Century Center",
+      "daysLeft": 9,
+      "lastDate": "2026-12-31",
+      "url": "https://www.tcdancers.org/new-events",
+      "snapshot": "pages/6e0561040db5.txt",
+      "spottedDates": [
+        "2027-01-02",
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-16",
+        "2027-01-22",
+        "2027-01-25",
+        "2027-01-29"
+      ],
+      "hubMatches": [
+        "2027-01-02 First Saturday Contra",
+        "2027-01-08 Second Friday Contra",
+        "2027-01-10 Member Appreciation Dance (MAD) 2027",
+        "2027-01-11 Dancing Folk Necktie Dance",
+        "2027-01-22 Fourth Friday Contra"
+      ]
+    },
+    {
+      "id": "c-saturday-birding-brumley",
+      "city": "chapelhill",
+      "title": "Saturday birding hike · Brumley North Nature Preserve",
+      "daysLeft": 11,
+      "lastDate": "2027-01-02",
+      "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
+      "snapshot": "pages/ea37d4d63dfa.txt",
+      "spottedDates": [],
+      "hubMatches": [
+        "2027-01-06 Family Hike: First Hike of 2027 with a Natura",
+        "2027-01-08 Birding with Wake Audubon",
+        "2027-01-10 Women’s Speed Hike",
+        "2027-01-10 Explore Williamson Nature Preserve",
+        "2027-01-13 First Hike of 2027 with a Naturalist"
+      ]
+    },
+    {
+      "id": "d-beginning-intermediate-wheel",
+      "city": "durham",
+      "title": "Wheel, Monday · Durham Arts Council (9 weeks)",
+      "daysLeft": 13,
+      "lastDate": "2027-01-04",
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "snapshot": "pages/17add4f8112c.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "c-sketch-level-1",
+      "city": "chapelhill",
+      "title": "Sketch comedy writing Level 1 · The ArtsCenter (7 weeks)",
+      "daysLeft": 14,
+      "lastDate": "2027-01-05",
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "snapshot": "pages/ad35fd81722a.txt",
+      "spottedDates": [
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "hubMatches": []
+    },
+    {
+      "id": "d-beginning-intermediate-wheel-2",
+      "city": "durham",
+      "title": "Wheel, Tuesday · Durham Arts Council (10 weeks)",
+      "daysLeft": 14,
+      "lastDate": "2027-01-05",
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "snapshot": "pages/17add4f8112c.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-beginning-watercolor",
+      "city": "durham",
+      "title": "Beginning watercolor · Durham Arts Council (6 weeks)",
+      "daysLeft": 14,
+      "lastDate": "2027-01-05",
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "snapshot": "pages/17add4f8112c.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-hand-building-101",
+      "city": "durham",
+      "title": "Hand-building, Tue AM · Durham Arts Council (10 weeks)",
+      "daysLeft": 14,
+      "lastDate": "2027-01-05",
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "snapshot": "pages/17add4f8112c.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    },
+    {
+      "id": "d-sculptural-hand-building",
+      "city": "durham",
+      "title": "Sculptural clay · Durham Arts Council (10 weeks)",
+      "daysLeft": 14,
+      "lastDate": "2027-01-05",
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "snapshot": "pages/17add4f8112c.txt",
+      "spottedDates": [],
+      "hubMatches": []
+    }
+  ],
+  "redFlags": [
+    {
+      "id": "r-byo-craft-night",
+      "city": "raleigh",
+      "title": "BYO craft night · Raleigh Brewing",
+      "deadUrls": [
+        "https://www.raleighbrewing.com/events (HTTP 404)"
+      ],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.raleighbrewing.com/events",
+      "file": ""
+    },
+    {
+      "id": "c-improv-level-1",
+      "city": "chapelhill",
+      "title": "Improv Level 1 · My Muses (7 weeks)",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "SOLD OUT • Join Waiting List (×20)",
+          "isNew": false
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "file": "pages/ad35fd81722a.txt"
+    },
+    {
+      "id": "c-sketch-level-1",
+      "city": "chapelhill",
+      "title": "Sketch comedy writing Level 1 · The ArtsCenter (7 weeks)",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "SOLD OUT • Join Waiting List (×20)",
+          "isNew": false
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "file": "pages/ad35fd81722a.txt"
+    },
+    {
+      "id": "c-speed-jigsaw-puzzling",
+      "city": "chapelhill",
+      "title": "Speed jigsaw puzzling · Steel String Brewery Taproom",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "December 17th, 2026 *SOLD OUT*",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://steelstringbrewery.com/events/speed-jigsaw-puzzling/",
+      "file": "pages/51d0894dddd2.txt"
+    },
+    {
+      "id": "d-craft-night",
+      "city": "durham",
+      "title": "Community craft night · The Scrap Exchange",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Canceled: Craft Twine from Fabric Scraps",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.scrapexchange.org/workshops",
+      "file": "pages/92d596eebf93.txt"
+    },
+    {
+      "id": "d-mettlesome-improv-101",
+      "city": "durham",
+      "title": "Mettlesome Improv 101",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "[SOLD OUT] Sketch 201: The Writers' Room",
+          "isNew": true
+        },
+        {
+          "line": "[SOLD OUT] Improv 101: Intro to Improv [WEDNESDAYS]",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.thisismettlesome.com/lab",
+      "file": "pages/c204fc769490.txt"
+    },
+    {
+      "id": "d-sewing-circle",
+      "city": "durham",
+      "title": "Sewing circle · The Scrap Exchange",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Canceled: Craft Twine from Fabric Scraps",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.scrapexchange.org/workshops",
+      "file": "pages/92d596eebf93.txt"
+    },
+    {
+      "id": "d-sunday-salsa-social",
+      "city": "durham",
+      "title": "Sunday salsa social · TDS Space",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Cancelled! In the Mood WCS Tuesday Triples",
+          "isNew": true
+        },
+        {
+          "line": "Back Studio Stomp – Lindy and Balboa Swing Dance Canceled!",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/salsaforu/",
+      "file": "pages/1fd710bd3e32.txt"
+    },
+    {
+      "id": "r-bird-walk",
+      "city": "raleigh",
+      "title": "Bird walk with Wake Audubon · NC Museum of Art park",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Waitlist",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/wake-audubon-meetup/events/",
+      "file": "pages/b1b1df15fc5f.txt"
+    },
+    {
+      "id": "r-drop-in-improv",
+      "city": "raleigh",
+      "title": "Drop-in improv class · Leela Improv Theatre",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Our drop-in improv class often sells out. Don’t wait and risk the dreaded “Sold Out” sign! Click the “Sign Up Now” button (or head to our Eventbrite page) and grab your spot for th",
+          "isNew": false
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://leela-nc.com/drop-in/",
+      "file": "pages/ca691404d847.txt"
+    },
+    {
+      "id": "r-food-bank-sort-3",
+      "city": "raleigh",
+      "title": "Food Bank sort, Friday afternoon · Raleigh branch",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Waitlist (×7)",
+          "isNew": true
+        },
+        {
+          "line": "Click the icon next to a slot to join the waitlist for that slot.",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://foodbankcenc.org/locations/raleigh/",
+      "file": "pages/ddd8354172de.txt"
+    },
+    {
+      "id": "r-knit-and-crochet-garner",
+      "city": "raleigh",
+      "title": "Knitting & crochet club · Southeast Regional Library",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Canceled: English Conversation Group",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.wake.gov/events/garner-knitting-crochet-club-southeast-regional-library-9",
+      "file": "pages/24483e9afcb1.txt"
+    },
+    {
+      "id": "r-silent-book-club",
+      "city": "raleigh",
+      "title": "Silent Book Club · Oberlin Regional Library",
+      "deadUrls": [],
+      "flags": [
+        {
+          "line": "Canceled: English Conversation Group",
+          "isNew": true
+        }
+      ],
+      "staleDays": 14,
+      "url": "https://www.wake.gov/events/silent-book-club-oberlin-regional-library-19",
+      "file": "pages/ccb497608632.txt"
+    },
+    {
+      "id": "c-beer-and-banjos-speakeasy",
+      "city": "chapelhill",
+      "title": "Beer & Banjos acoustic series · Speakeasy Carrboro",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "file": "pages/adeb9b84cb95.txt"
+    },
+    {
+      "id": "c-beginner-folk-dance",
+      "city": "chapelhill",
+      "title": "Beginner folk dance class · Carol Woods Fitness Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglefolkdancers.org/home/dchifd",
+      "file": "pages/54c09f73cb9c.txt"
+    },
+    {
+      "id": "c-carrboro-run-club",
+      "city": "chapelhill",
+      "title": "Carrboro Run Club · Dingo Dog Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt"
+    },
+    {
+      "id": "c-chime-in-open-mic",
+      "city": "chapelhill",
+      "title": "The Chime In poetry open mic · Lanza's Cafe",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://lanzascafe.com/events",
+      "file": "pages/0dca035c5a09.txt"
+    },
+    {
+      "id": "c-chpl-storytime-adults",
+      "city": "chapelhill",
+      "title": "Storytime for Adults · Chapel Hill Public Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://chapelhillpubliclibrary.org/event/byobook-club-21629",
+      "file": "pages/cbc01d560aee.txt"
+    },
+    {
+      "id": "c-chpl-trails-and-tales",
+      "city": "chapelhill",
+      "title": "Trails & Tales audiobook walk · Chapel Hill Public Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walking-group-36284",
+      "file": "pages/91d10ea02697.txt"
+    },
+    {
+      "id": "c-chpl-upcycled-gift-wrap",
+      "city": "chapelhill",
+      "title": "Upcycled gift wrapping party · Chapel Hill Public Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-38380",
+      "file": "pages/4bfda20625d8.txt"
+    },
+    {
+      "id": "c-craft-night-steel-string",
+      "city": "chapelhill",
+      "title": "Craft night · Steel String Brewery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://steelstringbrewery.com/calendar/",
+      "file": "pages/b0452c20538c.txt"
+    },
+    {
+      "id": "c-dingo-dog-cake-and-cards",
+      "city": "chapelhill",
+      "title": "Cake & Cards game night · Dingo Dog Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt"
+    },
+    {
+      "id": "c-dingo-dog-trivia",
+      "city": "chapelhill",
+      "title": "Trivia · Dingo Dog Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt"
+    },
+    {
+      "id": "c-folk-dance-seymour",
+      "city": "chapelhill",
+      "title": "Daytime folk dancing · Seymour Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://sites.google.com/view/seymourfolkdance/home",
+      "file": "pages/1edceaf83c4e.txt"
+    },
+    {
+      "id": "c-go-night-lanza-s",
+      "city": "chapelhill",
+      "title": "Go games · Lanza's Cafe",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://trianglegoclub.org/games.htm",
+      "file": "pages/7063decf7cde.txt"
+    },
+    {
+      "id": "c-habitat-build-shift",
+      "city": "chapelhill",
+      "title": "Home construction crew · Habitat for Humanity of Orange County",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.orangehabitat.org/volunteer",
+      "file": "pages/42e8b9d73f9e.txt"
+    },
+    {
+      "id": "c-ifc-pantry-shift",
+      "city": "chapelhill",
+      "title": "Community Market pantry shifts · Inter-Faith Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.ifcweb.org/volunteer",
+      "file": "pages/159bde975e4e.txt"
+    },
+    {
+      "id": "c-intl-folk-dance-mon",
+      "city": "chapelhill",
+      "title": "International folk dancing · Carol Woods Fitness Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglefolkdancers.org/home/dchifd",
+      "file": "pages/54c09f73cb9c.txt"
+    },
+    {
+      "id": "c-intl-folk-dance-wed",
+      "city": "chapelhill",
+      "title": "International folk dancing · Carol Woods Fitness Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglefolkdancers.org/home/dchifd",
+      "file": "pages/54c09f73cb9c.txt"
+    },
+    {
+      "id": "c-karaoke-speakeasy",
+      "city": "chapelhill",
+      "title": "Karaoke night · Speakeasy Carrboro",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "file": "pages/adeb9b84cb95.txt"
+    },
+    {
+      "id": "c-open-mic-speakeasy",
+      "city": "chapelhill",
+      "title": "Carrboro open mic · Speakeasy",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.speakeasycarrboro.com/events/open-mic-night/",
+      "file": "pages/532a79b327f1.txt"
+    },
+    {
+      "id": "c-porch-food-market",
+      "city": "chapelhill",
+      "title": "Free market and food pantry shifts · PORCH Chapel Hill–Carrboro",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://chapelhill.porchcommunities.org/get-involved/volunteer",
+      "file": "pages/01305094250a.txt"
+    },
+    {
+      "id": "c-pritchard-park-workday",
+      "city": "chapelhill",
+      "title": "Park workday · Pritchard Park at the library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.chapelhillpubliclibrary.org/volunteer/pritchard-park-workday-volunteer",
+      "file": "pages/1a77ad40e7b4.txt"
+    },
+    {
+      "id": "c-recyclery-volunteer",
+      "city": "chapelhill",
+      "title": "Bike shop crew · The ReCYCLEry NC",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.recyclery.org/volunteer.html",
+      "file": "pages/11ca52c7d29c.txt"
+    },
+    {
+      "id": "c-run-club-steel-string",
+      "city": "chapelhill",
+      "title": "Run club · Steel String Brewery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://steelstringbrewery.com/calendar/",
+      "file": "pages/b0452c20538c.txt"
+    },
+    {
+      "id": "c-saturday-birding-brumley",
+      "city": "chapelhill",
+      "title": "Saturday birding hike · Brumley North Nature Preserve",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://triangleland.org/event/saturday-birding-at-brumley-7",
+      "file": "pages/ea37d4d63dfa.txt"
+    },
+    {
+      "id": "c-speed-hike",
+      "city": "chapelhill",
+      "title": "Speed hike · Johnston Mill Preserve",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://triangleland.org/event/speed-hike-at-johnston-mill-8",
+      "file": "pages/69e577187a53.txt"
+    },
+    {
+      "id": "c-stardusters-ballroom",
+      "city": "chapelhill",
+      "title": "Ballroom dance with lesson · Carrboro Century Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://trianglestardusters.org/",
+      "file": "pages/432ed5817305.txt"
+    },
+    {
+      "id": "c-table-evening-bagging",
+      "city": "chapelhill",
+      "title": "Evening food bagging · TABLE",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.tablenc.org/",
+      "file": "pages/95b28c6e3f72.txt"
+    },
+    {
+      "id": "c-table-food-shift",
+      "city": "chapelhill",
+      "title": "Food packing and bagging · TABLE",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.tablenc.org/",
+      "file": "pages/95b28c6e3f72.txt"
+    },
+    {
+      "id": "c-table-midday-bagging",
+      "city": "chapelhill",
+      "title": "Midday fresh food bagging · TABLE",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.tablenc.org/",
+      "file": "pages/95b28c6e3f72.txt"
+    },
+    {
+      "id": "c-town-food-distribution",
+      "city": "chapelhill",
+      "title": "Food distribution · Town of Chapel Hill",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.chapelhillnc.gov/Town-Services/Food-Distribution",
+      "file": "pages/d592b6c2c87d.txt"
+    },
+    {
+      "id": "c-trivia-haw-river",
+      "city": "chapelhill",
+      "title": "Trivia · Haw River Tap & Table",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://haw-river-carrboro.squarespace.com/calendar",
+      "file": "pages/0fda5ecfddd7.txt"
+    },
+    {
+      "id": "c-trivia-steel-string",
+      "city": "chapelhill",
+      "title": "Trivia · Steel String Brewery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://steelstringbrewery.com/events/trivia-night",
+      "file": "pages/fa4b2d74a2dd.txt"
+    },
+    {
+      "id": "c-waltz-sunday",
+      "city": "chapelhill",
+      "title": "Waltz Sunday · United Church of Chapel Hill",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt"
+    },
+    {
+      "id": "d-aps-dog-walking",
+      "city": "durham",
+      "title": "Dog walking · Animal Protection Society of Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.apsofdurham.org/volunteer",
+      "file": "pages/1c378b7e9dd6.txt"
+    },
+    {
+      "id": "d-beginner-crochet",
+      "city": "durham",
+      "title": "Beginner crochet · Durham Arts Council (8 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginner-garment-sewing-int",
+      "city": "durham",
+      "title": "Beginner garment sewing · Durham Arts Council (6 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginning-intermediate-wheel",
+      "city": "durham",
+      "title": "Wheel, Monday · Durham Arts Council (9 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginning-intermediate-wheel-2",
+      "city": "durham",
+      "title": "Wheel, Tuesday · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginning-intermediate-wheel-3",
+      "city": "durham",
+      "title": "Wheel, Thursday AM · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginning-intermediate-wheel-4",
+      "city": "durham",
+      "title": "Wheel, Thursday PM · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-beginning-watercolor",
+      "city": "durham",
+      "title": "Beginning watercolor · Durham Arts Council (6 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-bike-co-op-repair-nights",
+      "city": "durham",
+      "title": "Durham Bike Co-op Thursday DIY Night",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhambikecoop.corsizio.com/",
+      "file": "pages/c081a6ae0df3.txt"
+    },
+    {
+      "id": "d-bird-club-meeting",
+      "city": "chapelhill",
+      "title": "Bird club meeting · NC Botanical Garden",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://newhopebirdalliance.org/",
+      "file": "pages/cae372d2ce03.txt"
+    },
+    {
+      "id": "d-blues-jam-blue-note",
+      "city": "durham",
+      "title": "Tuesday night blues jam · The Blue Note Grill",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.triangleblues.com/",
+      "file": "pages/80e1bf3d4523.txt"
+    },
+    {
+      "id": "d-board-game-night",
+      "city": "durham",
+      "title": "Board game night · Moon Dog Meadery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/durham-geeks",
+      "file": "pages/1deaf897cc4b.txt"
+    },
+    {
+      "id": "d-board-games-atomic",
+      "city": "durham",
+      "title": "Board game night · Atomic Empire",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.atomicempire.com/Store/Event/2664",
+      "file": "pages/9e893912e0cb.txt"
+    },
+    {
+      "id": "d-book-harvest",
+      "city": "durham",
+      "title": "Book sorting · Book Harvest",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://book-harvest.vomo.org/org/book-harvest",
+      "file": "pages/82f16b209edf.txt"
+    },
+    {
+      "id": "d-bretts-open-mic",
+      "city": "durham",
+      "title": "Brett's open mic · The Blue Note Grill",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.thebluenotegrill.com/events",
+      "file": ""
+    },
+    {
+      "id": "d-brunch-run",
+      "city": "durham",
+      "title": "bRUNch run · Fleet Feet Durham 9th Street",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run",
+      "file": "pages/c73884ff8803.txt"
+    },
+    {
+      "id": "d-bull-city-run-club",
+      "city": "durham",
+      "title": "Bull City Run Club · Bull City Running Co.",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://bullcityrunning.com/events/runclub/",
+      "file": "pages/21969b756c44.txt"
+    },
+    {
+      "id": "d-bull-city-toastmasters",
+      "city": "durham",
+      "title": "Bull City Toastmasters meeting",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.toastmasters.org/Find-a-Club/00009891-bull-city-club",
+      "file": "pages/426bc585646d.txt"
+    },
+    {
+      "id": "d-ceramic-face-mugs",
+      "city": "durham",
+      "title": "Ceramic face mugs · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-ceramic-planters",
+      "city": "durham",
+      "title": "Ceramic planters · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-chess-club",
+      "city": "durham",
+      "title": "Chess club · Durham Main Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/17022971",
+      "file": "pages/e65f10461e1a.txt"
+    },
+    {
+      "id": "d-clocktower-game",
+      "city": "durham",
+      "title": "Blood on the Clocktower · Moon Dog Meadery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/triangle-clocktower/",
+      "file": "pages/e722301f18a7.txt"
+    },
+    {
+      "id": "d-community-band",
+      "city": "durham",
+      "title": "Durham Community Concert Band rehearsals",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.durhamband.org/",
+      "file": "pages/b7a779a3a786.txt"
+    },
+    {
+      "id": "d-contra-carrboro",
+      "city": "chapelhill",
+      "title": "Contra dance · Carrboro Century Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt"
+    },
+    {
+      "id": "d-contra-carrboro-2",
+      "city": "chapelhill",
+      "title": "Contra dance, Saturday · Carrboro Century Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 21,
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt"
+    },
+    {
+      "id": "d-contra-dance",
+      "city": "durham",
+      "title": "Contra dance · Reality Ministries",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt"
+    },
+    {
+      "id": "d-craft-and-draft",
+      "city": "durham",
+      "title": "Craft & Draft · Crank Arm Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://crankarmbrewing.com/events/",
+      "file": "pages/6906037ecf3d.txt"
+    },
+    {
+      "id": "d-crayons2calculators",
+      "city": "durham",
+      "title": "Teacher warehouse shifts · Crayons2Calculators",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.bullcityschools.org/crayons2calculators",
+      "file": "pages/97ad6a4bec24.txt"
+    },
+    {
+      "id": "d-crunk-run-club",
+      "city": "durham",
+      "title": "cRUNk Run Club · Crank Arm Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://crunkrunclub.com/",
+      "file": "pages/6ef6c5aa40b3.txt"
+    },
+    {
+      "id": "d-d-and-d-night",
+      "city": "durham",
+      "title": "D&D Adventurers League · Atomic Empire",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.atomicempire.com/Store/Event/313",
+      "file": "pages/2253d5570610.txt"
+    },
+    {
+      "id": "d-drawing-fundamentals",
+      "city": "durham",
+      "title": "Drawing fundamentals · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-duke-campus-farm-workday",
+      "city": "durham",
+      "title": "Community work day · Duke Campus Farm",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://farm.duke.edu/get-involved/community-work-days",
+      "file": "pages/9fafbf82af77.txt"
+    },
+    {
+      "id": "d-duke-gardens-volunteer",
+      "city": "durham",
+      "title": "Garden crew · Sarah P. Duke Gardens",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://gardens.duke.edu/support/volunteer/",
+      "file": "pages/02e4c36e856f.txt"
+    },
+    {
+      "id": "d-durham-restore-shift",
+      "city": "durham",
+      "title": "Store shifts · Habitat for Humanity ReStore Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglerestores.org/volunteer",
+      "file": "pages/e68cc2072d1e.txt"
+    },
+    {
+      "id": "d-embroidery-basics",
+      "city": "durham",
+      "title": "Embroidery basics · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-english-country-dance",
+      "city": "durham",
+      "title": "English country dance · Reality Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://sunassembly.org/",
+      "file": "pages/3e9fbb60051e.txt"
+    },
+    {
+      "id": "d-eno-river-singers",
+      "city": "durham",
+      "title": "Eno River Singers (community chorus, no audition)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.eruuf.org/calendar/calendar-view/print/16439-eno-river-singers-rehearsal.html",
+      "file": "pages/e53367844b6a.txt"
+    },
+    {
+      "id": "d-fiction-book-club",
+      "city": "durham",
+      "title": "Fiction book club · South Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/15961444",
+      "file": "pages/35db1abbac20.txt"
+    },
+    {
+      "id": "d-figure-drawing-dac",
+      "city": "durham",
+      "title": "Open figure drawing · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-figure-drawing-draw-y-all",
+      "city": "durham",
+      "title": "Figure drawing (Draw Y'all) · The Fruit",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/drawyall/events/316966625/",
+      "file": "pages/682c6574ea17.txt"
+    },
+    {
+      "id": "d-food-bank-sort",
+      "city": "durham",
+      "title": "Food Bank sort · Durham branch",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://foodbankcenc.org/durham",
+      "file": "pages/86062a73b359.txt"
+    },
+    {
+      "id": "d-freemans-craft-club",
+      "city": "durham",
+      "title": "Craft Club · Freeman's Creative",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.freemanscreative.com/calendar",
+      "file": "pages/5923135da5da.txt"
+    },
+    {
+      "id": "d-friday-night-magic",
+      "city": "durham",
+      "title": "Friday Night Magic · Atomic Empire",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.atomicempire.com/Events",
+      "file": "pages/ffd4a60b7d2b.txt"
+    },
+    {
+      "id": "d-glass-jog-run-club",
+      "city": "durham",
+      "title": "Glass Jog Run Club · Glass Jug Beer Lab",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.glass-jug.com/events",
+      "file": "pages/9740703ec06d.txt"
+    },
+    {
+      "id": "d-goathouse-refuge-pittsboro",
+      "city": "chapelhill",
+      "title": "Cat sanctuary volunteer · Goathouse Refuge",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.goathouserefuge.org/volunteer/",
+      "file": "pages/0330a8c0dd64.txt"
+    },
+    {
+      "id": "d-habitat-orientation",
+      "city": "durham",
+      "title": "Build days · Habitat for Humanity of Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamhabitat.org/volunteer/",
+      "file": "pages/49ea45b423fe.txt"
+    },
+    {
+      "id": "d-hand-building-101",
+      "city": "durham",
+      "title": "Hand-building, Tue AM · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-hand-building-101-2",
+      "city": "durham",
+      "title": "Hand-building, Wed PM · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-improv-games",
+      "city": "durham",
+      "title": "Improv jam · Moon Dog Meadery",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/durham-community-improv-jam/",
+      "file": "pages/124b1fd04573.txt"
+    },
+    {
+      "id": "d-improv-jam",
+      "city": "durham",
+      "title": "Free improv jam · Mettlesome",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 20,
+      "url": "https://thisismettlesome.com/live/2026/12/3/musical-improv-jam",
+      "file": "pages/a570c1d4e430.txt"
+    },
+    {
+      "id": "d-intro-to-acrylic-painting",
+      "city": "durham",
+      "title": "Intro to acrylics · Durham Arts Council (4 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-invasive-plant-removal",
+      "city": "durham",
+      "title": "Invasive plant removal · Briggs Ave Preserve",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.keepdurhambeautiful.org/events/2027/briggs-ipr-jan",
+      "file": "pages/99718f9ab6e9.txt"
+    },
+    {
+      "id": "d-kdb-forest-hills-invasives",
+      "city": "durham",
+      "title": "Invasive plant removal · Forest Hills Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19",
+      "file": "pages/c751035bfe5c.txt"
+    },
+    {
+      "id": "d-kdb-museum-invasives",
+      "city": "durham",
+      "title": "Invasive plant removal · Museum of Life and Science",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.keepdurhambeautiful.org/events",
+      "file": "pages/6f4df63229ee.txt"
+    },
+    {
+      "id": "d-kdb-panther-creek-workday",
+      "city": "durham",
+      "title": "Tree nursery workday · Panther Creek Forest Farm",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.keepdurhambeautiful.org/events/panther-creek-workday-dec",
+      "file": "pages/a71171495640.txt"
+    },
+    {
+      "id": "d-latinos-and-latinas-run",
+      "city": "durham",
+      "title": "Latinos & Latinas Run Club · Glass Jug Downtown",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.glass-jug.com/events",
+      "file": "pages/9740703ec06d.txt"
+    },
+    {
+      "id": "d-linocut-i-intro-to-printmak",
+      "city": "durham",
+      "title": "Linocut I printmaking · Durham Arts Council (6 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-litter-cleanup",
+      "city": "durham",
+      "title": "MLK Jr Parkway cleanup · Lowe's on Fayetteville St",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://keepdurhambeautiful.squarespace.com/events",
+      "file": "pages/3d8294dd6b1d.txt"
+    },
+    {
+      "id": "d-loose-watercolor-techniques",
+      "city": "durham",
+      "title": "Loose watercolor · Durham Arts Council (6 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-macrame-wall-hanging",
+      "city": "durham",
+      "title": "Macrame wall hanging · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-mahjong-north-regional",
+      "city": "durham",
+      "title": "Learn to play mahjong · North Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/15734606",
+      "file": "pages/2706e4bd488a.txt"
+    },
+    {
+      "id": "d-make-your-own-linocut-stamp",
+      "city": "durham",
+      "title": "Linocut stamp making · The Scrap Exchange",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thescrapexchange.as.me/Stamp",
+      "file": "pages/f2d450e65454.txt"
+    },
+    {
+      "id": "d-modern-dance-class",
+      "city": "durham",
+      "title": "Modern dance, back to basics · ADF Studios",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://americandancefestival.org/adult-classes/",
+      "file": "pages/72e3f43da57c.txt"
+    },
+    {
+      "id": "d-morning-crochet",
+      "city": "durham",
+      "title": "Morning Crochet · North Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/16557108",
+      "file": "pages/38bd3e3d2432.txt"
+    },
+    {
+      "id": "d-morning-knitting",
+      "city": "durham",
+      "title": "Morning knitting · North Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/15792181",
+      "file": "pages/6defc4efafe5.txt"
+    },
+    {
+      "id": "d-note-in-the-pocket-durham",
+      "city": "durham",
+      "title": "Clothing sorting · Note in the Pocket Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://noteinthepocket.org/volunteer/",
+      "file": "pages/5b5d861a0f76.txt"
+    },
+    {
+      "id": "d-orange-county-animal-services-chapel-hil",
+      "city": "chapelhill",
+      "title": "Shelter volunteer · Orange County Animal Services",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://orangecountync.gov/388/Volunteers",
+      "file": "pages/94218368c74b.txt"
+    },
+    {
+      "id": "d-paws4ever-mebane",
+      "city": "chapelhill",
+      "title": "Shelter volunteer · Paws4ever",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.paws4ever.org/volunteer/",
+      "file": "pages/9db509598f19.txt"
+    },
+    {
+      "id": "d-pet-portraits-in-acrylic",
+      "city": "durham",
+      "title": "Pet portraits in acrylic · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-piedmont-wildlife-center",
+      "city": "durham",
+      "title": "Service days and cleanups · Piedmont Wildlife Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.piedmontwildlifecenter.org/volunteer",
+      "file": "pages/2f54653158e6.txt"
+    },
+    {
+      "id": "d-pottery-class",
+      "city": "durham",
+      "title": "Wheel, Wednesday · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-pride-climbing-night",
+      "city": "durham",
+      "title": "Pride climbing night · The Boulder Garden",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://climber.hellocapitan.com/thebouldergarden/schedule/event-type-details/2722/",
+      "file": "pages/4b8f5d9d4341.txt"
+    },
+    {
+      "id": "d-run-club-trc",
+      "city": "durham",
+      "title": "Run club · Triangle Rock Club Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run",
+      "file": "pages/c73884ff8803.txt"
+    },
+    {
+      "id": "d-sashiko-101",
+      "city": "durham",
+      "title": "Sashiko 101 · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-saturday-group-run",
+      "city": "durham",
+      "title": "Saturday morning run club · Bull City Running Co.",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://bullcityrunning.com/events/runclub/",
+      "file": "pages/21969b756c44.txt"
+    },
+    {
+      "id": "d-scrap-exchange-shift",
+      "city": "durham",
+      "title": "Donation sorting · The Scrap Exchange",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.scrapexchange.org/volunteer",
+      "file": "pages/c340d398ad04.txt"
+    },
+    {
+      "id": "d-sculptural-hand-building",
+      "city": "durham",
+      "title": "Sculptural clay · Durham Arts Council (10 weeks)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-seeds-garden-workday",
+      "city": "durham",
+      "title": "Community garden workdays · SEEDS",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.seedsnc.org/events",
+      "file": "pages/521e1a09665d.txt"
+    },
+    {
+      "id": "d-silk-scarf-batik",
+      "city": "durham",
+      "title": "Silk scarf batik · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-sips-and-scribbles-adult-jour",
+      "city": "durham",
+      "title": "Adult journaling party · The Scrap Exchange",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thescrapexchange.as.me/Party",
+      "file": "pages/12f9fbc83a20.txt"
+    },
+    {
+      "id": "d-social-stitchers",
+      "city": "durham",
+      "title": "Social Stitchers · Southwest Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/17010290",
+      "file": "pages/5ceee9cacf7f.txt"
+    },
+    {
+      "id": "d-spanish-conversation",
+      "city": "durham",
+      "title": "Spanish conversation · Dulce Cafe",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/durham-spanish-conversation-cafe/",
+      "file": "pages/222fb0475b3a.txt"
+    },
+    {
+      "id": "d-spanish-conversation-2",
+      "city": "durham",
+      "title": "Spanish conversation · South Regional Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/17296552",
+      "file": "pages/7ea65b438233.txt"
+    },
+    {
+      "id": "d-swing-dance",
+      "city": "chapelhill",
+      "title": "Swing dance party · Carrboro Century Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://triangleswingdancesociety.squarespace.com/events",
+      "file": "pages/f2d6e6de8742.txt"
+    },
+    {
+      "id": "d-third-friday-art-walk",
+      "city": "durham",
+      "title": "Third Friday art walk · Downtown Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://downtowndurham.com/thirdfriday/",
+      "file": "pages/ed5d72aa163c.txt"
+    },
+    {
+      "id": "d-toastmasters",
+      "city": "durham",
+      "title": "Durham Toastmasters Club",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 20,
+      "url": "https://1203.toastmastersclubs.org/",
+      "file": ""
+    },
+    {
+      "id": "d-trail-crew",
+      "city": "durham",
+      "title": "Trail crew · Eno River (Mountains-to-Sea Trail)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 21,
+      "url": "https://www.enoriver.org/events-on-the-eno/",
+      "file": "pages/7e0bd03c37c3.txt"
+    },
+    {
+      "id": "d-trail-run",
+      "city": "durham",
+      "title": "Trail run · Bull City Running Co.",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://bullcityrunning.com/events/runclub/",
+      "file": "pages/21969b756c44.txt"
+    },
+    {
+      "id": "d-tree-of-life-copper-wrapped",
+      "city": "durham",
+      "title": "Tree of life copper pendant · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-trivia-bull-mccabe-s",
+      "city": "durham",
+      "title": "Trivia · Bull McCabe's",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://quizfromhome.com/",
+      "file": "pages/8c157d7d762b.txt"
+    },
+    {
+      "id": "d-trivia-dssolvr",
+      "city": "durham",
+      "title": "Trivia · DSSOLVR Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://dssolvr.com/events",
+      "file": "pages/045df0a48798.txt"
+    },
+    {
+      "id": "d-trivia-gizmo-durham",
+      "city": "durham",
+      "title": "Trivia · Gizmo Brew Works Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.gizmobrewworks.com/durham",
+      "file": "pages/7fe5d68fb772.txt"
+    },
+    {
+      "id": "d-trivia-ponysaurus",
+      "city": "durham",
+      "title": "Trivia · Ponysaurus Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://ponysaurusbrewing.com/events",
+      "file": "pages/cf4d6c0fb857.txt"
+    },
+    {
+      "id": "d-urban-ministries-shift",
+      "city": "durham",
+      "title": "Pantry and clothing shifts · Urban Ministries of Durham",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://umdurham.org/volunteer/",
+      "file": "pages/12f7f20b87ff.txt"
+    },
+    {
+      "id": "d-wheel-throwing-crash-course",
+      "city": "durham",
+      "title": "Wheel throwing crash course · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-winter-watercolor-botanicals",
+      "city": "durham",
+      "title": "Winter watercolor botanicals · Durham Arts Council",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamarts.org/2026/11/12/winter-2027-catalog/",
+      "file": "pages/17add4f8112c.txt"
+    },
+    {
+      "id": "d-writing-group",
+      "city": "durham",
+      "title": "Shut Up and Write! · Durham Main Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://durhamcountylibrary.libcal.com/event/17789775",
+      "file": "pages/f8f05e4cd886.txt"
+    },
+    {
+      "id": "r-a-place-at-the-table",
+      "city": "raleigh",
+      "title": "Cafe shifts · A Place at the Table",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://tableraleigh.org/volunteer/",
+      "file": "pages/e26f7498d44e.txt"
+    },
+    {
+      "id": "r-animal-center-volunteering",
+      "city": "raleigh",
+      "title": "Shelter volunteer · Wake County Animal Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.wake.gov/departments-government/animal-services/how-help/volunteer-program",
+      "file": "pages/fd154c69f50a.txt"
+    },
+    {
+      "id": "r-ballroom-social-elks",
+      "city": "raleigh",
+      "title": "Afternoon ballroom social · Raleigh Elks Lodge",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.carolinadanceclub.com/",
+      "file": "pages/5d74f28d9d8f.txt"
+    },
+    {
+      "id": "r-beginner-bluegrass-jam",
+      "city": "raleigh",
+      "title": "PineCone beginner bluegrass jam · Harry's Guitar Shop",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://pinecone.org/event/pinecone-beginners-bluegrass-jam-6/",
+      "file": "pages/215d9596a1c7.txt"
+    },
+    {
+      "id": "r-bike-library-book-club",
+      "city": "raleigh",
+      "title": "Second Thursday Book Club · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-bike-library-open-mic",
+      "city": "raleigh",
+      "title": "Open mic · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-board-game-night",
+      "city": "raleigh",
+      "title": "Taps and Tables board games · Trophy Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trophybrewing.com/",
+      "file": "pages/29fc474f103d.txt"
+    },
+    {
+      "id": "r-cafe-shift",
+      "city": "raleigh",
+      "title": "Pay-what-you-can cafe shift · A Place at the Table",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.activategood.org/timeslots/MmelKFTo6h",
+      "file": "pages/c46a6c363af5.txt"
+    },
+    {
+      "id": "r-climbing-meetup",
+      "city": "raleigh",
+      "title": "Climbing meetup · Triangle Rock Club (Salvage Yard)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/raleighrockclimbing/",
+      "file": "pages/aa20072adc14.txt"
+    },
+    {
+      "id": "r-clothing-prep-shift",
+      "city": "raleigh",
+      "title": "Clothing prep, Friday afternoon · Note in the Pocket",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.noteinthepocket.org/need/detail/?need_id=637509",
+      "file": "pages/654088b406fa.txt"
+    },
+    {
+      "id": "r-coffee-house-open-mic",
+      "city": "raleigh",
+      "title": "Coffee House open mic · UU Fellowship of Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://uufr.org/connect/music-at-uufr/",
+      "file": "pages/dab9d5aa4b49.txt"
+    },
+    {
+      "id": "r-coffee-outside-ride",
+      "city": "raleigh",
+      "title": "Coffee Outside ride · Oak City Cycling",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://oaksandspokes.org/events/",
+      "file": "pages/b17d343d5d61.txt"
+    },
+    {
+      "id": "r-comedyworx-intro-to-improv",
+      "city": "raleigh",
+      "title": "Intro to improv class · ComedyWorx",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.comedyworx.com/classes",
+      "file": "pages/559c15daec86.txt"
+    },
+    {
+      "id": "r-country-dance-elks",
+      "city": "raleigh",
+      "title": "Afternoon country dance · Raleigh Elks Lodge",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.carolinadanceclub.com/",
+      "file": "pages/5d74f28d9d8f.txt"
+    },
+    {
+      "id": "r-craft-night",
+      "city": "raleigh",
+      "title": "Craft night · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-crank-arm-run-club",
+      "city": "raleigh",
+      "title": "Crank Arm Run Club · Crank Arm Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://downtownraleigh.org/do/crank-arm-run-club",
+      "file": "pages/383592ce3b7d.txt"
+    },
+    {
+      "id": "r-dix-park-volunteer",
+      "city": "raleigh",
+      "title": "Park stewardship · Dorothea Dix Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://dixpark.org/volunteer",
+      "file": "pages/7acbbb013dd6.txt"
+    },
+    {
+      "id": "r-espresso-express-ride",
+      "city": "raleigh",
+      "title": "Espresso Express morning ride · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-first-friday-art-walk",
+      "city": "raleigh",
+      "title": "First Friday art walk · Downtown Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://downtownraleigh.org/first-friday-raleigh",
+      "file": "pages/56c34c3ec297.txt"
+    },
+    {
+      "id": "r-folky-friday-song-circle",
+      "city": "raleigh",
+      "title": "Folky Friday song circle · UU Fellowship of Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://uufr.org/connect/music-at-uufr/",
+      "file": "pages/dab9d5aa4b49.txt"
+    },
+    {
+      "id": "r-food-bank-sort",
+      "city": "raleigh",
+      "title": "Food Bank sort, Wednesday evening · Raleigh branch",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://foodbankcenc.org/locations/raleigh/",
+      "file": "pages/ddd8354172de.txt"
+    },
+    {
+      "id": "r-food-bank-sort-2",
+      "city": "raleigh",
+      "title": "Food Bank sort, Saturday morning · Raleigh branch",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://foodbankcenc.org/locations/raleigh/",
+      "file": "pages/ddd8354172de.txt"
+    },
+    {
+      "id": "r-food-shuttle-farm",
+      "city": "raleigh",
+      "title": "Farm shifts · Inter-Faith Food Shuttle",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://foodshuttle.org/volunteer/",
+      "file": "pages/a02fd842c07b.txt"
+    },
+    {
+      "id": "r-fpc-pickleball",
+      "city": "raleigh",
+      "title": "Pickleball · First Presbyterian Church",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://fpcraleigh.org/events/",
+      "file": "pages/9763bcb3da6d.txt"
+    },
+    {
+      "id": "r-fred-fletcher-garden",
+      "city": "raleigh",
+      "title": "Garden crew · Fred Fletcher Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 21,
+      "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+      "file": ""
+    },
+    {
+      "id": "r-french-language-exchange",
+      "city": "raleigh",
+      "title": "French Speed Language Exchange (French/English)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/french-speed-language-exchange/",
+      "file": "pages/88be111955f5.txt"
+    },
+    {
+      "id": "r-friday-game-night-quest",
+      "city": "raleigh",
+      "title": "Friday game night · Quest (Garner)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/game-nights-at-quest/",
+      "file": "pages/3a32c83cfca0.txt"
+    },
+    {
+      "id": "r-go-club",
+      "city": "raleigh",
+      "title": "Go club · Side Quest Game Lounge",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglegoclub.org/games.htm",
+      "file": "pages/de52e303b280.txt"
+    },
+    {
+      "id": "r-green-chair-project",
+      "city": "raleigh",
+      "title": "Warehouse and home-goods shifts · The Green Chair Project",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thegreenchair.org/volunteer-your-time/",
+      "file": "pages/6b139e681c9c.txt"
+    },
+    {
+      "id": "r-habitat-build-day",
+      "city": "raleigh",
+      "title": "Build days · Habitat for Humanity Greater Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.habitatraleigh.org/volunteer-build-habitat-greater-raleigh",
+      "file": "pages/f87f2d81aa83.txt"
+    },
+    {
+      "id": "r-habitat-restore",
+      "city": "raleigh",
+      "title": "ReStore shifts · Habitat for Humanity",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglerestores.org/volunteer",
+      "file": "pages/e68cc2072d1e.txt"
+    },
+    {
+      "id": "r-holiday-express-volunteer",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer · Pullen Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "file": "pages/2939cc68e6fa.txt"
+    },
+    {
+      "id": "r-holiday-express-volunteer-2",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer, weekend · Pullen Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "file": "pages/2939cc68e6fa.txt"
+    },
+    {
+      "id": "r-holiday-meal-packing",
+      "city": "raleigh",
+      "title": "Holiday meal packing · Christ the King Presbyterian",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.raleighrescue.org/volunteer",
+      "file": "pages/47d40ab89f24.txt"
+    },
+    {
+      "id": "r-holiday-open-house",
+      "city": "raleigh",
+      "title": "Holiday Open House volunteer · Mordecai Historic Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105",
+      "file": "pages/65a5acece070.txt"
+    },
+    {
+      "id": "r-holiday-party-volunteer",
+      "city": "raleigh",
+      "title": "Holiday party volunteer · Worthdale Community Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&org_id=0105",
+      "file": "pages/2181170982a3.txt"
+    },
+    {
+      "id": "r-improv-jam",
+      "city": "raleigh",
+      "title": "Community improv jam · Leela Improv Theatre",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://leela-nc.com/jams/",
+      "file": "pages/cc1688774707.txt"
+    },
+    {
+      "id": "r-international-folk-dancing",
+      "city": "raleigh",
+      "title": "International folk dancing · Glen Eden Pilot Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.trianglefolkdancers.org/home/rifd",
+      "file": "pages/0b1240c50b08.txt"
+    },
+    {
+      "id": "r-invasive-plant-removal",
+      "city": "raleigh",
+      "title": "Invasive plant removal · Fallon Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105",
+      "file": "pages/35b97b384f83.txt"
+    },
+    {
+      "id": "r-java-jog-sunday-run",
+      "city": "raleigh",
+      "title": "Java Jog Sunday run · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-jc-raulston-arboretum",
+      "city": "raleigh",
+      "title": "Garden crew · JC Raulston Arboretum",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://jcra.ncsu.edu/support/volunteering/index.php",
+      "file": "pages/6faaef50def8.txt"
+    },
+    {
+      "id": "r-joslin-garden",
+      "city": "raleigh",
+      "title": "Garden crew · Joslin Garden",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 21,
+      "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+      "file": ""
+    },
+    {
+      "id": "r-latinos-run-raleigh",
+      "city": "raleigh",
+      "title": "Latinos Run Raleigh · Fleet Feet Ridgewood",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/fa242ff65b0e.txt"
+    },
+    {
+      "id": "r-nacho-average-run",
+      "city": "raleigh",
+      "title": "Nacho Average Run Club · Taco Bamba",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/be63515ce991.txt"
+    },
+    {
+      "id": "r-ncsu-contra-dance",
+      "city": "raleigh",
+      "title": "Contra dance · Talley Student Union (NCSU)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance",
+      "file": "pages/932884a54230.txt"
+    },
+    {
+      "id": "r-nog-monday-run",
+      "city": "raleigh",
+      "title": "Monday run club · The Bend Bar (nOG)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://nogrunclub.com/morgan-street-run-club/",
+      "file": "pages/57aaa9e13cc7.txt"
+    },
+    {
+      "id": "r-note-in-the-pocket-raleigh",
+      "city": "raleigh",
+      "title": "Clothing sorting · Note in the Pocket Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://noteinthepocket.org/volunteer/",
+      "file": "pages/5b5d861a0f76.txt"
+    },
+    {
+      "id": "r-oak-city-cares-meals",
+      "city": "raleigh",
+      "title": "Weekend meals · Oak City Cares",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://oakcitycares.org/volunteer/",
+      "file": "pages/a249f1a7ae0b.txt"
+    },
+    {
+      "id": "r-old-time-jam",
+      "city": "raleigh",
+      "title": "PineCone old-time jam · Riparian Provision Company",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://pinecone.org/event/pinecone-old-time-jam-at-riparian-6/",
+      "file": "pages/f8f54e1b60c6.txt"
+    },
+    {
+      "id": "r-open-bluegrass-jam",
+      "city": "raleigh",
+      "title": "PineCone open bluegrass jam · Raleigh Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://pinecone.org/event/pinecone-open-bluegrass-jam-9/2026-11-23/",
+      "file": "pages/732cef319d31.txt"
+    },
+    {
+      "id": "r-open-mic",
+      "city": "raleigh",
+      "title": "Open mic · The Green Room (Theatre Raleigh)",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.theatreraleigh.com/open-mic-night",
+      "file": "pages/7e1a2f2b9057.txt"
+    },
+    {
+      "id": "r-open-mic-rebus-works",
+      "city": "raleigh",
+      "title": "Open mic · Rebus Works",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.rebusworks.us/calendar",
+      "file": "pages/949b4f3ae104.txt"
+    },
+    {
+      "id": "r-open-mic-slim-s",
+      "city": "raleigh",
+      "title": "Open mic with live band · Slim's Downtown",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://slimsdivebar.com/",
+      "file": "pages/f5baa6a0f5c8.txt"
+    },
+    {
+      "id": "r-ornament-making-night",
+      "city": "raleigh",
+      "title": "Ornament making night · Kiwanis Community Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774",
+      "file": "pages/7d0e1219adc0.txt"
+    },
+    {
+      "id": "r-pickleball-open-play",
+      "city": "raleigh",
+      "title": "Drop-in pickleball at John Chavis Community Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://raleighnc.gov/pickleball",
+      "file": ""
+    },
+    {
+      "id": "r-poetry-open-mic",
+      "city": "raleigh",
+      "title": "Poetry open mic · Tap Yard",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/living-poetry/events/",
+      "file": "pages/fb451cba627c.txt"
+    },
+    {
+      "id": "r-pony-run",
+      "city": "raleigh",
+      "title": "Pony Run · Ponysaurus Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/fa242ff65b0e.txt"
+    },
+    {
+      "id": "r-potluck-and-games",
+      "city": "raleigh",
+      "title": "Potluck, games & song swap · UU Fellowship of Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://uufr.org/connect/saturday-socials/",
+      "file": "pages/0b31df20dab2.txt"
+    },
+    {
+      "id": "r-produce-giveaway",
+      "city": "raleigh",
+      "title": "Share It! produce giveaway · Moore Square",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://volunteer.activategood.org/timeslots/uHy4omHr2n",
+      "file": "pages/d893a5228639.txt"
+    },
+    {
+      "id": "r-pullen-ballroom-dance",
+      "city": "raleigh",
+      "title": "Ballroom social dance · Pullen Park Community Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://sites.google.com/view/pullendance/home",
+      "file": "pages/716c7c108508.txt"
+    },
+    {
+      "id": "r-raleigh-city-farm",
+      "city": "raleigh",
+      "title": "Farm workdays · Raleigh City Farm",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://raleighcityfarm.org/volunteer/",
+      "file": "pages/fc069bd97e82.txt"
+    },
+    {
+      "id": "r-reid-wildflower-workday",
+      "city": "raleigh",
+      "title": "Wildflower garden workday · Margaret Reid Garden",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://ncwildflower.org/triangle",
+      "file": "pages/f20d7473b344.txt"
+    },
+    {
+      "id": "r-run-walk-club",
+      "city": "raleigh",
+      "title": "Run/walk club · Raleigh Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/raleigh-brewing-walk-cycle-run-trivia-fun/",
+      "file": "pages/60c96fddc5f4.txt"
+    },
+    {
+      "id": "r-screen-printing-workshop",
+      "city": "raleigh",
+      "title": "Screen printing workshop · Pullen Arts Center",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 28,
+      "url": "https://raleighnc.gov/arts/take-class-pullen-arts-center",
+      "file": "pages/5b4aebcf25e2.txt"
+    },
+    {
+      "id": "r-second-chance-pet-adoptions",
+      "city": "raleigh",
+      "title": "Adoption center volunteer · Second Chance Pet Adoptions",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.secondchancenc.org/volunteer",
+      "file": "pages/54ddcffb5f55.txt"
+    },
+    {
+      "id": "r-sensory-friendly-holiday-express",
+      "city": "raleigh",
+      "title": "Sensory-friendly Holiday Express volunteer · Pullen Park",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105",
+      "file": "pages/91da4a174ed4.txt"
+    },
+    {
+      "id": "r-set-building-rlt",
+      "city": "raleigh",
+      "title": "Set building · Raleigh Little Theatre",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://raleighlittletheatre.org/get-involved/volunteers/",
+      "file": "pages/2a74b75e7349.txt"
+    },
+    {
+      "id": "r-shepherds-table",
+      "city": "raleigh",
+      "title": "Soup kitchen shifts · Shepherd's Table",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://shepherds-table.org/volunteer/",
+      "file": "pages/efbebcc56c7d.txt"
+    },
+    {
+      "id": "r-skip-the-small-talk",
+      "city": "raleigh",
+      "title": "Skip the Small Talk · Crank Arm Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 21,
+      "url": "https://www.meetup.com/skip-the-small-talk-raleigh/",
+      "file": "pages/cb6cdec947ea.txt"
+    },
+    {
+      "id": "r-spanish-night",
+      "city": "raleigh",
+      "title": "Spanish night · The Bike Library",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt"
+    },
+    {
+      "id": "r-spca-volunteering",
+      "city": "raleigh",
+      "title": "Shelter volunteer · SPCA of Wake County",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://spcawake.org/get-involved/volunteer",
+      "file": "pages/9fe753e95443.txt"
+    },
+    {
+      "id": "r-stonewall-run-club",
+      "city": "raleigh",
+      "title": "Stonewall Run Club · Wolfe & Porter",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://stonewallraleigh.org/run-club/",
+      "file": "pages/dcc840352107.txt"
+    },
+    {
+      "id": "r-swing-dance",
+      "city": "raleigh",
+      "title": "Sunday night swing · Raleigh Elks Lodge",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.carolinadanceclub.com/",
+      "file": "pages/5d74f28d9d8f.txt"
+    },
+    {
+      "id": "r-taco-tuesday-ride",
+      "city": "raleigh",
+      "title": "Taco Tuesday bike ride · Raleigh Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.meetup.com/raleigh-brewing-walk-cycle-run-trivia-fun/",
+      "file": "pages/60c96fddc5f4.txt"
+    },
+    {
+      "id": "r-toastmasters",
+      "city": "raleigh",
+      "title": "Toastmasters - Raleigh Club",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 20,
+      "url": "https://843.toastmastersclubs.org/",
+      "file": ""
+    },
+    {
+      "id": "r-track-night",
+      "city": "raleigh",
+      "title": "Track night · Urban Run Club Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://heylo.com/invite/HJ50UTSh",
+      "file": "pages/ad7b106393f8.txt"
+    },
+    {
+      "id": "r-trail-work",
+      "city": "raleigh",
+      "title": "Trail work · Annie Louise Wilkerson Nature Preserve",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105",
+      "file": "pages/18134eb909ea.txt"
+    },
+    {
+      "id": "r-tri-sports-leagues",
+      "city": "raleigh",
+      "title": "TRI Sports co-ed social leagues",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://trisportsnc.leaguelab.com/leagues",
+      "file": "pages/43983b081a11.txt"
+    },
+    {
+      "id": "r-trivia-beer-garden",
+      "city": "raleigh",
+      "title": "Trivia · Raleigh Beer Garden",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.theraleighbeergarden.com/events",
+      "file": "pages/1d65d537b2c9.txt"
+    },
+    {
+      "id": "r-trivia-ponysaurus",
+      "city": "raleigh",
+      "title": "Trivia night · Ponysaurus Raleigh",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://ponysaurusbrewing.com/raleigh",
+      "file": "pages/cbbb45d2481a.txt"
+    },
+    {
+      "id": "r-trivia-raleigh-brewing",
+      "city": "raleigh",
+      "title": "Trivia · Raleigh Brewing",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.raleighbrewing.com/neil-street",
+      "file": "pages/888909192708.txt"
+    },
+    {
+      "id": "r-wheel-throwing-class",
+      "city": "raleigh",
+      "title": "Beginner wheel throwing · Klaystation",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://app.getoccasion.com/p/n/5cjnvvSL",
+      "file": "pages/a76776fb0635.txt"
+    },
+    {
+      "id": "r-wheel-throwing-class-2",
+      "city": "raleigh",
+      "title": "Beginner wheel throwing, Saturday · Klaystation",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://app.getoccasion.com/p/n/5cjnvvSL",
+      "file": "pages/a76776fb0635.txt"
+    },
+    {
+      "id": "r-winterfaire-volunteer",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer · Moore Square",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt"
+    },
+    {
+      "id": "r-winterfaire-volunteer-2",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Saturday · Moore Square",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt"
+    },
+    {
+      "id": "r-winterfaire-volunteer-3",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Sunday · Moore Square",
+      "deadUrls": [],
+      "flags": [],
+      "staleDays": 14,
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt"
+    }
+  ],
+  "changed": [
+    {
+      "id": "d-contra-dance",
+      "city": "durham",
+      "title": "Contra dance · Reality Ministries",
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt",
+      "diff": [
+        "- 7:30 PM19:30",
+        "- Friday, December 18, 2026",
+        "- 7:30 PM",
+        "- 11:30 PM",
+        "- Admission: Sliding scale $10 - $25",
+        "+ Helpful Information about Challenging Contras"
+      ]
+    },
+    {
+      "id": "d-contra-carrboro",
+      "city": "chapelhill",
+      "title": "Contra dance · Carrboro Century Center",
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt",
+      "diff": [
+        "- 7:30 PM19:30",
+        "- Friday, December 18, 2026",
+        "- 7:30 PM",
+        "- 11:30 PM",
+        "- Admission: Sliding scale $10 - $25",
+        "+ Helpful Information about Challenging Contras"
+      ]
+    },
+    {
+      "id": "d-contra-carrboro-2",
+      "city": "chapelhill",
+      "title": "Contra dance, Saturday · Carrboro Century Center",
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt",
+      "diff": [
+        "- 7:30 PM19:30",
+        "- Friday, December 18, 2026",
+        "- 7:30 PM",
+        "- 11:30 PM",
+        "- Admission: Sliding scale $10 - $25",
+        "+ Helpful Information about Challenging Contras"
+      ]
+    },
+    {
+      "id": "d-modern-dance-class",
+      "city": "durham",
+      "title": "Modern dance, back to basics · ADF Studios",
+      "url": "https://americandancefestival.org/adult-classes/",
+      "file": "pages/72e3f43da57c.txt",
+      "diff": [
+        "+ These classes are $18 drop-in or $160 for a 10-Class card.",
+        "+ Sundays at 5:30–6:00 pm",
+        "+ January 17–May 23",
+        "+ No class March 22–28",
+        "- These classes are $18 drop-in",
+        "+ Modern/Contemporary Dance (Intermediate/Advanced)"
+      ]
+    },
+    {
+      "id": "d-third-friday-art-walk",
+      "city": "durham",
+      "title": "Third Friday art walk · Downtown Durham",
+      "url": "https://downtowndurham.com/thirdfriday/",
+      "file": "pages/ed5d72aa163c.txt",
+      "diff": [
+        "- A MERRY AND BRIGHT HOLIDAY RECEPTION AT 5 POINTS GALLERY - Celebrating Featured Artist King Nobuyoshi Godwin - Third Friday Reception",
+        "- 3rd Friday After Dark: SOCK CULT",
+        "+ January 15, 2027 @ 9:30 pm - 12:00 am",
+        "- December 18 @ 5:00 pm - 9:00 pm",
+        "- December 18 @ 6:00 pm - 9:00 pm",
+        "- December 18 @ 6:00 pm - 8:00 pm"
+      ]
+    },
+    {
+      "id": "d-craft-night",
+      "city": "durham",
+      "title": "Community craft night · The Scrap Exchange",
+      "url": "https://www.scrapexchange.org/workshops",
+      "file": "pages/92d596eebf93.txt",
+      "diff": [
+        "+ Canceled: Craft Twine from Fabric Scraps",
+        "+ Canceled",
+        "+ Meets monthly on first Tuesdays, 3-5pm in the Design Center at The Scrap Exchange.",
+        "- Meets monthly on first Tuesdays, 3-5pm in the Design Center at The Scrap Exchange.",
+        "+ Wednesday, January 6, 2027",
+        "+ 5:00 PM"
+      ]
+    },
+    {
+      "id": "d-board-game-night",
+      "city": "durham",
+      "title": "Board game night · Moon Dog Meadery",
+      "url": "https://www.meetup.com/durham-geeks",
+      "file": "pages/1deaf897cc4b.txt",
+      "diff": [
+        "+ - Thursday Community Board Game night at Moondog Meadery | 2026-12-25T00:00:00.000Z | 2026-12-25T04:30:00.000Z | Moon Dog Meadery and Bottle Shop | EventSchedul",
+        "+ - Sunday Community Game Day at The Can Opener | 2026-12-27T17:00:00.000Z | 2026-12-27T21:00:00.000Z | The can opener | EventScheduled",
+        "+ - Weekly Game Night! | 2026-12-29T00:00:00.000Z | 2026-12-29T04:00:00.000Z | Moon Dog Meadery and Bottle Shop | EventScheduled",
+        "- - Thursday Community Board Game night at Moondog Meadery | 2026-12-18T00:00:00.000Z | 2026-12-18T04:30:00.000Z | Moon Dog Meadery and Bottle Shop | EventSchedul",
+        "- - Sunday Community Game Day at The Can Opener | 2026-12-20T17:00:00.000Z | 2026-12-20T21:00:00.000Z | The can opener | EventScheduled",
+        "- - Weekly Game Night! | 2026-12-22T00:00:00.000Z | 2026-12-22T04:00:00.000Z | Moon Dog Meadery and Bottle Shop | EventScheduled"
+      ]
+    },
+    {
+      "id": "d-book-harvest",
+      "city": "durham",
+      "title": "Book sorting · Book Harvest",
+      "url": "https://book-harvest.vomo.org/org/book-harvest",
+      "file": "pages/82f16b209edf.txt",
+      "diff": [
+        "+ Wed, Jan 6 • 10:00am",
+        "- Wed, Dec 16 + more"
+      ]
+    },
+    {
+      "id": "d-spanish-conversation",
+      "city": "durham",
+      "title": "Spanish conversation · Dulce Cafe",
+      "url": "https://www.meetup.com/durham-spanish-conversation-cafe/",
+      "file": "pages/222fb0475b3a.txt",
+      "diff": [
+        "+ We range from advanced beginners to native speakers and the conversation is always lively, fun, and interesting. This is a drop-in event and occurs weekly. We h",
+        "- We range from advanced beginners to native speakers and the conversation is always lively, fun, and interesting. This is a drop-in event and occurs weekly. We h",
+        "+ Thu, Jan 28, 2027 · 5:30 PM EST",
+        "+ Thu, Dec 17 · 5:30 PM EST",
+        "- Thu, Dec 17 · 5:30 PM EST",
+        "- Fri, Dec 4 · 5:30 PM EST"
+      ]
+    },
+    {
+      "id": "d-bike-co-op-repair-nights",
+      "city": "durham",
+      "title": "Durham Bike Co-op Thursday DIY Night",
+      "url": "https://durhambikecoop.corsizio.com/",
+      "file": "pages/c081a6ae0df3.txt",
+      "diff": [
+        "+ Tue, Dec 22, 2026, 5:00 – 6:00 PM EST",
+        "+ Monthly Meeting",
+        "+ Mon, Aug 9, 2027, 7:00 – 9:00 PM EDT",
+        "+ Sat, Aug 21, 2027, 9:00 AM – 12:00 PM EDT",
+        "- Sat, Dec 19, 2026, 9:00 AM – 12:00 PM EST",
+        "- Sat, Dec 19, 2026, 12:00 – 4:00 PM EST"
+      ]
+    },
+    {
+      "id": "d-litter-cleanup",
+      "city": "durham",
+      "title": "MLK Jr Parkway cleanup · Lowe's on Fayetteville St",
+      "url": "https://keepdurhambeautiful.squarespace.com/events",
+      "file": "pages/3d8294dd6b1d.txt",
+      "diff": [
+        "+ MLK Parkway Cleanup at S Roxboro Rd, 9-11AM",
+        "+ Community Cleanup at Holloway and N Guthrie, 9-11AM SIGNUP COMING SOON!",
+        "+ Friday, January 15",
+        "+ Invasive Plant Removal at Old Chapel Hill Rd Park, 3-5PM",
+        "+ Sunday, January 17",
+        "+ Monday, January 18"
+      ]
+    },
+    {
+      "id": "d-sewing-circle",
+      "city": "durham",
+      "title": "Sewing circle · The Scrap Exchange",
+      "url": "https://www.scrapexchange.org/workshops",
+      "file": "pages/92d596eebf93.txt",
+      "diff": [
+        "+ Canceled: Craft Twine from Fabric Scraps",
+        "+ Canceled",
+        "+ Meets monthly on first Tuesdays, 3-5pm in the Design Center at The Scrap Exchange.",
+        "+ Sewing Circle is hosted on the 1st and 3rd Wednesday of each month, come start a new project with Nicole of Ghost Kitty Designs or bring one you're already work",
+        "- Meets monthly on first Tuesdays, 3-5pm in the Design Center at The Scrap Exchange.",
+        "- Sewing Circle is hosted on the 1st and 3rd Wednesday of each month, come start a new project with Nicole of Ghost Kitty Designs or bring one you're already work"
+      ]
+    },
+    {
+      "id": "d-bird-club-meeting",
+      "city": "chapelhill",
+      "title": "Bird club meeting · NC Botanical Garden",
+      "url": "https://newhopebirdalliance.org/",
+      "file": "pages/cae372d2ce03.txt",
+      "diff": [
+        "+ Nothing from Monday, 21 December to Monday, 28 December.",
+        "- Wednesday, 16 December",
+        "- 8:00 am to 11:00 am",
+        "- Please wear long pants, socks, and sturdy shoes (ticks and chiggers may be present). Sun and bug protection are also recommended. Bring snacks and water if you ",
+        "- Saturday, 19 December",
+        "- NHBA Bird Outing"
+      ]
+    },
+    {
+      "id": "r-old-time-jam",
+      "city": "raleigh",
+      "title": "PineCone old-time jam · Riparian Provision Company",
+      "url": "https://pinecone.org/event/pinecone-old-time-jam-at-riparian-6/",
+      "file": "pages/f8f54e1b60c6.txt",
+      "diff": [
+        "+ Monday, February 22, 2027 @ 7:00 pm - 9:00 pm",
+        "- Monday, December 21 @ 7:00 pm - 9:00 pm",
+        "+ PineCone Open Bluegrass Jam",
+        "- PineCone Beginners’ Bluegrass Jam"
+      ]
+    },
+    {
+      "id": "r-beginner-bluegrass-jam",
+      "city": "raleigh",
+      "title": "PineCone beginner bluegrass jam · Harry's Guitar Shop",
+      "url": "https://pinecone.org/event/pinecone-beginners-bluegrass-jam-6/",
+      "file": "pages/215d9596a1c7.txt",
+      "diff": [
+        "+ Monday, February 22, 2027 @ 7:00 pm - 9:00 pm",
+        "- Monday, December 21 @ 7:00 pm - 9:00 pm",
+        "+ PineCone Open Bluegrass Jam",
+        "- PineCone Beginners’ Bluegrass Jam"
+      ]
+    },
+    {
+      "id": "r-open-bluegrass-jam",
+      "city": "raleigh",
+      "title": "PineCone open bluegrass jam · Raleigh Brewing",
+      "url": "https://pinecone.org/event/pinecone-open-bluegrass-jam-9/2026-11-23/",
+      "file": "pages/732cef319d31.txt",
+      "diff": [
+        "+ Monday, February 22, 2027 @ 7:00 pm - 9:00 pm",
+        "- Monday, December 21 @ 7:00 pm - 9:00 pm",
+        "+ PineCone Open Bluegrass Jam",
+        "- PineCone Beginners’ Bluegrass Jam"
+      ]
+    },
+    {
+      "id": "r-open-mic-slim-s",
+      "city": "raleigh",
+      "title": "Open mic with live band · Slim's Downtown",
+      "url": "https://slimsdivebar.com/",
+      "file": "pages/f5baa6a0f5c8.txt",
+      "diff": [
+        "+ Rae the Band Saturday, Dec 19th 5:00pm @ Slim’s!",
+        "+ Rec Ball is back at Slim’s on December 17th at 9pm",
+        "- Songwriter night at Slim’s on December 1st at 7pm",
+        "+ Indie pop punk band Spycraft is back at Slim’s wit",
+        "- Indie rock band Autopilots is performing at Slim’s"
+      ]
+    },
+    {
+      "id": "r-open-mic-rebus-works",
+      "city": "raleigh",
+      "title": "Open mic · Rebus Works",
+      "url": "https://www.rebusworks.us/calendar",
+      "file": "pages/949b4f3ae104.txt",
+      "diff": [
+        "+ THURSDAY, 12/24: 8am-2pm",
+        "+ FRIDAY, 12/25: Closed",
+        "+ THURSDAY, 12/31: 8am-2pm",
+        "+ FRIDAY, 1/1: Closed",
+        "+ WINTER BREAK: CLOSED 1/4-1/8",
+        "- WINTER BREAK: CLOSED 1/5-1/9"
+      ]
+    },
+    {
+      "id": "r-crank-arm-run-club",
+      "city": "raleigh",
+      "title": "Crank Arm Run Club · Crank Arm Brewing",
+      "url": "https://downtownraleigh.org/do/crank-arm-run-club",
+      "file": "pages/383592ce3b7d.txt",
+      "diff": [
+        "+ Tuesday, Mar 9, 2027 6:30pm",
+        "- Tuesday, Dec 15, 2026 6:30pm"
+      ]
+    },
+    {
+      "id": "r-run-walk-club",
+      "city": "raleigh",
+      "title": "Run/walk club · Raleigh Brewing",
+      "url": "https://www.meetup.com/raleigh-brewing-walk-cycle-run-trivia-fun/",
+      "file": "pages/60c96fddc5f4.txt",
+      "diff": [
+        "+ - RBC Taco Tuesday Bike/Cycle Night | 2026-12-22T23:00:00.000Z | 2026-12-23T01:00:00.000Z | 3709 Neil St | EventScheduled",
+        "+ Tue, Dec 22 · 6:00 PM EST",
+        "+ Wed, Dec 23 · 6:30 PM EST",
+        "+ Mon, Dec 21 · 6:00 PM EST",
+        "+ Sat, Dec 19 · 3:00 PM EST",
+        "- - RBC Taco Tuesday Bike/Cycle Night | 2026-12-15T23:00:00.000Z | 2026-12-16T01:00:00.000Z | 3709 Neil St | EventScheduled"
+      ]
+    },
+    {
+      "id": "r-taco-tuesday-ride",
+      "city": "raleigh",
+      "title": "Taco Tuesday bike ride · Raleigh Brewing",
+      "url": "https://www.meetup.com/raleigh-brewing-walk-cycle-run-trivia-fun/",
+      "file": "pages/60c96fddc5f4.txt",
+      "diff": [
+        "+ - RBC Taco Tuesday Bike/Cycle Night | 2026-12-22T23:00:00.000Z | 2026-12-23T01:00:00.000Z | 3709 Neil St | EventScheduled",
+        "- - RBC Taco Tuesday Bike/Cycle Night | 2026-12-15T23:00:00.000Z | 2026-12-16T01:00:00.000Z | 3709 Neil St | EventScheduled",
+        "+ Tue, Dec 22 · 6:00 PM EST",
+        "+ Wed, Dec 23 · 6:30 PM EST",
+        "+ Mon, Dec 21 · 6:00 PM EST",
+        "+ Sat, Dec 19 · 3:00 PM EST"
+      ]
+    },
+    {
+      "id": "r-pony-run",
+      "city": "raleigh",
+      "title": "Pony Run · Ponysaurus Brewing",
+      "url": "https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/fa242ff65b0e.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "r-latinos-run-raleigh",
+      "city": "raleigh",
+      "title": "Latinos Run Raleigh · Fleet Feet Ridgewood",
+      "url": "https://fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/fa242ff65b0e.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "r-climbing-meetup",
+      "city": "raleigh",
+      "title": "Climbing meetup · Triangle Rock Club (Salvage Yard)",
+      "url": "https://www.meetup.com/raleighrockclimbing/",
+      "file": "pages/aa20072adc14.txt",
+      "diff": [
+        "+ Your first meetup visit to any TRC location is $15, rental harness and rental shoes included. Come find us first and we may be able to save you the cost of your",
+        "- Your first Meetup visit to any TRC location is $15, rental harness and rental shoes included. Come find us first and we may be able to save you the cost of your",
+        "+ Fri, Jan 22, 2027 · 6:30 PM EST",
+        "+ We'll leave for dinner (optional) typically 8:45pm - venue to be chosen by the organizer and those who wish to join. Feel free to make a suggestion that can han",
+        "+ Fri, Dec 18 · 6:30 PM EST",
+        "- Fri, Dec 18 · 6:30 PM EST"
+      ]
+    },
+    {
+      "id": "r-trivia-raleigh-brewing",
+      "city": "raleigh",
+      "title": "Trivia · Raleigh Brewing",
+      "url": "https://www.raleighbrewing.com/neil-street",
+      "file": "pages/888909192708.txt",
+      "diff": [
+        "+ Thu, Dec 24",
+        "+ Dec 24, 2026, 7:00 PM – 9:00 PM",
+        "+ Sun, Jan 17",
+        "+ Jan 17, 2027, 3:00 PM – 5:00 PM",
+        "- Thu, Dec 17",
+        "- Dec 17, 2026, 7:00 PM – 9:00 PM"
+      ]
+    },
+    {
+      "id": "r-holiday-meal-packing",
+      "city": "raleigh",
+      "title": "Holiday meal packing · Christ the King Presbyterian",
+      "url": "https://www.raleighrescue.org/volunteer",
+      "file": "pages/47d40ab89f24.txt",
+      "diff": [
+        "+ Meals",
+        "+ Meal Bag Program",
+        "- Thank you to our amazing volunteers! We are getting ready foR Christmas - Come Join us!",
+        "- Christmas Meal Packing & Deivery Sign Up"
+      ]
+    },
+    {
+      "id": "r-habitat-restore",
+      "city": "raleigh",
+      "title": "ReStore shifts · Habitat for Humanity",
+      "url": "https://www.trianglerestores.org/volunteer",
+      "file": "pages/e68cc2072d1e.txt",
+      "diff": [
+        "+ All Triangle ReStore locations will be CLOSED on December 24, December 25 and January 1. Stores will be close early at 4pm on December 31. Happy holidays!"
+      ]
+    },
+    {
+      "id": "r-set-building-rlt",
+      "city": "raleigh",
+      "title": "Set building · Raleigh Little Theatre",
+      "url": "https://raleighlittletheatre.org/get-involved/volunteers/",
+      "file": "pages/2a74b75e7349.txt",
+      "diff": [
+        "+ Tickets on sale now for our next Theatre for the Very Young show - Inside Out and Backwards →"
+      ]
+    },
+    {
+      "id": "r-silent-book-club",
+      "city": "raleigh",
+      "title": "Silent Book Club · Oberlin Regional Library",
+      "url": "https://www.wake.gov/events/silent-book-club-oberlin-regional-library-19",
+      "file": "pages/ccb497608632.txt",
+      "diff": [
+        "+ Canceled: English Conversation Group",
+        "+ Tuesday, December 22, 2026",
+        "+ 12:00 pm - 2:00 pm",
+        "+ 4:45 pm - 6:00 pm",
+        "+ 6:00 pm - 7:00 pm",
+        "- Wednesday, December 16, 2026"
+      ]
+    },
+    {
+      "id": "r-tri-sports-leagues",
+      "city": "raleigh",
+      "title": "TRI Sports co-ed social leagues",
+      "url": "https://trisportsnc.leaguelab.com/leagues",
+      "file": "pages/43983b081a11.txt",
+      "diff": [
+        "+ 🍺 Drink at Tap Yard provided by TRI SPORTS every week of league play (rules apply)",
+        "- 🍺 Drink at Tap Yard provided by TRI SPORTS every week of league play (rules apply)",
+        "+ ($1,120.00 after 12/30)",
+        "+ $91.00",
+        "+ $103.00 after 12/30",
+        "+ ($849.00 after 1/10)"
+      ]
+    },
+    {
+      "id": "d-d-and-d-night",
+      "city": "durham",
+      "title": "D&D Adventurers League · Atomic Empire",
+      "url": "https://www.atomicempire.com/Store/Event/313",
+      "file": "pages/2253d5570610.txt",
+      "diff": [
+        "- 12/17/26 - D&D Adventurer's League Single Session",
+        "- December 3:",
+        "- December 17:",
+        "- Dungeons & Dragons Adventurer's League: December"
+      ]
+    },
+    {
+      "id": "d-friday-night-magic",
+      "city": "durham",
+      "title": "Friday Night Magic · Atomic Empire",
+      "url": "https://www.atomicempire.com/Events",
+      "file": "pages/ffd4a60b7d2b.txt",
+      "diff": [
+        "+ Riftbound: Legacy Prerelease Tournament [Friday]",
+        "- Friday, December 18th",
+        "- Riftbound: Legacy Prerelease Tournament [Friday]",
+        "+ SWU Weekly Play - Playtest Premier",
+        "+ Pokémon TCG: Flowing Fists Prerelease Tournament [10:30AM]",
+        "+ (through Sunday, March 28th)"
+      ]
+    },
+    {
+      "id": "d-eno-river-singers",
+      "city": "durham",
+      "title": "Eno River Singers (community chorus, no audition)",
+      "url": "https://www.eruuf.org/calendar/calendar-view/print/16439-eno-river-singers-rehearsal.html",
+      "file": "pages/e53367844b6a.txt",
+      "diff": [
+        "+ 6:00 pm – Soup Supper – Fellowship Hall",
+        "+ Thursday, Christmas Eve – December 24, 2026: 5:00 pm Holiday Pageant; 7:00 pm Candlelight Christmas Eve Service",
+        "+ 5:00 pm – Holiday Pageant",
+        "+ 7:00 pm – Candlelight Service",
+        "- Saturday, Saturday, December 19, 2026: Saturday Evening (in person only) 5:00pm"
+      ]
+    },
+    {
+      "id": "d-mettlesome-improv-101",
+      "city": "durham",
+      "title": "Mettlesome Improv 101",
+      "url": "https://www.thisismettlesome.com/lab",
+      "file": "pages/c204fc769490.txt",
+      "diff": [
+        "+ [SOLD OUT] Improv 101: Intro to Improv [WEDNESDAYS]",
+        "+ [SOLD OUT] Sketch 201: The Writers' Room",
+        "- Improv 101: Intro to Improv [WEDNESDAYS]"
+      ]
+    },
+    {
+      "id": "r-french-language-exchange",
+      "city": "raleigh",
+      "title": "French Speed Language Exchange (French/English)",
+      "url": "https://www.meetup.com/french-speed-language-exchange/",
+      "file": "pages/88be111955f5.txt",
+      "diff": [
+        "+ Wed, Dec 16 · 7:00 PM EST",
+        "- Wed, Dec 16 · 7:00 PM EST",
+        "- Wed, Dec 2 · 7:00 PM EST",
+        "+ RALEIGH French Speed Language Exchange At Wolfe and Porter",
+        "+ Wolfe and Porter, 905 West Morgan Street, Raleigh, NC, US",
+        "- - RALEIGH French Speed Language Exchange At Wolfe and Porter | 2026-12-17T00:00:00.000Z | 2026-12-17T02:00:00.000Z | Wolfe and Porter | EventScheduled"
+      ]
+    },
+    {
+      "id": "d-make-your-own-linocut-stamp",
+      "city": "durham",
+      "title": "Linocut stamp making · The Scrap Exchange",
+      "url": "https://thescrapexchange.as.me/Stamp",
+      "file": "pages/f2d450e65454.txt",
+      "diff": [
+        "- (19Dec2026, 11am-1pm) Workshop: Make Your Own Linocut Stamp - Holiday Edition! with TSE Workshops",
+        "- Saturday, December 19th, 2026",
+        "- 11:00 AM",
+        "- 2 hours @ $35.00",
+        "- Did you learn about blockprinting in middle or high school? Did you want to practice more? This is the class for you! This is an introductory class to blockprin"
+      ]
+    },
+    {
+      "id": "d-sips-and-scribbles-adult-jour",
+      "city": "durham",
+      "title": "Adult journaling party · The Scrap Exchange",
+      "url": "https://thescrapexchange.as.me/Party",
+      "file": "pages/12f9fbc83a20.txt",
+      "diff": [
+        "- (19Dec2026, 2-4pm) Workshop: Sips and Scribbles: Adult Journaling Party! with TSE Workshops",
+        "- Saturday, December 19th, 2026",
+        "- 2:00 PM",
+        "- 2 hours @ $30.00",
+        "- Welcome to adult crafting! During this workshop you’ll have the opportunity to craft in community with access to all crafting supplies to junk journal, scrapboo"
+      ]
+    },
+    {
+      "id": "r-java-jog-sunday-run",
+      "city": "raleigh",
+      "title": "Java Jog Sunday run · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ TBL Closing Early at 1pm 12/26",
+        "+ The Bike Library will be closing early at 1pm",
+        "+ TBL Closing Early at 1pm 12/31",
+        "+ TBL Closed for New Years Day 1/1",
+        "+ The Bike Library will be closed New Years Day 1/1",
+        "+ Sunday, December 20, 2026"
+      ]
+    },
+    {
+      "id": "r-bike-library-open-mic",
+      "city": "raleigh",
+      "title": "Open mic · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ The Bike Library will be closing early at 1pm",
+        "+ The Bike Library will be closed New Years Day 1/1",
+        "+ The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. ",
+        "+ Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. "
+      ]
+    },
+    {
+      "id": "r-spanish-night",
+      "city": "raleigh",
+      "title": "Spanish night · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ The Bike Library will be closing early at 1pm",
+        "+ The Bike Library will be closed New Years Day 1/1",
+        "+ The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. ",
+        "+ Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. "
+      ]
+    },
+    {
+      "id": "r-espresso-express-ride",
+      "city": "raleigh",
+      "title": "Espresso Express morning ride · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ The Bike Library will be closing early at 1pm",
+        "+ The Bike Library will be closed New Years Day 1/1",
+        "+ The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. ",
+        "+ Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. "
+      ]
+    },
+    {
+      "id": "r-craft-night",
+      "city": "raleigh",
+      "title": "Craft night · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ The Bike Library will be closing early at 1pm",
+        "+ The Bike Library will be closed New Years Day 1/1",
+        "+ The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. ",
+        "+ Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- Join us every third Friday of the month for an evening of creativity and community at The Bike Library’s Open Mic Night! Whether you’re a musician, poet, storyt",
+        "- The Java Jog is a casual run starting and ending at The Bike Library Storefront. Meet Josh Grassel at The Bike Library Cafe at 9:00am, run takes off at 9:05am. "
+      ]
+    },
+    {
+      "id": "r-fpc-pickleball",
+      "city": "raleigh",
+      "title": "Pickleball · First Presbyterian Church",
+      "url": "https://fpcraleigh.org/events/",
+      "file": "pages/9763bcb3da6d.txt",
+      "diff": [
+        "+ Looking for a fun way you move, laugh, and connect? Our church has a pickleball group, and we want you to be a part of the fun! Join us on Monday and Wednesday ",
+        "- Looking for a fun way you move, laugh, and connect? Our church has a pickleball group, and we want you to be a part of the fun! Join us on Monday and Wednesday ",
+        "- You are invited to join this year’s Congregational Christmas Caroling on December 20th from 4:00-5:30 pm. Participants will be organized into groups who will vi",
+        "+ 1:00 pm - 3:00 pm",
+        "+ 4:00 pm - 5:00 pm",
+        "+ The Chancel Choir sings for the 11:00 a.m. service each Sunday and joins with orchestra or brass ensembles for major services throughout the year. Rehearsals ar"
+      ]
+    },
+    {
+      "id": "r-note-in-the-pocket-raleigh",
+      "city": "raleigh",
+      "title": "Clothing sorting · Note in the Pocket Raleigh",
+      "url": "https://noteinthepocket.org/volunteer/",
+      "file": "pages/5b5d861a0f76.txt",
+      "diff": [
+        "+ Both Volunteer Centers will be closed December 24–27. Happy Holidays!",
+        "- Prep Clothing Donations in Raleigh- Saturday",
+        "+ Create Mini-Wardrobes in Raleigh- SATURDAY"
+      ]
+    },
+    {
+      "id": "d-note-in-the-pocket-durham",
+      "city": "durham",
+      "title": "Clothing sorting · Note in the Pocket Durham",
+      "url": "https://noteinthepocket.org/volunteer/",
+      "file": "pages/5b5d861a0f76.txt",
+      "diff": [
+        "+ Both Volunteer Centers will be closed December 24–27. Happy Holidays!"
+      ]
+    },
+    {
+      "id": "r-raleigh-city-farm",
+      "city": "raleigh",
+      "title": "Farm workdays · Raleigh City Farm",
+      "url": "https://raleighcityfarm.org/volunteer/",
+      "file": "pages/fc069bd97e82.txt",
+      "diff": [
+        "- First Saturday",
+        "- Pay-What-You-Can Farmstand"
+      ]
+    },
+    {
+      "id": "r-folky-friday-song-circle",
+      "city": "raleigh",
+      "title": "Folky Friday song circle · UU Fellowship of Raleigh",
+      "url": "https://uufr.org/connect/music-at-uufr/",
+      "file": "pages/dab9d5aa4b49.txt",
+      "diff": [
+        "+ Tonight, December 21st at 7 p.m. Gather as our ancestors have since time immemorial to rest in the dark of the longest night and celebrate the return of the sun",
+        "+ The Sunday after Christmas at 10 am we’ll host three low-key, non-traditional worship experiences. You get to choose what will feed your spirit! You might join ",
+        "+ Folky Friday",
+        "+ Join Us at 10 a.m. This Sunday In Person",
+        "+ Sunday, December 27th at 10 a.m., “Choose Your Own Adventure”",
+        "+ (This page will be updated by December 30th for the following Sunday’s service.)"
+      ]
+    },
+    {
+      "id": "r-coffee-house-open-mic",
+      "city": "raleigh",
+      "title": "Coffee House open mic · UU Fellowship of Raleigh",
+      "url": "https://uufr.org/connect/music-at-uufr/",
+      "file": "pages/dab9d5aa4b49.txt",
+      "diff": [
+        "+ Wednesday Night Dinner",
+        "+ December 23, 2026",
+        "+ 6:00 pm - 7:00 pm",
+        "+ 7:00 pm - 8:50 pm",
+        "+ December 24, 2026",
+        "+ 5:00 pm"
+      ]
+    },
+    {
+      "id": "r-friday-game-night-quest",
+      "city": "raleigh",
+      "title": "Friday game night · Quest (Garner)",
+      "url": "https://www.meetup.com/game-nights-at-quest/",
+      "file": "pages/3a32c83cfca0.txt",
+      "diff": [
+        "+ SPECIAL EVENT: All Day Game Day! On Saturday, January 2nd we’ll be playing games from 9 AM - 10 PM. Show up anytime and we’ll have a game table ready for you. W",
+        "- - Friday Game Night! | 2026-12-18T23:00:00.000Z | 2026-12-19T04:59:00.000Z | 5120 Raynor Rd | EventScheduled",
+        "- Show up anytime after 6PM and we’ll find a game and a table for you. And don’t worry if you don’t recognize some of the games, we have plenty of games teachers ",
+        "- Friday Game Night!",
+        "+ Sat, Jan 2, 2027 · 9:00 AM EST",
+        "- Fri, Oct 30 · 6:00 PM EDT"
+      ]
+    },
+    {
+      "id": "r-food-bank-sort-3",
+      "city": "raleigh",
+      "title": "Food Bank sort, Friday afternoon · Raleigh branch",
+      "url": "https://foodbankcenc.org/locations/raleigh/",
+      "file": "pages/ddd8354172de.txt",
+      "diff": [
+        "+ Waitlist",
+        "+ Click the icon next to a slot to join the waitlist for that slot.",
+        "+ Fri, Jan 22, 2027 - 9:00 AM to 11:30 AM (EST)",
+        "+ Fri, Jan 22, 2027 - 1:00 PM to 3:30 PM (EST)",
+        "+ Fri, Feb 19, 2027 - 1:00 PM to 3:30 PM (EST)",
+        "- Tue, Dec 15, 2026 - 1:00 PM to 3:30 PM (EST)"
+      ]
+    },
+    {
+      "id": "r-clothing-prep-shift",
+      "city": "raleigh",
+      "title": "Clothing prep, Friday afternoon · Note in the Pocket",
+      "url": "https://volunteer.noteinthepocket.org/need/detail/?need_id=637509",
+      "file": "pages/654088b406fa.txt",
+      "diff": [
+        "+ Both Volunteer Centers will be closed December 24–27. Happy Holidays!",
+        "+ Wed Dec 23, 2026 @ 1:00pm",
+        "+ to 4:00pm",
+        "- Wed Dec 16, 2026 @ 1:00pm",
+        "- to 4:00pm",
+        "- Thu Dec 17, 2026 @ 1:00pm"
+      ]
+    },
+    {
+      "id": "r-holiday-express-volunteer",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer · Pullen Park",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "file": "pages/2939cc68e6fa.txt",
+      "diff": [
+        "- Canceled",
+        "- Waitlist",
+        "- Click the icon next to a slot to join the waitlist for that slot.",
+        "+ Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00 PM1:30 PM2:00 PM2:30 PM3:00 PM3:30 PM4:00 PM4:30 PM5:00 P",
+        "+ Any DaySundayMondayTuesdayWednesdayThursdayFridaySaturday Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00",
+        "+ Mon, Jan 18, 2027 - 10:00 AM to 12:00 PM"
+      ]
+    },
+    {
+      "id": "r-winterfaire-volunteer",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer · Moore Square",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-bird-walk",
+      "city": "raleigh",
+      "title": "Bird walk with Wake Audubon · NC Museum of Art park",
+      "url": "https://www.meetup.com/wake-audubon-meetup/events/",
+      "file": "pages/b1b1df15fc5f.txt",
+      "diff": [
+        "+ Waitlist",
+        "+ Wake Audubon Monthly Meeting: Going Home to a Place You've Never Been: The Mysterious Migration of the Monarch Butterfly",
+        "+ Feb 12 Landfill Tour for Birders (#3 of 3) - REGISTER OFF MEETUP",
+        "+ Join Wake Audubon for a Bird Outing at Bass Lake and Sugg Farm on SUNDAY, DECEMBER 20, 2026, at 8:15.",
+        "+ Description: The galleries will be closed Dec. 24–25 and Jan. 1 in observance of the holidays. NCMA Café will follow Museum hours, and the Park will remain open",
+        "+ The galleries will be closed Dec. 24–25 and Jan. 1 in observance of the holidays. NCMA Café will follow Museum hours, and the Park will remain open daily from d"
+      ]
+    },
+    {
+      "id": "r-potluck-and-games",
+      "city": "raleigh",
+      "title": "Potluck, games & song swap · UU Fellowship of Raleigh",
+      "url": "https://uufr.org/connect/saturday-socials/",
+      "file": "pages/0b31df20dab2.txt",
+      "diff": [
+        "+ Description: Monthly Saturday Night Potluck and Community Gathering Jan 9, Mar 13, Apr 10, May 8Every month we invite everyone to gather together on a Saturday ",
+        "+ New Year Potluck @ 5:30 p.m. in Founders Hall",
+        "- Description: Monthly Saturday Night Potluck and Community Gathering Dec 5, Jan 9, Mar 13, Apr 10, May 8Every month we invite everyone to gather together on a Sa",
+        "- Potluck @ 5:30 p.m. in Founders Hall",
+        "+ Jan 9, Mar 13, Apr 10, May 8",
+        "- Dec 5, Jan 9, Mar 13, Apr 10, May 8"
+      ]
+    },
+    {
+      "id": "r-holiday-express-volunteer-2",
+      "city": "raleigh",
+      "title": "Holiday Express volunteer, weekend · Pullen Park",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&org_id=0105",
+      "file": "pages/2939cc68e6fa.txt",
+      "diff": [
+        "- Canceled",
+        "- Waitlist",
+        "- Click the icon next to a slot to join the waitlist for that slot.",
+        "+ Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00 PM1:30 PM2:00 PM2:30 PM3:00 PM3:30 PM4:00 PM4:30 PM5:00 P",
+        "+ Any DaySundayMondayTuesdayWednesdayThursdayFridaySaturday Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00",
+        "+ Mon, Jan 18, 2027 - 10:00 AM to 12:00 PM"
+      ]
+    },
+    {
+      "id": "r-sensory-friendly-holiday-express",
+      "city": "raleigh",
+      "title": "Sensory-friendly Holiday Express volunteer · Pullen Park",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3355&org_id=0105",
+      "file": "pages/91da4a174ed4.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-invasive-plant-removal",
+      "city": "raleigh",
+      "title": "Invasive plant removal · Fallon Park",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3374&org_id=0105",
+      "file": "pages/35b97b384f83.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-holiday-open-house",
+      "city": "raleigh",
+      "title": "Holiday Open House volunteer · Mordecai Historic Park",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3395&org_id=0105",
+      "file": "pages/65a5acece070.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-winterfaire-volunteer-2",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Saturday · Moore Square",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-trail-work",
+      "city": "raleigh",
+      "title": "Trail work · Annie Louise Wilkerson Nature Preserve",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3325&org_id=0105",
+      "file": "pages/18134eb909ea.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Sat, Jan 23, 2027 - 1:30 PM to 3:00 PM",
+        "- Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00 PM1:30 PM2:00 PM2:30 PM3:00 PM3:30 PM4:00 PM4:30 PM5:00 P",
+        "- Any DaySundayMondayTuesdayWednesdayThursdayFridaySaturday Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00",
+        "- The selected opportunity is no longer available for registration.",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)"
+      ]
+    },
+    {
+      "id": "r-winterfaire-volunteer-3",
+      "city": "raleigh",
+      "title": "Winterfaire volunteer, Sunday · Moore Square",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3397&org_id=0105",
+      "file": "pages/b5b7297a5aa9.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Jan 13 - Jan 16, 2027 (Multiple Shifts Available)",
+        "+ Sat, Jan 23, 2027 - 01:30 PM to 03:00 PM",
+        "+ Feb 17 - Feb 20, 2027 (Multiple Shifts Available)",
+        "- Dec 16 - Dec 21, 2026 (Multiple Shifts Available)",
+        "- Sat, Dec 19, 2026 - 1:30 PM to 3:15 PM"
+      ]
+    },
+    {
+      "id": "r-holiday-party-volunteer",
+      "city": "raleigh",
+      "title": "Holiday party volunteer · Worthdale Community Center",
+      "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3373&org_id=0105",
+      "file": "pages/2181170982a3.txt",
+      "diff": [
+        "- Waitlist",
+        "+ Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00 PM1:30 PM2:00 PM2:30 PM3:00 PM3:30 PM4:00 PM4:30 PM5:00 P",
+        "+ Any DaySundayMondayTuesdayWednesdayThursdayFridaySaturday Any Time7:00 AM7:30 AM8:00 AM8:30 AM9:00 AM9:30 AM10:00 AM10:30 AM11:00 AM11:30 AM12:00 PM12:30 PM1:00",
+        "+ The selected opportunity is no longer available for registration.",
+        "+ Mon, Jan 18, 2027 - 10:00 AM to 12:00 PM",
+        "+ Wed, Jan 20, 2027 - 9:00 AM to 12:00 PM"
+      ]
+    },
+    {
+      "id": "r-cafe-shift",
+      "city": "raleigh",
+      "title": "Pay-what-you-can cafe shift · A Place at the Table",
+      "url": "https://volunteer.activategood.org/timeslots/MmelKFTo6h",
+      "file": "pages/c46a6c363af5.txt",
+      "diff": [
+        "- 1 time slot selected (1 waitlist)|Clear selection",
+        "- Join waitlist",
+        "+ Dec 22, 2026 – Jan 31, 2027 · 71 times",
+        "+ Tue, Dec 22, 20262 times",
+        "+ 8:00AM–11:00AM (3 hours)2 Available Spots",
+        "+ 11:00AM–2:00PM (3 hours)1 Available Spot"
+      ]
+    },
+    {
+      "id": "d-sunday-salsa-social",
+      "city": "durham",
+      "title": "Sunday salsa social · TDS Space",
+      "url": "https://www.meetup.com/salsaforu/",
+      "file": "pages/1fd710bd3e32.txt",
+      "diff": [
+        "+ Back Studio Stomp – Lindy and Balboa Swing Dance Canceled!",
+        "+ Cancelled! In the Mood WCS Tuesday Triples",
+        "+ Sunday Salsa Social",
+        "- - Sunday Salsa Social | 2026-12-20T23:30:00.000Z | 2026-12-21T02:30:00.000Z | TDS Space | EventScheduled",
+        "- Sunday Salsa Social",
+        "- First Sunday - DJ Abuelo Salsero, Jack Wolf"
+      ]
+    },
+    {
+      "id": "c-waltz-sunday",
+      "city": "chapelhill",
+      "title": "Waltz Sunday · United Church of Chapel Hill",
+      "url": "https://www.tcdancers.org/new-events",
+      "file": "pages/6e0561040db5.txt",
+      "diff": [
+        "+ Admission: Sliding $10-$20",
+        "+ Sponsored by First Saturday Contra",
+        "+ 7:30 PM19:30",
+        "+ Second Friday Contra",
+        "+ Friday, September 10, 2027",
+        "- 7:30 PM19:30"
+      ]
+    },
+    {
+      "id": "d-english-country-dance",
+      "city": "durham",
+      "title": "English country dance · Reality Center",
+      "url": "https://sunassembly.org/",
+      "file": "pages/3e9fbb60051e.txt",
+      "diff": [
+        "- Reality Center"
+      ]
+    },
+    {
+      "id": "d-run-club-trc",
+      "city": "durham",
+      "title": "Run club · Triangle Rock Club Durham",
+      "url": "https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run",
+      "file": "pages/c73884ff8803.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "c-carrboro-run-club",
+      "city": "chapelhill",
+      "title": "Carrboro Run Club · Dingo Dog Brewing",
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt",
+      "diff": [
+        "+ Join the intrepid runners of the Carrboro Run Club on their weekly trek through Carrboro and reward yourself with a pint of something tasty. More information: h",
+        "+ 6:33 PM18:33",
+        "+ Tuesday, December 22, 2026",
+        "+ 6:33 PM",
+        "+ 7:33 PM",
+        "+ 7:00 PM19:00"
+      ]
+    },
+    {
+      "id": "d-glass-jog-run-club",
+      "city": "durham",
+      "title": "Glass Jog Run Club · Glass Jug Beer Lab",
+      "url": "https://www.glass-jug.com/events",
+      "file": "pages/9740703ec06d.txt",
+      "diff": [
+        "+ Mystery Beer Thursdays",
+        "+ Run, jog, or walk with The Glass Jog Run Club on Tuesdays this Winter!",
+        "- Run, jog, or walk with The Glass Jog Run Club on Tuesdays this Winter!",
+        "- Mystery Beer Thursdays",
+        "- Durham, RTP, Weekly Specials",
+        "+ 11:00 AM11:00"
+      ]
+    },
+    {
+      "id": "d-latinos-and-latinas-run",
+      "city": "durham",
+      "title": "Latinos & Latinas Run Club · Glass Jug Downtown",
+      "url": "https://www.glass-jug.com/events",
+      "file": "pages/9740703ec06d.txt",
+      "diff": [
+        "+ Run, jog, or walk with The Glass Jog Run Club on Tuesdays this Winter!",
+        "- Run, jog, or walk with The Glass Jog Run Club on Tuesdays this Winter!",
+        "+ 11:00 AM11:00",
+        "+ Mystery Beer Thursdays",
+        "+ Thursday, December 31, 2026",
+        "+ 11:00 AM"
+      ]
+    },
+    {
+      "id": "c-run-club-steel-string",
+      "city": "chapelhill",
+      "title": "Run club · Steel String Brewery",
+      "url": "https://steelstringbrewery.com/calendar/",
+      "file": "pages/b0452c20538c.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "d-brunch-run",
+      "city": "durham",
+      "title": "bRUNch run · Fleet Feet Durham 9th Street",
+      "url": "https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run",
+      "file": "pages/c73884ff8803.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "c-speed-hike",
+      "city": "chapelhill",
+      "title": "Speed hike · Johnston Mill Preserve",
+      "url": "https://triangleland.org/event/speed-hike-at-johnston-mill-8",
+      "file": "pages/69e577187a53.txt",
+      "diff": [
+        "- - Trail Talks with TLC: Brumley South | 2026-12-18 09:00:00 | Brumley South- University Station Entrance | https://triangleland.org/event/trail-talks-with-tlc-b",
+        "+ - Winter Tree Walk &#038; Talk | 2027-01-09 13:00:00 | Bluestem Conservation Cemetery | https://triangleland.org/event/winter-tree-id-ramble-2"
+      ]
+    },
+    {
+      "id": "r-go-club",
+      "city": "raleigh",
+      "title": "Go club · Side Quest Game Lounge",
+      "url": "https://www.trianglegoclub.org/games.htm",
+      "file": "pages/de52e303b280.txt",
+      "diff": [
+        "+ We will not be meeting at Barnes & Noble on Christmas Day, 12/25/26.",
+        "+ Last update December 18, 2026",
+        "- Last update May 10, 2026"
+      ]
+    },
+    {
+      "id": "r-poetry-open-mic",
+      "city": "raleigh",
+      "title": "Poetry open mic · Tap Yard",
+      "url": "https://www.meetup.com/living-poetry/events/",
+      "file": "pages/fb451cba627c.txt",
+      "diff": [
+        "+ Having a lazy breakfast at Panera, enjoying a break before or after the errands while chatting and reading poetry is my kind of Saturday morning. When it's warm",
+        "+ CARY ON poetry open-mic meets every 2ND Wednesday. All poets, poetry lovers, poems and topics are welcome. Please bring a friend, relative, or even a stranger!",
+        "+ After you RSVP, send one poem to the organizer via email by the end of the Sunday before the workshop. Submit your poem in a common format like Microsoft Word o",
+        "- Freshly Brewed Poems Third Wednesday Open Mic",
+        "- Poetry Open Mic Every Third Wednesday of the month at Tap Yard in Raleigh. Bring your poems, spoken word, prose or read some of your favorite poet's works. We a",
+        "- After you RSVP, send one poem to the organizer via email by the end of the Sunday before the workshop. Submit your poem in a common format like Microsoft Word o"
+      ]
+    },
+    {
+      "id": "r-drop-in-improv",
+      "city": "raleigh",
+      "title": "Drop-in improv class · Leela Improv Theatre",
+      "url": "https://leela-nc.com/drop-in/",
+      "file": "pages/ca691404d847.txt",
+      "diff": [
+        "+ Description: Feel Happier in Just 2 Hours Discover Raleigh’s Most Joyful Drop-In Improv Class Thursdays | 7:00–9:00pm | Just $25 | Adults Only (18+) Come play, ",
+        "- Description: Feel Happier in Just 2 Hours Discover Raleigh’s Most Joyful Drop-In Improv Class Thursdays | 7:00–9:00pm | Just $20 | Adults Only (18+) Come play, ",
+        "+ Thursdays | 7:00–9:00pm | Just $25 | Adults Only (18+)",
+        "+ Tuition: $25 (online registration required – link above)",
+        "- Thursdays | 7:00–9:00pm | Just $20 | Adults Only (18+)",
+        "- Tuition: $20 (online registration required – link above)"
+      ]
+    },
+    {
+      "id": "r-track-night",
+      "city": "raleigh",
+      "title": "Track night · Urban Run Club Raleigh",
+      "url": "https://heylo.com/invite/HJ50UTSh",
+      "file": "pages/ad7b106393f8.txt",
+      "diff": [
+        "- Thu, Dec 17, 11:30 PM",
+        "- Sat, Dec 19, 5:00 PM",
+        "- Sun, Dec 20, 1:00 AM",
+        "- Mindful Flow: Soulful Sunday at Rooted Yoga",
+        "- Sun, Dec 20, 4:00 PM"
+      ]
+    },
+    {
+      "id": "r-nacho-average-run",
+      "city": "raleigh",
+      "title": "Nacho Average Run Club · Taco Bamba",
+      "url": "https://www.fleetfeet.com/s/raleigh/events/pub-runs-run-clubs",
+      "file": "pages/be63515ce991.txt",
+      "diff": [
+        "+ 12/22",
+        "+ 12/23",
+        "- 12/15",
+        "- 12/16"
+      ]
+    },
+    {
+      "id": "c-go-night-lanza-s",
+      "city": "chapelhill",
+      "title": "Go games · Lanza's Cafe",
+      "url": "https://trianglegoclub.org/games.htm",
+      "file": "pages/7063decf7cde.txt",
+      "diff": [
+        "+ We will not be meeting at Barnes & Noble on Christmas Day, 12/25/26.",
+        "+ Last update December 18, 2026",
+        "- Last update May 10, 2026"
+      ]
+    },
+    {
+      "id": "c-speed-jigsaw-puzzling",
+      "city": "chapelhill",
+      "title": "Speed jigsaw puzzling · Steel String Brewery Taproom",
+      "url": "https://steelstringbrewery.com/events/speed-jigsaw-puzzling/",
+      "file": "pages/51d0894dddd2.txt",
+      "diff": [
+        "+ December 17th, 2026 *SOLD OUT*",
+        "+ 21jan7:00 pm8:30 pmSpeed Jigsaw PuzzlingA fast-paced, team-based puzzle race!",
+        "- 17dec7:00 pm8:30 pmSpeed Jigsaw Puzzling",
+        "+ January 21, 2027 7:00 pm - 8:30 pm(GMT-05:00)",
+        "- This is a repeating eventJanuary 21, 2027 7:00 pm",
+        "- December 17, 2026"
+      ]
+    },
+    {
+      "id": "c-folk-dance-seymour",
+      "city": "chapelhill",
+      "title": "Daytime folk dancing · Seymour Center",
+      "url": "https://sites.google.com/view/seymourfolkdance/home",
+      "file": "pages/1edceaf83c4e.txt",
+      "diff": [
+        "+ Fri, Jan 8th 11 am-1 pm at Seymour; and",
+        "+ Sat, Jan 2nd, 1:30-3:30 at 519 C.;",
+        "+ Sat, Jan 9th, 1:30-3:30 pm at 519 C.",
+        "+ FRIDAY WINTER IFD",
+        "+ DATES: Jan. 8, 15, 22, 29,",
+        "+ Feb 12, 19, 26"
+      ]
+    },
+    {
+      "id": "r-ballroom-social-elks",
+      "city": "raleigh",
+      "title": "Afternoon ballroom social · Raleigh Elks Lodge",
+      "url": "https://www.carolinadanceclub.com/",
+      "file": "pages/5d74f28d9d8f.txt",
+      "diff": [
+        "+ - Sunday Evening Swing Dance and Afternoon Holiday Workshops | 2026-12-27T20:00:00.000Z | 2026-12-28T03:15:00.000Z | Raleigh Elks Lodge no.735 | EventScheduled",
+        "+ Sunday Evening Swing Dance and Afternoon Holiday Workshops",
+        "+ SUNDAY AFTERNOON HOLIDAY WORKSOPS AND EVENING SWING DANCING. We have picked three popular dance styles that will come in handy during your holiday party travels",
+        "+ BOOT CAMP BANKROLL: When you take all three afternoon workshops, you can get the evening swing dance at 6 pm for just $5.00 extra.",
+        "- No Swing Dance at the Raleigh Elks Lodge today - DECEMBER 20th, we are on holiday break. See you back on Sunday, December 27th for dancing!",
+        "- Sunday Afternoon Country and Evening Holiday Swing Dance"
+      ]
+    },
+    {
+      "id": "r-country-dance-elks",
+      "city": "raleigh",
+      "title": "Afternoon country dance · Raleigh Elks Lodge",
+      "url": "https://www.carolinadanceclub.com/",
+      "file": "pages/5d74f28d9d8f.txt",
+      "diff": [
+        "+ - Sunday Evening Swing Dance and Afternoon Holiday Workshops | 2026-12-27T20:00:00.000Z | 2026-12-28T03:15:00.000Z | Raleigh Elks Lodge no.735 | EventScheduled",
+        "+ Sunday Evening Swing Dance and Afternoon Holiday Workshops",
+        "+ SUNDAY AFTERNOON HOLIDAY WORKSOPS AND EVENING SWING DANCING. We have picked three popular dance styles that will come in handy during your holiday party travels",
+        "+ 3 pm - DANCING TO SLOW MUSIC: Learn to dance to slow music. Perfect for the individual who is challenged by slow music, but wants to get out on the dance floor ",
+        "+ 4 pm - BACHATA Basic core turns and technique for leaders and followers in this fun, popular Latin dance style.",
+        "+ 5 pm - NIGHT CLUB TWO STEP - A smooth an elegant dance style that you can use to many modern pop songs."
+      ]
+    },
+    {
+      "id": "r-knit-and-crochet-garner",
+      "city": "raleigh",
+      "title": "Knitting & crochet club · Southeast Regional Library",
+      "url": "https://www.wake.gov/events/garner-knitting-crochet-club-southeast-regional-library-9",
+      "file": "pages/24483e9afcb1.txt",
+      "diff": [
+        "+ Canceled: English Conversation Group",
+        "+ Tuesday, December 22, 2026",
+        "+ 12:00 pm - 2:00 pm",
+        "+ 4:45 pm - 6:00 pm",
+        "+ 6:00 pm - 7:00 pm",
+        "+ Sunday, January 10, 2027"
+      ]
+    },
+    {
+      "id": "r-trivia-ponysaurus",
+      "city": "raleigh",
+      "title": "Trivia night · Ponysaurus Raleigh",
+      "url": "https://ponysaurusbrewing.com/raleigh",
+      "file": "pages/cbbb45d2481a.txt",
+      "diff": [
+        "+ Trivia Night Mondays",
+        "+ Show off your smarty pants at our weekly Trivia Night every Monday at 7pm! We’ll test your knowledge of the useless information you learned watching Jeopardy, b",
+        "- Trivia Night Mondays",
+        "- Show off your smarty pants at our weekly Trivia Night every Monday at 7pm! We’ll test your knowledge of the useless information you learned watching Jeopardy, b",
+        "+ Monday, December 28, 2026",
+        "+ Monday, January 4, 2027"
+      ]
+    },
+    {
+      "id": "d-trivia-ponysaurus",
+      "city": "durham",
+      "title": "Trivia · Ponysaurus Brewing",
+      "url": "https://ponysaurusbrewing.com/events",
+      "file": "pages/cf4d6c0fb857.txt",
+      "diff": [
+        "+ Trivia Night Mondays",
+        "+ Show off your smarty pants at our weekly Trivia Night every Monday at 6:30pm! We’ll test your knowledge of the useless information you learned watching Jeopardy",
+        "+ Beer and running, a pairing as old as time! Join the good people of Fleet Feet here at Ponysaurus every Thursday for a 3-mile route or 5-mile route. Expect a go",
+        "+ Arrive at Ponysaurus at 6:15pm to check-in, Announcements and run at 6:30pm. The run is free and all levels/speeds are welcome. Save time and complete your free",
+        "- 🎶 6:30–8pm: Survivor Themed Trivia",
+        "- Pony Run is free to join and all paces are welcome. The run begins at 6:15 in the beer garden and finishes under the lights of Ponysaurus Wonderland!"
+      ]
+    },
+    {
+      "id": "d-trivia-dssolvr",
+      "city": "durham",
+      "title": "Trivia · DSSOLVR Durham",
+      "url": "https://dssolvr.com/events",
+      "file": "pages/045df0a48798.txt",
+      "diff": [
+        "+ Robert’s Totally Rad Trivia TOTALLY RAD TRIVIA IS BACK! Join us every Sunday at 4:00 PM for Robert’s Totally Rad Trivia! Trivia is free to play, teams of up to ",
+        "+ 6:00 pm",
+        "+ 9:00 pm",
+        "+ December 1 @ 7:00 pm - 9:00 pm",
+        "- 10:00 pm",
+        "- December 24 @ 10:00 pm"
+      ]
+    },
+    {
+      "id": "d-durham-restore-shift",
+      "city": "durham",
+      "title": "Store shifts · Habitat for Humanity ReStore Durham",
+      "url": "https://www.trianglerestores.org/volunteer",
+      "file": "pages/e68cc2072d1e.txt",
+      "diff": [
+        "+ All Triangle ReStore locations will be CLOSED on December 24, December 25 and January 1. Stores will be close early at 4pm on December 31. Happy holidays!"
+      ]
+    },
+    {
+      "id": "d-kdb-museum-invasives",
+      "city": "durham",
+      "title": "Invasive plant removal · Museum of Life and Science",
+      "url": "https://www.keepdurhambeautiful.org/events",
+      "file": "pages/6f4df63229ee.txt",
+      "diff": [
+        "+ Join us on Second Fridays from 2:30-4:30PM to remove harmful invasive plants from the campus of the Museum of Life & Science (433 W Murray Ave) with Rewild NC!",
+        "+ Invasive Plant Removal at Old Chapel Hill Rd Park, 3-5PM",
+        "+ Invasive Plant Removal at Old Chapel Hill Rd Park, 10AM-12PM",
+        "+ Tree Planting with Creation Justice Ministries, 11AM-1PM SIGNUP COMING SOON!",
+        "+ Join community members on Friday, Jan 15 from 3-5PM and/or Saturday, Jan 16 from 10AM-12PM to remove harmful invasive plants from Old Chapel Hill Rd Park (3791 ",
+        "- Panther Creek Forest Farm, in partnership with Keep Durham Beautiful and Leaf & Limb’s Project Pando, is a community-driven tree nursery that sustainably grows "
+      ]
+    },
+    {
+      "id": "c-pritchard-park-workday",
+      "city": "chapelhill",
+      "title": "Park workday · Pritchard Park at the library",
+      "url": "https://www.chapelhillpubliclibrary.org/volunteer/pritchard-park-workday-volunteer",
+      "file": "pages/1a77ad40e7b4.txt",
+      "diff": [
+        "+ Mon-Wed: 10:00am-8:00pm",
+        "+ Thu-Sat: Closed",
+        "- Mon-Thu: 10:00am-8:00pm",
+        "- Fri-Sat: 10:00am-6:00pm"
+      ]
+    },
+    {
+      "id": "c-town-food-distribution",
+      "city": "chapelhill",
+      "title": "Food distribution · Town of Chapel Hill",
+      "url": "https://www.chapelhillnc.gov/Town-Services/Food-Distribution",
+      "file": "pages/d592b6c2c87d.txt",
+      "diff": [
+        "+ Description: Check our schedule for free food, learn how to volunteer at our distribution, and connect with other local food resources.",
+        "- Description: Check our schedule for free food or learn how to volunteer with staff who organize this distribution twice a month.",
+        "+ Commodity Supplemental Food Program",
+        "- Food distribution in Orange County:"
+      ]
+    },
+    {
+      "id": "d-blues-jam-blue-note",
+      "city": "durham",
+      "title": "Tuesday night blues jam · The Blue Note Grill",
+      "url": "https://www.triangleblues.com/",
+      "file": "pages/80e1bf3d4523.txt",
+      "diff": [
+        "+ Monday Blues Jam at The Corner Tavern",
+        "- Monday Blues Jam at The Corner Tavern",
+        "- Third Sunday TBS Open Blues Jam at Speakeasy, Carrboro",
+        "+ Tue, Dec 22",
+        "+ Thu, Dec 24",
+        "+ Mon, Dec 28"
+      ]
+    },
+    {
+      "id": "c-open-mic-speakeasy",
+      "city": "chapelhill",
+      "title": "Carrboro open mic · Speakeasy",
+      "url": "https://www.speakeasycarrboro.com/events/open-mic-night/",
+      "file": "pages/532a79b327f1.txt",
+      "diff": [
+        "- Starts At • 8:00 PM",
+        "- Monday, Dec 21",
+        "- Carrboro Open Mic at Speakeasy!"
+      ]
+    },
+    {
+      "id": "c-improv-level-1",
+      "city": "chapelhill",
+      "title": "Improv Level 1 · My Muses (7 weeks)",
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "file": "pages/ad35fd81722a.txt",
+      "diff": [
+        "+ SOLD OUT • Join Waiting List",
+        "- $225",
+        "- $200",
+        "- January 4, 2027",
+        "- Mondays",
+        "- 6:30 PM"
+      ]
+    },
+    {
+      "id": "c-sketch-level-1",
+      "city": "chapelhill",
+      "title": "Sketch comedy writing Level 1 · The ArtsCenter (7 weeks)",
+      "url": "https://www.blacksheepcomedy.com/classes",
+      "file": "pages/ad35fd81722a.txt",
+      "diff": [
+        "+ SOLD OUT • Join Waiting List",
+        "- $225",
+        "- $200",
+        "- January 4, 2027",
+        "- Mondays",
+        "- 6:30 PM"
+      ]
+    },
+    {
+      "id": "d-kdb-forest-hills-invasives",
+      "city": "durham",
+      "title": "Invasive plant removal · Forest Hills Park",
+      "url": "https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19",
+      "file": "pages/c751035bfe5c.txt",
+      "diff": [
+        "+ Join us on Second Fridays from 2:30-4:30PM to remove harmful invasive plants from the campus of the Museum of Life & Science (433 W Murray Ave) with Rewild NC!",
+        "+ Panther Creek Forest Farm, in partnership with Keep Durham Beautiful and Leaf & Limb’s Project Pando, is a community-driven tree nursery that sustainably grows ",
+        "+ Invasive Plant Removal at Old Chapel Hill Rd Park, 3-5PM",
+        "+ Invasive Plant Removal at Old Chapel Hill Rd Park, 10AM-12PM",
+        "+ Tree Planting with Creation Justice Ministries, 11AM-1PM SIGNUP COMING SOON!",
+        "+ Join us on Friday, December 18 from 3-5PM and/or Saturday, December 19 from 9-11AM to remove harmful invasive plants from Forest Hills Park (1639 University Dr)"
+      ]
+    },
+    {
+      "id": "r-ncsu-contra-dance",
+      "city": "raleigh",
+      "title": "Contra dance · Talley Student Union (NCSU)",
+      "url": "https://www.tcdancers.org/new-events/2027/01/16/ncsu-contra-dance",
+      "file": "pages/932884a54230.txt",
+      "diff": [
+        "+ Sponsored by First Saturday Contra",
+        "+ Second Friday Contra",
+        "+ Admission: Sliding $10-$20",
+        "+ 7:30 PM19:30",
+        "+ Friday, September 10, 2027",
+        "- 7:30 PM19:30"
+      ]
+    },
+    {
+      "id": "c-chpl-upcycled-gift-wrap",
+      "city": "chapelhill",
+      "title": "Upcycled gift wrapping party · Chapel Hill Public Library",
+      "url": "https://chapelhillpubliclibrary.org/event/upcycled-gift-wrapping-party-38380",
+      "file": "pages/4bfda20625d8.txt",
+      "diff": [
+        "- Bring your holiday gifts and join us on Wednesday, December 16th from 5:30-7pm for a drop-in event with festive music, a free hot cocoa bar, and lots of recycle",
+        "- The library makes every effort to ensure our programs can be enjoyed by all. If you have any concerns about accessibility or need to request specific accommodat",
+        "+ Mon-Wed: 10:00am-8:00pm",
+        "+ Thu-Sat: Closed",
+        "+ Registration is no longer available for this event.",
+        "+ 10:15am–10:45am"
+      ]
+    },
+    {
+      "id": "c-chpl-trails-and-tales",
+      "city": "chapelhill",
+      "title": "Trails & Tales audiobook walk · Chapel Hill Public Library",
+      "url": "https://chapelhillpubliclibrary.org/event/trails-tales-audiobook-walking-group-36284",
+      "file": "pages/91d10ea02697.txt",
+      "diff": [
+        "- The library makes every effort to ensure our programs can be enjoyed by all. If you have any concerns about accessibility or need to request specific accommodat",
+        "+ Mon-Wed: 10:00am-8:00pm",
+        "+ Thu-Sat: Closed",
+        "+ 10:15am–10:45am",
+        "+ 12/24–12/28",
+        "+ 1:30pm–6:00pm"
+      ]
+    },
+    {
+      "id": "c-chpl-storytime-adults",
+      "city": "chapelhill",
+      "title": "Storytime for Adults · Chapel Hill Public Library",
+      "url": "https://chapelhillpubliclibrary.org/event/byobook-club-21629",
+      "file": "pages/cbc01d560aee.txt",
+      "diff": [
+        "- The library makes every effort to ensure our programs can be enjoyed by all. If you have any concerns about accessibility or need to request specific accommodat",
+        "+ Mon-Wed: 10:00am-8:00pm",
+        "+ Thu-Sat: Closed",
+        "+ 10:15am–10:45am",
+        "+ 12/24–12/28",
+        "+ 1:30pm–6:00pm"
+      ]
+    },
+    {
+      "id": "c-dingo-dog-trivia",
+      "city": "chapelhill",
+      "title": "Trivia · Dingo Dog Brewing",
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt",
+      "diff": [
+        "+ Monday Night Trivia",
+        "+ 6:33 PM18:33",
+        "+ Tuesday, December 22, 2026",
+        "+ 6:33 PM",
+        "+ 7:33 PM",
+        "+ Join the intrepid runners of the Carrboro Run Club on their weekly trek through Carrboro and reward yourself with a pint of something tasty. More information: h"
+      ]
+    },
+    {
+      "id": "c-dingo-dog-cake-and-cards",
+      "city": "chapelhill",
+      "title": "Cake & Cards game night · Dingo Dog Brewing",
+      "url": "https://www.dingodogbrewing.com/events",
+      "file": "pages/196ccce7ac8c.txt",
+      "diff": [
+        "+ Every week we provide a new and delicious cake for you and your friends to enjoy while playing games. You can join our resident Mah Jong group, play our on site",
+        "+ 6:33 PM18:33",
+        "+ Tuesday, December 22, 2026",
+        "+ 6:33 PM",
+        "+ 7:33 PM",
+        "+ Join the intrepid runners of the Carrboro Run Club on their weekly trek through Carrboro and reward yourself with a pint of something tasty. More information: h"
+      ]
+    },
+    {
+      "id": "c-beer-and-banjos-speakeasy",
+      "city": "chapelhill",
+      "title": "Beer & Banjos acoustic series · Speakeasy Carrboro",
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "file": "pages/adeb9b84cb95.txt",
+      "diff": [
+        "- Spend your Sunday afternoon with the Triangle Blues Society for live blues music at Speakeasy Carrboro",
+        "- Starts At • 7:00 PM",
+        "- Tuesday, Dec 15",
+        "- Wednesday, Dec 16",
+        "- Starts At • 9:00 PM",
+        "- Thursday, Dec 17"
+      ]
+    },
+    {
+      "id": "c-karaoke-speakeasy",
+      "city": "chapelhill",
+      "title": "Karaoke night · Speakeasy Carrboro",
+      "url": "https://www.speakeasycarrboro.com/live-music/",
+      "file": "pages/adeb9b84cb95.txt",
+      "diff": [
+        "- Spend your Sunday afternoon with the Triangle Blues Society for live blues music at Speakeasy Carrboro",
+        "- Starts At • 7:00 PM",
+        "- Tuesday, Dec 15",
+        "- Wednesday, Dec 16",
+        "- Starts At • 9:00 PM",
+        "- Thursday, Dec 17"
+      ]
+    },
+    {
+      "id": "r-bike-library-book-club",
+      "city": "raleigh",
+      "title": "Second Thursday Book Club · The Bike Library",
+      "url": "https://thebikelibrary.com/events",
+      "file": "pages/a5455ad0ddff.txt",
+      "diff": [
+        "+ TBL Closing Early at 1pm 12/26",
+        "+ The Bike Library will be closing early at 1pm",
+        "+ TBL Closing Early at 1pm 12/31",
+        "+ Thursday, December 31, 2026",
+        "+ TBL Closed for New Years Day 1/1",
+        "+ The Bike Library will be closed New Years Day 1/1"
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "id": "d-toastmasters",
+      "city": "durham",
+      "title": "Durham Toastmasters Club",
+      "url": "https://1203.toastmastersclubs.org/",
+      "reasons": [
+        "URLError: <urlopen error timed out>"
+      ]
+    },
+    {
+      "id": "r-byo-craft-night",
+      "city": "raleigh",
+      "title": "BYO craft night · Raleigh Brewing",
+      "url": "https://www.raleighbrewing.com/events",
+      "reasons": [
+        "HTTP 404"
+      ]
+    },
+    {
+      "id": "r-toastmasters",
+      "city": "raleigh",
+      "title": "Toastmasters - Raleigh Club",
+      "url": "https://843.toastmastersclubs.org/",
+      "reasons": [
+        "URLError: <urlopen error timed out>"
+      ]
+    },
+    {
+      "id": "r-pickleball-open-play",
+      "city": "raleigh",
+      "title": "Drop-in pickleball at John Chavis Community Center",
+      "url": "https://raleighnc.gov/pickleball",
+      "reasons": [
+        "HTTP 403"
+      ]
+    },
+    {
+      "id": "r-ornament-making-night",
+      "city": "raleigh",
+      "title": "Ornament making night · Kiwanis Community Center",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=517607774",
+      "reasons": [
+        "empty (0 chars)"
+      ]
+    },
+    {
+      "id": "r-fred-fletcher-garden",
+      "city": "raleigh",
+      "title": "Garden crew · Fred Fletcher Park",
+      "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+      "reasons": [
+        "HTTP 403"
+      ]
+    },
+    {
+      "id": "r-joslin-garden",
+      "city": "raleigh",
+      "title": "Garden crew · Joslin Garden",
+      "url": "https://raleighnc.gov/parks-and-recreation/services/raleigh-parks-volunteer-program/garden-programs",
+      "reasons": [
+        "HTTP 403"
+      ]
+    },
+    {
+      "id": "d-bretts-open-mic",
+      "city": "durham",
+      "title": "Brett's open mic · The Blue Note Grill",
+      "url": "https://www.thebluenotegrill.com/events",
+      "reasons": [
+        "HTTP 403"
+      ]
+    }
+  ],
+  "heldPrune": [],
+  "heldRestore": [
+    {
+      "id": "d-intro-to-pottery-wheel",
+      "city": "durham",
+      "title": "Intro to wheel, one day · Claymakers",
+      "holdSince": "2026-12-02",
+      "reason": "Dec 5 and Dec 6 one-day wheel sessions are sold out (waitlist only); restore when next open session is posted",
+      "futureDates": [
+        "2026-12-27",
+        "2027-01-03",
+        "2027-02-20"
+      ],
+      "file": "pages/c59a77194873.txt",
+      "url": "https://www.claymakers.org/classes"
+    },
+    {
+      "id": "d-bird-walk",
+      "city": "chapelhill",
+      "title": "Bird walk · Mason Farm Preserve",
+      "holdSince": "2026-11-24",
+      "reason": "Walk date and location not confirmed on the organizer's site",
+      "futureDates": [
+        "2027-01-07",
+        "2027-01-16"
+      ],
+      "file": "pages/cae372d2ce03.txt",
+      "url": "https://newhopebirdalliance.org/"
+    },
+    {
+      "id": "d-eno-river-workday",
+      "city": "durham",
+      "title": "Invasive plant workday · Rocky Branch",
+      "holdSince": "2026-11-24",
+      "reason": "No upcoming date posted",
+      "futureDates": [
+        "2026-12-31",
+        "2027-01-06"
+      ],
+      "file": "pages/7e0bd03c37c3.txt",
+      "url": "https://www.enoriver.org/events-on-the-eno/"
+    },
+    {
+      "id": "d-litter-cleanup-2",
+      "city": "durham",
+      "title": "MLK Jr Parkway cleanup · Lowe's parking lot",
+      "holdSince": "2026-12-01",
+      "reason": "Duplicate of d-litter-cleanup (same Dec 13 MLK Jr Parkway cleanup at 4402 Fayetteville St)",
+      "futureDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "file": "pages/3d8294dd6b1d.txt",
+      "url": "https://keepdurhambeautiful.squarespace.com/events"
+    },
+    {
+      "id": "d-fiber-arts-meetup",
+      "city": "durham",
+      "title": "Stitch N Bitch · The Scrap Exchange",
+      "holdSince": "2026-11-24",
+      "reason": "Schedule no longer found on the organizer's site",
+      "futureDates": [
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-20"
+      ],
+      "file": "pages/92d596eebf93.txt",
+      "url": "https://www.scrapexchange.org/workshops"
+    },
+    {
+      "id": "d-bird-walk-2",
+      "city": "chapelhill",
+      "title": "Bird walk · Brumley Forest",
+      "holdSince": "2026-11-24",
+      "reason": "No upcoming walk date posted",
+      "futureDates": [
+        "2027-01-07",
+        "2027-01-16"
+      ],
+      "file": "pages/cae372d2ce03.txt",
+      "url": "https://newhopebirdalliance.org/"
+    },
+    {
+      "id": "r-breakfast-club-run",
+      "city": "raleigh",
+      "title": "Breakfast Club long run · Jubala Coffee",
+      "holdSince": "2026-11-24",
+      "reason": "Saturday run start place could not be confirmed",
+      "futureDates": [
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "file": "pages/44a83f5a4f03.txt",
+      "url": "https://meetup.com/the-breakfast-club-runners"
+    },
+    {
+      "id": "r-trivia-wolfe-and-porter",
+      "city": "raleigh",
+      "title": "Trivia · Wolfe & Porter",
+      "holdSince": "2026-11-17",
+      "reason": "No organizer page shows a weekly Tuesday trivia night: wolfeandporter.com only says they 'often host' trivia, and no trivia company lists it.",
+      "futureDates": [
+        "2026-12-29"
+      ],
+      "file": "pages/2c2ccd88d9fa.txt",
+      "url": "https://www.visitraleigh.com/event/tuesday-night-trivia-at-wolfe-%26-porter/103071/"
+    },
+    {
+      "id": "d-bike-co-op-volunteering",
+      "city": "durham",
+      "title": "Beginner volunteer session · Durham Bike Co-op",
+      "holdSince": "2026-12-02",
+      "reason": "November Saturday beginner session passed; no Dec/Jan dates posted on Corsizio yet",
+      "futureDates": [
+        "2026-12-24",
+        "2027-01-07",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-21"
+      ],
+      "file": "pages/c081a6ae0df3.txt",
+      "url": "https://durhambikecoop.corsizio.com/"
+    },
+    {
+      "id": "d-climbing-meetup",
+      "city": "durham",
+      "title": "Climbing meetup · Triangle Rock Club Durham",
+      "holdSince": "2026-12-02",
+      "reason": "November Durham rotation passed; restore when next Durham TRC date is posted",
+      "futureDates": [
+        "2027-01-01",
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22"
+      ],
+      "file": "pages/aa20072adc14.txt",
+      "url": "https://www.meetup.com/raleighrockclimbing/"
+    },
+    {
+      "id": "r-snowman-hat-workshop",
+      "city": "raleigh",
+      "title": "Snowman hat pottery · Pullen Arts Center (2 sessions)",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-drawing-discovery",
+      "city": "raleigh",
+      "title": "Drawing discovery · Pullen Arts Center (3 sessions)",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-screen-printing-with-waterco",
+      "city": "raleigh",
+      "title": "Screen printing with watercolors · Pullen Arts Center",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-chunky-knit-scarves",
+      "city": "raleigh",
+      "title": "Chunky knit scarves, Saturday · Pullen Arts Center",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-chunky-knit-scarves-2",
+      "city": "raleigh",
+      "title": "Chunky knit scarves, Tuesday · Pullen Arts Center",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-introduction-to-japanese-shi",
+      "city": "raleigh",
+      "title": "Japanese shibori · Pullen Arts Center",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-drawer-box-with-partitions",
+      "city": "raleigh",
+      "title": "Drawer box · Pullen Arts Center (3 sessions)",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2027-01-04",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-19",
+        "2027-01-31",
+        "2027-02-22"
+      ],
+      "file": "pages/9134562a337d.txt",
+      "url": "https://ncraleighweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&keyword=&location=Pullen+Arts+Center&keywordoption=Match+One&display=Listing&search=yes&page=1&module=AR&showwithavailable=No"
+    },
+    {
+      "id": "r-pullen-registration-opens",
+      "city": "raleigh",
+      "title": "Winter class registration opens · Pullen Arts Center",
+      "holdSince": "2026-11-24",
+      "reason": "Couldn't confirm this listing's dates and details on the organizer's page; will restore once confirmed.",
+      "futureDates": [
+        "2026-12-24",
+        "2026-12-28",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-13"
+      ],
+      "file": "pages/5b4aebcf25e2.txt",
+      "url": "https://raleighnc.gov/arts/take-class-pullen-arts-center"
+    },
+    {
+      "id": "r-critical-mass-ride",
+      "city": "raleigh",
+      "title": "Critical Mass group ride · NC State Memorial Belltower",
+      "holdSince": "2026-12-02",
+      "reason": "Nov 27 ride passed; Dec 25 falls on Christmas Day—watch Oaks & Spokes for Jan",
+      "futureDates": [
+        "2026-12-25",
+        "2027-03-06",
+        "2027-03-08",
+        "2027-03-14",
+        "2027-03-18"
+      ],
+      "file": "pages/b17d343d5d61.txt",
+      "url": "https://oaksandspokes.org/events/"
+    },
+    {
+      "id": "r-yoga-in-the-park",
+      "city": "raleigh",
+      "title": "Yoga in the Park · Dix Park",
+      "holdSince": "2026-12-02",
+      "reason": "Fall outdoor yoga series ended Nov 30; restore when spring series returns",
+      "futureDates": [
+        "2026-12-27",
+        "2027-01-03",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08"
+      ],
+      "file": "pages/d50fd90e1683.txt",
+      "url": "https://www.dixpark.org/event/yoga-park-0"
+    },
+    {
+      "id": "d-invasive-removal-fri",
+      "city": "durham",
+      "title": "Invasive plant removal · Old Chapel Hill Rd Park",
+      "holdSince": "2026-12-02",
+      "reason": "One-off Nov 20 workday passed",
+      "futureDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "file": "pages/fec82dd23aef.txt",
+      "url": "https://keepdurhambeautiful.squarespace.com/events/2026/chapel-hill-rd-1"
+    },
+    {
+      "id": "d-invasive-removal-sat",
+      "city": "durham",
+      "title": "Invasive plant removal, Saturday · Old Chapel Hill Rd Park",
+      "holdSince": "2026-12-02",
+      "reason": "One-off Nov 21 workday passed",
+      "futureDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "file": "pages/f29b08be88b0.txt",
+      "url": "https://keepdurhambeautiful.squarespace.com/events/2026/chapel-hill-rd-2"
+    },
+    {
+      "id": "d-boardwalk-workday",
+      "city": "durham",
+      "title": "Boardwalk restoration · Sandy Creek Park",
+      "holdSince": "2026-12-02",
+      "reason": "One-off Nov 21 restoration workday passed",
+      "futureDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "file": "pages/5d08dc5be689.txt",
+      "url": "https://keepdurhambeautiful.squarespace.com/events/2026/sandy-creek-park-boardwalk-restoration"
+    },
+    {
+      "id": "d-invasive-removal-sun",
+      "city": "durham",
+      "title": "Invasive plant removal · Jewish for Good Community Center",
+      "holdSince": "2026-12-02",
+      "reason": "One-off Nov 22 workday passed",
+      "futureDates": [
+        "2027-01-15",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "file": "pages/9f8a690c7b3f.txt",
+      "url": "https://keepdurhambeautiful.squarespace.com/events/2026/jfg-ipr3"
+    }
+  ],
+  "heldWatching": 25,
+  "lintWarnings": [
+    "no upcoming dates: d-contra-dance (Contra dance · Reality Ministries)",
+    "stale lastChecked (21d): d-contra-carrboro-2 (2026-12-01)",
+    "no upcoming dates: d-contra-carrboro-2 (Contra dance, Saturday · Carrboro Century Center)",
+    "no upcoming dates: d-modern-dance-class (Modern dance, back to basics · ADF Studios)",
+    "no upcoming dates: d-chess-club (Chess club · Durham Main Library)",
+    "stale lastChecked (20d): d-toastmasters (2026-12-02)",
+    "stale lastChecked (20d): d-improv-jam (2026-12-02)",
+    "no upcoming dates: d-improv-jam (Free improv jam · Mettlesome)",
+    "stale lastChecked (21d): d-trail-crew (2026-12-01)",
+    "no upcoming dates: d-trail-crew (Trail crew · Eno River (Mountains-to-Sea Trail))",
+    "no upcoming dates: d-litter-cleanup (MLK Jr Parkway cleanup · Lowe's on Fayetteville St)",
+    "no upcoming dates: r-open-mic-rebus-works (Open mic · Rebus Works)",
+    "no upcoming dates: r-first-friday-art-walk (First Friday art walk · Downtown Raleigh)",
+    "no upcoming dates: r-climbing-meetup (Climbing meetup · Triangle Rock Club (Salvage Yard))",
+    "stale lastChecked (20d): r-toastmasters (2026-12-02)",
+    "stale lastChecked (21d): r-skip-the-small-talk (2026-12-01)",
+    "no upcoming dates: r-skip-the-small-talk (Skip the Small Talk · Crank Arm Brewing)",
+    "stale lastChecked (28d): r-screen-printing-workshop (2026-11-24)",
+    "no upcoming dates: r-screen-printing-workshop (Screen printing workshop · Pullen Arts Center)",
+    "no upcoming dates: d-d-and-d-night (D&D Adventurers League · Atomic Empire)",
+    "no upcoming dates: d-friday-night-magic (Friday Night Magic · Atomic Empire)",
+    "no upcoming dates: d-make-your-own-linocut-stamp (Linocut stamp making · The Scrap Exchange)",
+    "no upcoming dates: d-sips-and-scribbles-adult-jour (Adult journaling party · The Scrap Exchange)",
+    "no upcoming dates: r-spanish-night (Spanish night · The Bike Library)",
+    "no upcoming dates: r-improv-jam (Community improv jam · Leela Improv Theatre)",
+    "no upcoming dates: r-coffee-outside-ride (Coffee Outside ride · Oak City Cycling)",
+    "no upcoming dates: r-friday-game-night-quest (Friday game night · Quest (Garner))",
+    "no upcoming dates: r-food-bank-sort-3 (Food Bank sort, Friday afternoon · Raleigh branch)",
+    "no upcoming dates: r-holiday-express-volunteer (Holiday Express volunteer · Pullen Park)",
+    "no upcoming dates: r-winterfaire-volunteer (Winterfaire volunteer · Moore Square)",
+    "no upcoming dates: r-ornament-making-night (Ornament making night · Kiwanis Community Center)",
+    "no upcoming dates: r-wheel-throwing-class (Beginner wheel throwing · Klaystation)",
+    "no upcoming dates: r-wheel-throwing-class-2 (Beginner wheel throwing, Saturday · Klaystation)",
+    "no upcoming dates: r-holiday-express-volunteer-2 (Holiday Express volunteer, weekend · Pullen Park)",
+    "no upcoming dates: r-sensory-friendly-holiday-express (Sensory-friendly Holiday Express volunteer · Pullen Park)",
+    "no upcoming dates: r-invasive-plant-removal (Invasive plant removal · Fallon Park)",
+    "no upcoming dates: r-holiday-open-house (Holiday Open House volunteer · Mordecai Historic Park)",
+    "no upcoming dates: r-winterfaire-volunteer-2 (Winterfaire volunteer, Saturday · Moore Square)",
+    "no upcoming dates: r-trail-work (Trail work · Annie Louise Wilkerson Nature Preserve)",
+    "no upcoming dates: r-winterfaire-volunteer-3 (Winterfaire volunteer, Sunday · Moore Square)",
+    "no upcoming dates: r-holiday-party-volunteer (Holiday party volunteer · Worthdale Community Center)",
+    "no upcoming dates: r-produce-giveaway (Share It! produce giveaway · Moore Square)",
+    "no upcoming dates: d-spanish-conversation-2 (Spanish conversation · South Regional Library)",
+    "no upcoming dates: r-track-night (Track night · Urban Run Club Raleigh)",
+    "stale lastChecked (21d): r-fred-fletcher-garden (2026-12-01)",
+    "stale lastChecked (21d): r-joslin-garden (2026-12-01)",
+    "no upcoming dates: d-kdb-panther-creek-workday (Tree nursery workday · Panther Creek Forest Farm)",
+    "no upcoming dates: d-kdb-forest-hills-invasives (Invasive plant removal · Forest Hills Park)",
+    "no upcoming dates: d-freemans-craft-club (Craft Club · Freeman's Creative)",
+    "no upcoming dates: c-chpl-upcycled-gift-wrap (Upcycled gift wrapping party · Chapel Hill Public Library)",
+    "no upcoming dates: c-chpl-storytime-adults (Storytime for Adults · Chapel Hill Public Library)",
+    "no upcoming dates: r-bike-library-book-club (Second Thursday Book Club · The Bike Library)"
+  ],
+  "coverage": {
+    "durham": {
+      "art": 34,
+      "classes": 25,
+      "fitness": 9,
+      "trivia": 4,
+      "games": 4,
+      "volunteer": 5,
+      "comedy": 1,
+      "books": 3,
+      "dance": 2,
+      "music": 2
+    },
+    "raleigh": {
+      "music": 8,
+      "dance": 6,
+      "art": 3,
+      "fitness": 12,
+      "trivia": 3,
+      "games": 3,
+      "volunteer": 7,
+      "books": 2,
+      "comedy": 2,
+      "classes": 1
+    },
+    "chapelhill": {
+      "dance": 8,
+      "books": 3,
+      "art": 1,
+      "fitness": 4,
+      "games": 3,
+      "trivia": 3,
+      "volunteer": 3,
+      "music": 3,
+      "comedy": 2,
+      "classes": 2
+    }
+  },
+  "discoverErrors": {}
+}
