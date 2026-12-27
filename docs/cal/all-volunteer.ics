@@ -27,27 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d-food-bank-sort-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
-END:VEVENT
-BEGIN:VEVENT
 UID:d-food-bank-sort-20261223@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261223T090000
@@ -706,27 +685,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-food-bank-sort-2-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
-LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
- Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
- lvd)
-DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
- ng beside the same crews is an easy way to talk to people.\n\nThere's also
-  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
- ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
- go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
- s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
-URL:https://foodbankcenc.org/locations/raleigh/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
- , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
- ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
- 35.803883,-78.618074
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261226@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261226T090000
@@ -951,25 +909,6 @@ URL:https://volunteer.noteinthepocket.org/need/detail/?need_id=637509
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4730 Hargrove Rd, Raleigh,
   NC 27616";X-APPLE-RADIUS=70;X-TITLE="Note in the Pocket – Raleigh Volun
  teer Center":geo:35.849673,-78.590549
-END:VEVENT
-BEGIN:VEVENT
-UID:r-holiday-express-volunteer-2-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T214500
-SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
-  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
- mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
- t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
- Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
- y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
- ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
 END:VEVENT
 BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261220@same-time-next-week
@@ -2671,23 +2610,5 @@ URL:https://shepherds-table.org/volunteer/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
  NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
   of the Good Shepherd)":geo:35.779565,-78.640486
-END:VEVENT
-BEGIN:VEVENT
-UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T110000
-SUMMARY:Invasive plant removal · Forest Hills Park
-LOCATION:Forest Hills Park (Keep Durham Beautiful)\, 1639 University Dr\, D
- urham\, NC 27707
-DESCRIPTION:Group park restoration workday pulling invasive plants alongsid
- e Keep Durham Beautiful volunteers in Forest Hills Park.\n\nAlso Friday De
- c 18\, 3–5pm\n\nHow to join: Sign up on the Keep Durham Beautiful event 
- page.\n\nhttps://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-
- dec19\n\nListed on Same Time Next Week.
-URL:https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1639 University Dr, Durham
- , NC 27707";X-APPLE-RADIUS=70;X-TITLE="Forest Hills Park (Keep Durham Beau
- tiful)":geo:35.981841,-78.912955
 END:VEVENT
 END:VCALENDAR

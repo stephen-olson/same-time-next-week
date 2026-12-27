@@ -579,24 +579,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
  ntown":geo:36.002168,-78.903493
 END:VEVENT
 BEGIN:VEVENT
-UID:d-saturday-group-run-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T080000
-DTEND;TZID=America/New_York:20261219T100000
-SUMMARY:Saturday morning run club · Bull City Running Co.
-LOCATION:Bull City Running Co. - Downtown\, 501 Washington St\, Suite D\, D
- urham\, NC 27701
-DESCRIPTION:Weekly Saturday morning group run from the downtown shop\; good
-  weekend complement to the Wednesday club.\n\nHow to join: Just show up\n\
- nBefore you go: Bull City Running also hosts Trail Run Sundays at 8am on r
- otating local trails.\n\nhttps://bullcityrunning.com/events/runclub/\n\nLi
- sted on Same Time Next Week.
-URL:https://bullcityrunning.com/events/runclub/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="501 Washington St, Suite D
- , Durham, NC 27701";X-APPLE-RADIUS=70;X-TITLE="Bull City Running Co. - Dow
- ntown":geo:36.002168,-78.903493
-END:VEVENT
-BEGIN:VEVENT
 UID:d-saturday-group-run-20261226@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261226T080000
@@ -1340,46 +1322,6 @@ URL:https://www.atomicempire.com/Store/Event/2664
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3400 Westgate Dr #14B, Dur
  ham, NC 27707";X-APPLE-RADIUS=70;X-TITLE="Atomic Empire":geo:35.966443,-78
  .961103
-END:VEVENT
-BEGIN:VEVENT
-UID:d-chess-club-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T133000
-DTEND;TZID=America/New_York:20261219T173000
-SUMMARY:Chess club · Durham Main Library
-LOCATION:Durham County Main Library\, Meeting Room #4347\, 300 N Roxboro St
- \, Durham\, NC 27701
-DESCRIPTION:Library chess club on selected Saturdays\, all ages and skill l
- evels.\n\nInstruction for beginners\; boards provided\n\nHow to join: Just
-  show up\; questions wynnedavis@dconc.gov\n\nBefore you go: Jan-Feb dates 
- aren't posted yet. It tends to meet on the 1st and 3rd Saturdays.\n\nhttps
- ://durhamcountylibrary.libcal.com/event/17022971\n\nListed on Same Time Ne
- xt Week.
-URL:https://durhamcountylibrary.libcal.com/event/17022971
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="300 N Roxboro St, Durham, 
- NC 27701";X-APPLE-RADIUS=70;X-TITLE="Durham County Main Library, Meeting R
- oom #4347":geo:35.994988,-78.89725
-END:VEVENT
-BEGIN:VEVENT
-UID:d-food-bank-sort-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:Food Bank sort · Durham branch
-LOCATION:Food Bank of Central & Eastern NC - Durham Branch (new facility)\,
-  1607 Hamlin Rd\, Building F\, Durham\, NC 27704
-DESCRIPTION:Group sort/repack shifts at the Food Bank's new Durham branch\;
-  a standing shift puts you alongside the same volunteers.\n\nMorning shift
-  shown (9–11:30am). Afternoon shifts run 1–3:30pm Tue–Sat. Closed De
- c 24–25 and Jan 1.\n\nHow to join: Register online\, then book a shift o
- n the Durham branch's volunteer calendar (requests are approved first)\n\n
- Before you go: About 4 miles north of downtown. The old Angier Ave site is
-  closed.\n\nhttps://foodbankcenc.org/durham\n\nListed on Same Time Next We
- ek.
-URL:https://foodbankcenc.org/durham
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1607 Hamlin Rd, Building F
- , Durham, NC 27704";X-APPLE-RADIUS=70;X-TITLE="Food Bank of Central & East
- ern NC - Durham Branch (new facility)":geo:36.055247,-78.857999
 END:VEVENT
 BEGIN:VEVENT
 UID:d-food-bank-sort-20261223@same-time-next-week
@@ -2781,6 +2723,26 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
  ,-78.671665
 END:VEVENT
 BEGIN:VEVENT
+UID:r-swing-dance-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T180000
+DTEND;TZID=America/New_York:20270207T220000
+SUMMARY:Sunday night swing · Raleigh Elks Lodge
+LOCATION:Raleigh Elks Lodge No. 735\, 5538 Lead Mine Rd\, Raleigh\, NC
+DESCRIPTION:Large weekly swing dance with a free lesson\, often 100+ dancer
+ s on a typical Sunday. Some Sundays add afternoon sessions: ballroom on th
+ e 1st Sunday\, country on the 2nd.\n\nFree East Coast Swing lesson at 6pm\
+ ; Lindy/ECS/Blues 7–8:45pm\; West Coast Swing and Hustle 8:45–10pm\n\n
+ How to join: Just show up\n\nBefore you go: North Raleigh\, about 15 minut
+ es from downtown. The holiday Sundays (Dec 20 and 27) and January-February
+  aren't listed. Check the site.\n\nhttps://www.carolinadanceclub.com/\n\nL
+ isted on Same Time Next Week.
+URL:https://www.carolinadanceclub.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
+ , NC";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge No. 735":geo:35.855949
+ ,-78.671665
+END:VEVENT
+BEGIN:VEVENT
 UID:r-first-friday-art-walk-20270205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270205T180000
@@ -3772,27 +3734,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
  35.803883,-78.618074
 END:VEVENT
 BEGIN:VEVENT
-UID:r-food-bank-sort-2-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:Food Bank sort\, Saturday morning · Raleigh branch
-LOCATION:Food Bank of Central & Eastern NC - Raleigh Branch\, 1924 Capital 
- Blvd\, Raleigh\, NC 27604 (volunteer entrance currently at 2439 Crabtree B
- lvd)
-DESCRIPTION:Weekend food-sorting shift at the main Raleigh warehouse. Worki
- ng beside the same crews is an easy way to talk to people.\n\nThere's also
-  a Saturday 1-3:30pm session\n\nHow to join: Online registration is requir
- ed: use the volunteer calendar on the Raleigh location page\n\nBefore you 
- go: Spots fill up\; book ahead\, especially in the holiday season.\n\nhttp
- s://foodbankcenc.org/locations/raleigh/\n\nListed on Same Time Next Week.
-URL:https://foodbankcenc.org/locations/raleigh/
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1924 Capital Blvd, Raleigh
- , NC 27604 (volunteer entrance currently at 2439 Crabtree Blvd)";X-APPLE-R
- ADIUS=70;X-TITLE="Food Bank of Central & Eastern NC - Raleigh Branch":geo:
- 35.803883,-78.618074
-END:VEVENT
-BEGIN:VEVENT
 UID:r-food-bank-sort-2-20261226@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261226T090000
@@ -4180,6 +4121,22 @@ UID:d-trail-run-20270131@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270131T080000
 DTEND;TZID=America/New_York:20270131T100000
+SUMMARY:Trail run · Bull City Running Co.
+LOCATION:A different local trail each week
+DESCRIPTION:An all-paces group trail run that explores a new local trail ea
+ ch week. A standing weekly run is an easy way to become a familiar face.\n
+ \nEvery Sunday at 8am on a different local trail.\n\nHow to join: Find the
+  week's trail on Bull City Running's Facebook\, Instagram\, X/Twitter or S
+ trava club.\n\nBefore you go: Check Bull City Running's Instagram\, Facebo
+ ok or Strava\, or ask in the store\, for each week's trail.\n\nhttps://bul
+ lcityrunning.com/events/runclub/\n\nListed on Same Time Next Week.
+URL:https://bullcityrunning.com/events/runclub/
+END:VEVENT
+BEGIN:VEVENT
+UID:d-trail-run-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T080000
+DTEND;TZID=America/New_York:20270207T100000
 SUMMARY:Trail run · Bull City Running Co.
 LOCATION:A different local trail each week
 DESCRIPTION:An all-paces group trail run that explores a new local trail ea
@@ -4743,39 +4700,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="120 Morris St, Durham, NC
  03792
 END:VEVENT
 BEGIN:VEVENT
-UID:d-make-your-own-linocut-stamp-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T130000
-SUMMARY:Linocut stamp making · The Scrap Exchange
-LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
-DESCRIPTION:Carve your own linocut stamp and print it on an upcycled item. 
- It's a beginner-friendly taste of printmaking.\n\nSaturday 11am–1pm\, on
- e-time workshop. Ages 16+.\n\nHow to join: Book online on The Scrap Exchan
- ge's booking page.\n\nhttps://thescrapexchange.as.me/Stamp\n\nListed on Sa
- me Time Next Week.
-URL:https://thescrapexchange.as.me/Stamp
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
- m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
- -78.927537
-END:VEVENT
-BEGIN:VEVENT
-UID:d-sips-and-scribbles-adult-jour-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T140000
-DTEND;TZID=America/New_York:20261219T160000
-SUMMARY:Adult journaling party · The Scrap Exchange
-LOCATION:The Scrap Exchange\, 2050 Chapel Hill Rd\, Durham\, NC 27707
-DESCRIPTION:A social art-journaling party for adults. The party format make
- s it easy to talk with others at the table.\n\nSaturday 2–4pm. Ages 18+.
- \n\nHow to join: Book online on The Scrap Exchange's booking page.\n\nhttp
- s://thescrapexchange.as.me/Party\n\nListed on Same Time Next Week.
-URL:https://thescrapexchange.as.me/Party
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2050 Chapel Hill Rd, Durha
- m, NC 27707";X-APPLE-RADIUS=70;X-TITLE="The Scrap Exchange":geo:35.986733,
- -78.927537
-END:VEVENT
-BEGIN:VEVENT
 UID:d-fiction-book-club-20270119@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270119T183000
@@ -5053,6 +4977,26 @@ UID:r-java-jog-sunday-run-20270131@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270131T090000
 DTEND;TZID=America/New_York:20270131T100000
+SUMMARY:Java Jog Sunday run · The Bike Library
+LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
+ C 27603
+DESCRIPTION:A casual\, entry-level Sunday morning group run from The Bike L
+ ibrary's cafe in the Platform Raleigh courtyard. Pace varies by group\, an
+ d everyone gets coffee afterward\, which makes it easy to get to know the 
+ regulars.\n\nHow to join: Just show up at the TBL Cafe by 9am. The run hea
+ ds out at 9:05am.\n\nBefore you go: Check the events page for the current 
+ start time and route length.\n\nhttps://thebikelibrary.com/events\n\nListe
+ d on Same Time Next Week.
+URL:https://thebikelibrary.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 W Cabarrus St #113, Ra
+ leigh, NC 27603";X-APPLE-RADIUS=70;X-TITLE="The Bike Library (TBL Cafe)":g
+ eo:35.774565,-78.653018
+END:VEVENT
+BEGIN:VEVENT
+UID:r-java-jog-sunday-run-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T090000
+DTEND;TZID=America/New_York:20270207T100000
 SUMMARY:Java Jog Sunday run · The Bike Library
 LOCATION:The Bike Library (TBL Cafe)\, 600 W Cabarrus St #113\, Raleigh\, N
  C 27603
@@ -5812,25 +5756,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
  leigh":geo:35.801007,-78.678515
 END:VEVENT
 BEGIN:VEVENT
-UID:r-holiday-express-volunteer-2-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T160000
-DTEND;TZID=America/New_York:20261219T214500
-SUMMARY:Holiday Express volunteer\, weekend · Pullen Park
-LOCATION:Pullen Park\, 520 Ashe Ave\, Raleigh\, NC 27606
-DESCRIPTION:Help families enjoy Pullen Park's Holiday Express: run carnival
-  games\, crafts\, letters to Santa\, photo spots and the s'mores station a
- mong the holiday lights.\n\nWeekend nights with open spots: Sun Dec 6\, Sa
- t Dec 12 and Sun Dec 13.\n\nHow to join: Create a free account in Raleigh 
- Parks' CERVIS volunteer system and pick a weekend night under '2026 Holida
- y Express Event Volunteers'.\n\nhttps://www.cervistech.com/acts/webreg/eve
- ntdetail.php?event_id=3352&org_id=0105\n\nListed on Same Time Next Week.
-URL:https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=3352&or
- g_id=0105
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="520 Ashe Ave, Raleigh, NC 
- 27606";X-APPLE-RADIUS=70;X-TITLE="Pullen Park":geo:35.779352,-78.661965
-END:VEVENT
-BEGIN:VEVENT
 UID:r-holiday-express-volunteer-2-20261220@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261220T160000
@@ -6037,6 +5962,24 @@ UID:d-sunday-salsa-social-20270131@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270131T183000
 DTEND;TZID=America/New_York:20270131T213000
+SUMMARY:Sunday salsa social · TDS Space
+LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
+DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
+ basic lesson. Rotating DJs and a mixed crowd make it easy to meet people.\
+ n\nEvery Sunday\; beginner lesson at 6:30\, dancing 7:15 to 9:30\n\nHow to
+  join: Just show up and pay at the door\n\nBefore you go: Check holiday sc
+ hedule\n\nhttps://www.meetup.com/salsaforu/\n\nListed on Same Time Next We
+ ek.
+URL:https://www.meetup.com/salsaforu/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2603 S Miami Blvd, Durham,
+  NC 27703";X-APPLE-RADIUS=70;X-TITLE="TDS Space (back studio)":geo:35.9323
+ 61,-78.842854
+END:VEVENT
+BEGIN:VEVENT
+UID:d-sunday-salsa-social-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T183000
+DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:Sunday salsa social · TDS Space
 LOCATION:TDS Space (back studio)\, 2603 S Miami Blvd\, Durham\, NC 27703
 DESCRIPTION:Long-running weekly salsa and bachata night that starts with a 
@@ -6592,22 +6535,6 @@ URL:https://lanzascafe.com/events
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
  rrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-
  79.079677
-END:VEVENT
-BEGIN:VEVENT
-UID:d-spanish-conversation-2-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T123000
-SUMMARY:Spanish conversation · South Regional Library
-LOCATION:South Regional Library\, 4505 S Alston Ave\, Durham\, NC 27713
-DESCRIPTION:Coffee and relaxed Spanish conversation at the library\, with a
-  mix of Spanish and English.\n\nSaturday mornings\n\nHow to join: Just sho
- w up\n\nhttps://durhamcountylibrary.libcal.com/event/17296552\n\nListed on
-  Same Time Next Week.
-URL:https://durhamcountylibrary.libcal.com/event/17296552
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4505 S Alston Ave, Durham,
-  NC 27713";X-APPLE-RADIUS=70;X-TITLE="South Regional Library":geo:35.90321
- 6,-78.888852
 END:VEVENT
 BEGIN:VEVENT
 UID:d-run-club-trc-20261221@same-time-next-week
@@ -7271,6 +7198,23 @@ UID:d-brunch-run-20270131@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270131T080000
 DTEND;TZID=America/New_York:20270131T093000
+SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
+LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
+DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
+ t with 3 to 5 mile routes.\n\nEvery Sunday\; 3 to 5 miles\n\nHow to join: 
+ Just show up (free registration link on Fleet Feet's page)\n\nBefore you g
+ o: Check holiday schedule\n\nhttps://www.fleetfeet.com/s/carrboro/happenin
+ gs/the-pub-run\n\nListed on Same Time Next Week.
+URL:https://www.fleetfeet.com/s/carrboro/happenings/the-pub-run
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="737 9th St, Durham, NC 277
+ 05";X-APPLE-RADIUS=70;X-TITLE="Fleet Feet Durham (9th Street)":geo:36.0099
+ 81,-78.922105
+END:VEVENT
+BEGIN:VEVENT
+UID:d-brunch-run-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T080000
+DTEND;TZID=America/New_York:20270207T093000
 SUMMARY:bRUNch run · Fleet Feet Durham 9th Street
 LOCATION:Fleet Feet Durham (9th Street)\, 737 9th St\, Durham\, NC 27705
 DESCRIPTION:Sunday morning group run from the Fleet Feet store on 9th Stree
@@ -8391,6 +8335,24 @@ UID:r-ballroom-social-elks-20270103@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T180000
+SUMMARY:Afternoon ballroom social · Raleigh Elks Lodge
+LOCATION:Raleigh Elks Lodge\, 5538 Lead Mine Rd\, Raleigh\, NC 27612
+DESCRIPTION:Afternoon ballroom dancing at a long-running Raleigh dance club
+ \, with a beginner lesson first. No partner or experience needed\, and peo
+ ple rotate partners.\n\n1st Sundays\; beginner lesson at 3\, social dancin
+ g 4-6\n\nHow to join: Just show up\; register at the door (doors open 2:45
+ )\n\nBefore you go: Check holiday schedule (Jan 3 date not yet posted)\n\n
+ https://www.carolinadanceclub.com/\n\nListed on Same Time Next Week.
+URL:https://www.carolinadanceclub.com/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5538 Lead Mine Rd, Raleigh
+ , NC 27612";X-APPLE-RADIUS=70;X-TITLE="Raleigh Elks Lodge":geo:35.855949,-
+ 78.671665
+END:VEVENT
+BEGIN:VEVENT
+UID:r-ballroom-social-elks-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T150000
+DTEND;TZID=America/New_York:20270207T180000
 SUMMARY:Afternoon ballroom social · Raleigh Elks Lodge
 LOCATION:Raleigh Elks Lodge\, 5538 Lead Mine Rd\, Raleigh\, NC 27612
 DESCRIPTION:Afternoon ballroom dancing at a long-running Raleigh dance club
@@ -11374,24 +11336,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 Roberson St, Carrboro,
  0122
 END:VEVENT
 BEGIN:VEVENT
-UID:d-kdb-forest-hills-invasives-20261219@same-time-next-week
-DTSTAMP:20261208T120000Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T110000
-SUMMARY:Invasive plant removal · Forest Hills Park
-LOCATION:Forest Hills Park (Keep Durham Beautiful)\, 1639 University Dr\, D
- urham\, NC 27707
-DESCRIPTION:Group park restoration workday pulling invasive plants alongsid
- e Keep Durham Beautiful volunteers in Forest Hills Park.\n\nAlso Friday De
- c 18\, 3–5pm\n\nHow to join: Sign up on the Keep Durham Beautiful event 
- page.\n\nhttps://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-
- dec19\n\nListed on Same Time Next Week.
-URL:https://www.keepdurhambeautiful.org/events/2026/forest-hills-ipr-dec19
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1639 University Dr, Durham
- , NC 27707";X-APPLE-RADIUS=70;X-TITLE="Forest Hills Park (Keep Durham Beau
- tiful)":geo:35.981841,-78.912955
-END:VEVENT
-BEGIN:VEVENT
 UID:r-ncsu-contra-dance-20270116@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270116T183000
@@ -12011,6 +11955,22 @@ UID:c-karaoke-speakeasy-20270204@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270204T210000
 DTEND;TZID=America/New_York:20270204T233000
+SUMMARY:Karaoke night · Speakeasy Carrboro
+LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
+DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
+ s at Speakeasy in downtown Carrboro.\n\nHow to join: Just show up and put 
+ your song in with the host—free entry.\n\nhttps://www.speakeasycarrboro.
+ com/live-music/\n\nListed on Same Time Next Week.
+URL:https://www.speakeasycarrboro.com/live-music/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 E Main St, Carrboro, N
+ C 27510";X-APPLE-RADIUS=70;X-TITLE="Speakeasy Carrboro":geo:35.910254,-79.
+ 072191
+END:VEVENT
+BEGIN:VEVENT
+UID:c-karaoke-speakeasy-20270207@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270207T210000
+DTEND;TZID=America/New_York:20270207T233000
 SUMMARY:Karaoke night · Speakeasy Carrboro
 LOCATION:Speakeasy Carrboro\, 100 E Main St\, Carrboro\, NC 27510
 DESCRIPTION:Lively twice-weekly neighborhood karaoke night hosted by Empres
