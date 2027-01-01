@@ -274,6 +274,23 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
  79.079677
 END:VEVENT
 BEGIN:VEVENT
+UID:c-chime-in-open-mic-20270212@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270212T190000
+DTEND;TZID=America/New_York:20270212T210000
+SUMMARY:The Chime In poetry open mic · Lanza's Cafe
+LOCATION:Lanza's Cafe\, 601 W Main St\, Suite C\, Carrboro\, NC 27510
+DESCRIPTION:Twice-monthly open mic for poetry\, stories\, songs and spoken 
+ word at a Carrboro cafe. Readers and listeners both welcome.\n\n2nd and 4t
+ h Fridays\, 7 to 9pm\n\nHow to join: Just show up\n\nBefore you go: Check 
+ holiday schedule\n\nhttps://lanzascafe.com/events\n\nListed on Same Time N
+ ext Week.
+URL:https://lanzascafe.com/events
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 W Main St, Suite C, Ca
+ rrboro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Lanza's Cafe":geo:35.913567,-
+ 79.079677
+END:VEVENT
+BEGIN:VEVENT
 UID:c-carrboro-run-club-20261229@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261229T183300
@@ -1130,6 +1147,24 @@ UID:c-folk-dance-seymour-20270205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270205T110000
 DTEND;TZID=America/New_York:20270205T130000
+SUMMARY:Daytime folk dancing · Seymour Center
+LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
+  Hill\, NC 27516
+DESCRIPTION:Weekly circle and line folk dancing to recorded music\, open to
+  all ages. You can follow along behind the line or just watch.\n\nFridays\
+ ; no session Dec 25 or Jan 1.\n\nHow to join: Sign up at the front desk wh
+ en you arrive\n\nBefore you go: Check holiday schedule\n\nhttps://sites.go
+ ogle.com/view/seymourfolkdance/home\n\nListed on Same Time Next Week.
+URL:https://sites.google.com/view/seymourfolkdance/home
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2551 Homestead Rd, Chapel 
+ Hill, NC 27516";X-APPLE-RADIUS=70;X-TITLE="R. & P. Seymour Center, Great H
+ all 2":geo:35.950989,-79.062099
+END:VEVENT
+BEGIN:VEVENT
+UID:c-folk-dance-seymour-20270212@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270212T110000
+DTEND;TZID=America/New_York:20270212T130000
 SUMMARY:Daytime folk dancing · Seymour Center
 LOCATION:R. & P. Seymour Center\, Great Hall 2\, 2551 Homestead Rd\, Chapel
   Hill\, NC 27516

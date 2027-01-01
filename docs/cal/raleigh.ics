@@ -2191,6 +2191,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
  leigh (Peace Hall, Room 201)":geo:35.801007,-78.678515
 END:VEVENT
 BEGIN:VEVENT
+UID:r-folky-friday-song-circle-20270212@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270212T190000
+DTEND;TZID=America/New_York:20270212T210000
+SUMMARY:Folky Friday song circle · UU Fellowship of Raleigh
+LOCATION:Unitarian Universalist Fellowship of Raleigh (Peace Hall\, Room 20
+ 1)\, 3313 Wade Ave\, Raleigh\, NC 27607
+DESCRIPTION:A low-key acoustic song circle. Everyone sits in a circle with 
+ a shared folk songbook and takes turns choosing a song to sing or play.\n\
+ nRoom 201 in Peace Hall\; park in the upper lot.\n\nHow to join: Just show
+  up\n\nhttps://uufr.org/connect/music-at-uufr/\n\nListed on Same Time Next
+  Week.
+URL:https://uufr.org/connect/music-at-uufr/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3313 Wade Ave, Raleigh, NC
+  27607";X-APPLE-RADIUS=70;X-TITLE="Unitarian Universalist Fellowship of Ra
+ leigh (Peace Hall, Room 201)":geo:35.801007,-78.678515
+END:VEVENT
+BEGIN:VEVENT
 UID:r-coffee-house-open-mic-20270115@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270115T193000
@@ -2329,6 +2347,26 @@ UID:r-international-folk-dancing-20270205@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270205T183000
 DTEND;TZID=America/New_York:20270205T220000
+SUMMARY:International folk dancing · Glen Eden Pilot Park
+LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
+ h\, NC 27612
+DESCRIPTION:Circle and line dances from cultures around the world\, with no
+  partner needed. The Raleigh International Folk Dancers have met on Friday
+ s since 1968\, and the early part of the night is for teaching easier danc
+ es.\n\nEasier dances are taught early in the evening. From December it may
+  end at 9pm. On holiday weekends\, check with the group first.\n\nHow to j
+ oin: Just show up\n\nhttps://www.trianglefolkdancers.org/home/rifd\n\nList
+ ed on Same Time Next Week.
+URL:https://www.trianglefolkdancers.org/home/rifd
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Glen Eden Dr, Raleigh
+ , NC 27612";X-APPLE-RADIUS=70;X-TITLE="Glen Eden Pilot Park Community Cent
+ er":geo:35.826793,-78.684631
+END:VEVENT
+BEGIN:VEVENT
+UID:r-international-folk-dancing-20270212@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270212T183000
+DTEND;TZID=America/New_York:20270212T220000
 SUMMARY:International folk dancing · Glen Eden Pilot Park
 LOCATION:Glen Eden Pilot Park Community Center\, 1500 Glen Eden Dr\, Raleig
  h\, NC 27612
@@ -4024,6 +4062,27 @@ UID:r-shepherds-table-20270211@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20270211T090000
 DTEND;TZID=America/New_York:20270211T123000
+SUMMARY:Soup kitchen shifts · Shepherd's Table
+LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
+ W Morgan St\, Raleigh\, NC 27603
+DESCRIPTION:Prep\, serve and clean up alongside a lively weekday kitchen cr
+ ew making roughly 250 free hot lunches a day in downtown Raleigh.\n\nMonda
+ y–Friday\, 9am–12:30pm (prep\, serving lunch 11am–noon\, and cleanup
+ )\n\nHow to join: Submit the individual signup form on the Shepherd's Tabl
+ e volunteer page\; the volunteer coordinator confirms your shift.\n\nBefor
+ e you go: Holiday weeks fill early\; wait for coordinator confirmation bef
+ ore showing up.\n\nhttps://shepherds-table.org/volunteer/\n\nListed on Sam
+ e Time Next Week.
+URL:https://shepherds-table.org/volunteer/
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 W Morgan St, Raleigh, 
+ NC 27603";X-APPLE-RADIUS=70;X-TITLE="Shepherd's Table Soup Kitchen (Church
+  of the Good Shepherd)":geo:35.779565,-78.640486
+END:VEVENT
+BEGIN:VEVENT
+UID:r-shepherds-table-20270212@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270212T090000
+DTEND;TZID=America/New_York:20270212T123000
 SUMMARY:Soup kitchen shifts · Shepherd's Table
 LOCATION:Shepherd's Table Soup Kitchen (Church of the Good Shepherd)\, 121 
  W Morgan St\, Raleigh\, NC 27603
