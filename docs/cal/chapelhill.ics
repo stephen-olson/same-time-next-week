@@ -573,6 +573,24 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
  91036,-79.0722
 END:VEVENT
 BEGIN:VEVENT
+UID:c-stardusters-ballroom-20270213@same-time-next-week
+DTSTAMP:20261208T120000Z
+DTSTART;TZID=America/New_York:20270213T190000
+DTEND;TZID=America/New_York:20270213T223000
+SUMMARY:Ballroom dance with lesson · Carrboro Century Center
+LOCATION:Carrboro Century Center\, 100 N Greensboro St\, Carrboro\, NC 2751
+ 0
+DESCRIPTION:Monthly ballroom and social dance with a one-hour lesson from a
+  pro instructor\, then over two hours of dancing. No partner needed.\n\n2n
+ d Saturdays\; doors 7pm\, one-hour lesson then dancing\n\nHow to join: Pay
+  at the door or register online\n\nBefore you go: Check holiday schedule\n
+ \nhttps://trianglestardusters.org\n\nListed on Same Time Next Week.
+URL:https://trianglestardusters.org
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N Greensboro St, Carrb
+ oro, NC 27510";X-APPLE-RADIUS=70;X-TITLE="Carrboro Century Center":geo:35.
+ 91036,-79.0722
+END:VEVENT
+BEGIN:VEVENT
 UID:c-go-night-lanza-s-20261229@same-time-next-week
 DTSTAMP:20261208T120000Z
 DTSTART;TZID=America/New_York:20261229T173000
